@@ -29,3 +29,11 @@ Gates: G1 assets [todo] · G2 pilot look [todo]
 | 23 | Sheet1 $198 | Shou_Front (new) | todo | | | | |
 
 Resume: `claude --model sonnet` → "Resume samples/PLAN_V5.md from samples/PROGRESS.md"
+
+## 13 Dec update (cloud session)
+Workbook was re-sent and CHANGED (use the new one: Drive upload `costing_v2`). Changes: 天马→天皇 abalone, 海之蓝白酒(480ML) replaces Kujira in 呈祥 (flag resolved), 法国白葡萄酒 + 茶叶 added, candy removed in several, 聚财 & 吉祥 now list 鸟笼 (Birdcage). Captions regenerated from it (samples/v5tools/caps.py).
+Workbook still says 天马 for 聚财 and $248 block; images use 天皇 everywhere (confirm with Ray).
+
+DONE (interim set, Drive folder 1Xdr36ITeFYKv7sVpmZLyUAfa06ORMFuF, 18 files): new workbook captions + disclaimer strip on all V4 images; 羊航起帆 title on both $248 images. Tools: samples/v5tools/{cap,title,caps}.py (Pillow/OpenCV, deterministic).
+STILL TODO (needs raw assets on Mac): $28 new box; $98/$168/$198 flower removal + birdcage; $138 rescale; $168 box rebuild; $248 A2 box + gold bar + flower removal; $288 海之蓝 swap; new 报喜/大吉/迎春/禄/寿 images.
+Note: interim title/caption edits will be overwritten if Mac re-renders from V4; re-run cap.py last on every final image.
