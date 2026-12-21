@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lead Engine – How it works</title>
+<meta name="claude:search" content="A flow diagram of a WhatsApp lead-handling automation: Facebook lead forms flow into Airtable, a WhatsApp opener with PDF, an AI booking agent that books calendar meetings, and Slack alerts. Also lists which Google Sheets contain one phone number and why several agents replied at once.">
+<style>
+body{font:15px/1.55 system-ui,sans-serif;max-width:980px;margin:24px auto;padding:0 16px;color:#1d1d1f}
+@media(prefers-color-scheme:dark){body{background:#161618;color:#eee}}
+h1{font-size:22px}h2{font-size:17px;margin-top:28px}
+svg{width:100%;height:auto}
+.b{fill:none;stroke:currentColor;stroke-width:1.5}.t{fill:currentColor;font-size:12px}.s{fill:currentColor;font-size:10.5px;opacity:.7}
+.hot{stroke:#d9480f;fill:rgba(217,72,15,.1)}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #8884;padding:6px 8px;text-align:left;font-size:14px}
+code{background:#8882;padding:1px 5px;border-radius:4px}
+</style></head><body>
+<h1>Lead Engine: how it works</h1>
+<figure><svg viewBox="0 0 960 400" role="img" aria-label="Lead flow: Facebook form to intake workflow to Airtable and WhatsApp; replies go to the booking agent which books Google Calendar and alerts Slack; follow-up workflow nudges silent leads.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g class="b" marker-end="url(#a)"><path d="M150 70H200"/><path d="M340 70H390"/><path d="M530 70H580"/><path d="M720 70H770"/><path d="M460 100V150"/><path d="M840 100V150"/></g>
+<rect class="b" x="10" y="40" width="140" height="60" rx="8"/><text class="t" x="80" y="68" text-anchor="middle">Facebook Lead</text><text class="s" x="80" y="84" text-anchor="middle">form submitted</text>
+<rect class="b" x="200" y="40" width="140" height="60" rx="8"/><text class="t" x="270" y="66" text-anchor="middle">1 Intake</text><text class="s" x="270" y="82" text-anchor="middle">clean phone, dedupe</text>
+<rect class="b" x="390" y="40" width="140" height="60" rx="8"/><text class="t" x="460" y="66" text-anchor="middle">Airtable</text><text class="s" x="460" y="82" text-anchor="middle">Main Leads = master</text>
+<rect class="b" x="580" y="40" width="140" height="60" rx="8"/><text class="t" x="650" y="66" text-anchor="middle">WhatsApp (Arion)</text><text class="s" x="650" y="82" text-anchor="middle">opener + PDF</text>
+<rect class="b" x="770" y="40" width="140" height="60" rx="8"/><text class="t" x="840" y="66" text-anchor="middle">Slack #megamind</text><text class="s" x="840" y="82" text-anchor="middle">new lead ping</text>
+<text class="s" x="466" y="130">status: Contacted</text>
+<rect class="b" x="390" y="150" width="140" height="60" rx="8"/><text class="t" x="460" y="176" text-anchor="middle">Lead replies</text><text class="s" x="460" y="192" text-anchor="middle">WAHA webhook</text>
+<g class="b" marker-end="url(#a)"><path d="M530 180H580"/><path d="M720 180H770"/><path d="M650 210V260"/><path d="M840 210V260"/></g>
+<rect class="b hot" x="580" y="150" width="140" height="60" rx="8"/><text class="t" x="650" y="176" text-anchor="middle">2 Booking Agent</text><text class="s" x="650" y="192" text-anchor="middle">AI chats, offers slots</text>
+<rect class="b" x="770" y="150" width="140" height="60" rx="8"/><text class="t" x="840" y="176" text-anchor="middle">Google Calendar</text><text class="s" x="840" y="192" text-anchor="middle">check free / book + Meet</text>
+<rect class="b" x="580" y="260" width="140" height="60" rx="8"/><text class="t" x="650" y="286" text-anchor="middle">Airtable update</text><text class="s" x="650" y="302" text-anchor="middle">status, meeting, chat log</text>
+<rect class="b" x="770" y="260" width="140" height="60" rx="8"/><text class="t" x="840" y="286" text-anchor="middle">Slack</text><text class="s" x="840" y="302" text-anchor="middle">meeting booked / needs Ray</text>
+<rect class="b" x="10" y="260" width="300" height="60" rx="8"/><text class="t" x="160" y="286" text-anchor="middle">3 Follow-up (10:30 + 18:30)</text><text class="s" x="160" y="302" text-anchor="middle">24h silent → nudge, 2 nudges → No Reply; errors → Slack</text>
+</svg><figcaption>Three workflows around one Airtable table. Intake sends the first text; the agent takes over once the lead replies.</figcaption></figure>
+
+<h2>Each part</h2>
+<p><b>1 Intake</b> (inactive until you approve): a Facebook lead or POST to <code>/webhook/lead-intake</code> is normalised (+65 added to 8-digit numbers), checked against Airtable by phone so repeats are ignored, saved, then Arion sends the opener and the PDF for that form. Status becomes Contacted.<br>
+<b>2 Booking Agent</b> (live): every WhatsApp message to Arion is checked; only numbers in Airtable with status Contacted/Chatting/Offered Slots get an AI reply. It checks your calendar, offers slots, books the event with a Meet link, logs the chat, pings Slack.<br>
+<b>3 Follow-up</b> (inactive): twice a day nudges leads silent for 24h, max twice; error alerts go to Slack.</p>
+
+<h2>Your number 6583823194 across the Router's sheets</h2>
+<table><tr><th>Sheet</th><th>Found?</th><th>Agent that fires</th></tr>
+<tr><td>BNI Amazing List / Visitor List</td><td><b>Yes</b> (row "Rayvern", 83823194, Visitor)</td><td>BNI Visitor Host</td></tr>
+<tr><td>Organic Mummy Leads</td><td>No</td><td>Maternity Agent: no</td></tr>
+<tr><td>Pty AI Agent June 2026</td><td><b>Yes</b> (row 2, 6583823194)</td><td>Pty AI Agent1</td></tr>
+<tr><td>Arion Client</td><td><b>Yes</b> ("Rain", 83823194)</td><td>2nd Shift Agent</td></tr></table>
+<p>Cause confirmed: the Router fans every inbound message out to all four sheet lookups in parallel, so a number in three sheets triggers three agents at once. Also, the Arion WhatsApp session now posts to <code>waha-incoming</code> (WAha Asen) <i>and</i> my <code>arion-inbound</code> agent, so any lead number in Airtable gets a second reply path.</p>
+<p><b>Fix options:</b> remove your number from two of the three sheets (fastest), or make the Router pick one sheet by priority (needs a workflow edit).</p>
+
+<h2>Setting the PDF per form</h2>
+<p>Open workflow <code>Lead Engine | 1 Intake</code> → node <b>Normalize Lead</b>. The top block lists one entry per Facebook form: set <code>pdf</code> (direct link; Dropbox ends <code>?dl=1</code>), <code>pdfName</code>, <code>caption</code>, <code>question</code>. A commented Estate Planning template is ready to copy. Leave <code>pdf</code> empty to send no file. For webhook leads, send <code>doc_url</code> / <code>doc_name</code> / <code>caption</code> in the body to override per request.</p>
+</body></html>
