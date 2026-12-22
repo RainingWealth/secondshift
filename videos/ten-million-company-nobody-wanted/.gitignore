@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+work/*
+!work/tts/
+work/tts/*
+!work/tts/.gitkeep
+!work/tts/*.json
+.remotion/
+*.log
+output/
+public/audio/
+__pycache__/

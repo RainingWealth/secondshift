@@ -1,0 +1,52 @@
+{
+ "id": "buyer_1",
+ "text": "He thought buyers would see thirty years of success.",
+ "duration": 3.15,
+ "words": [
+  {
+   "text": "He",
+   "start": 0.0,
+   "end": 0.107
+  },
+  {
+   "text": "thought",
+   "start": 0.12,
+   "end": 0.403
+  },
+  {
+   "text": "buyers",
+   "start": 0.416,
+   "end": 0.841
+  },
+  {
+   "text": "would",
+   "start": 0.854,
+   "end": 1.009
+  },
+  {
+   "text": "see",
+   "start": 1.022,
+   "end": 1.318
+  },
+  {
+   "text": "thirty",
+   "start": 1.331,
+   "end": 1.756
+  },
+  {
+   "text": "years",
+   "start": 1.769,
+   "end": 2.091
+  },
+  {
+   "text": "of",
+   "start": 2.104,
+   "end": 2.22
+  },
+  {
+   "text": "success",
+   "start": 2.233,
+   "end": 3.071
+  }
+ ]
+}

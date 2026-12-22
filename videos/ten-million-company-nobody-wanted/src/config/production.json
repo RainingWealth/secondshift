@@ -1,0 +1,243 @@
+{
+  "slug": "ten-million-company-nobody-wanted",
+  "video": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "speed": 1.0
+  },
+  "voice": {
+    "name": "en-SG-WayneNeural",
+    "rate": "-3%",
+    "pitch": "-2Hz",
+    "amountRate": "-3%"
+  },
+  "copyAllowList": [
+    "ILLUSTRATIVE FICTIONAL COMPOSITE"
+  ],
+  "speakers": {},
+  "master": {
+    "truePeak": -2.0
+  },
+  "displayPhrases": {},
+  "tones": {
+    "red": [
+      "^gone",
+      "^leaves$",
+      "^momentum$"
+    ],
+    "amber": [
+      "^customers$",
+      "^decisions$",
+      "^approval$",
+      "^head$",
+      "^founder",
+      "^relationship",
+      "^critical",
+      "^written"
+    ],
+    "cyan": [
+      "^EXIT$"
+    ]
+  },
+  "numberExpansions": {},
+  "spellcheckAllowList": [
+    "CTA",
+    "SG",
+    "SME",
+    "WayneNeural",
+    "dependency",
+    "en",
+    "hadn",
+    "isn"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "mood": "crisis",
+      "leadIn": 0.15,
+      "tail": 1.0,
+      "segments": [
+        {
+          "id": "hook_1",
+          "text": "He built a ten-million-dollar company.",
+          "gapAfter": 0.3
+        },
+        {
+          "id": "hook_2",
+          "text": "Then the buyer asked one question: “What happens when you’re gone?”",
+          "gapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "built",
+      "mood": "build",
+      "leadIn": 0.2,
+      "tail": 0.6,
+      "segments": [
+        {
+          "id": "built_1",
+          "text": "For thirty years, he had been the answer to everything.",
+          "gapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "depend",
+      "mood": "crisis",
+      "leadIn": 0.15,
+      "tail": 0.55,
+      "segments": [
+        {
+          "id": "depend_1",
+          "text": "The biggest customers called him.",
+          "gapAfter": 0.45
+        },
+        {
+          "id": "depend_2",
+          "text": "Staff waited for his approval.",
+          "gapAfter": 0.45
+        },
+        {
+          "id": "depend_3",
+          "text": "Even the way work got done lived mostly in his head.",
+          "gapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "buyer",
+      "mood": "crisis",
+      "leadIn": 0.2,
+      "tail": 0.55,
+      "segments": [
+        {
+          "id": "buyer_1",
+          "text": "He thought buyers would see thirty years of success.",
+          "gapAfter": 0.35
+        },
+        {
+          "id": "buyer_2",
+          "text": "They saw a company that might lose its customers, decisions and momentum when he stepped away.",
+          "gapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "mood": "crisis",
+      "leadIn": 0.2,
+      "tail": 0.55,
+      "segments": [
+        {
+          "id": "team_1",
+          "text": "So the buyer asked to speak with the team.",
+          "gapAfter": 0.3
+        },
+        {
+          "id": "team_2",
+          "text": "One employee said, “You’ll need to check with him.”",
+          "gapAfter": 0.45
+        },
+        {
+          "id": "team_3",
+          "text": "A major customer wanted the founder on every call.",
+          "gapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "mood": "still",
+      "leadIn": 0.2,
+      "tail": 1.0,
+      "segments": [
+        {
+          "id": "plan_1",
+          "text": "The handover plan was mostly: “I’ll explain it when the time comes.”",
+          "gapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "mood": "resolve",
+      "leadIn": 0.25,
+      "tail": 1.1,
+      "segments": [
+        {
+          "id": "lesson_1",
+          "text": "That was the moment he understood.",
+          "gapAfter": 0.45
+        },
+        {
+          "id": "lesson_2",
+          "text": "He hadn’t built a business that could run without him.",
+          "gapAfter": 0.3
+        },
+        {
+          "id": "lesson_3",
+          "text": "He’d built a business around him.",
+          "gapAfter": 0.7
+        },
+        {
+          "id": "lesson_4",
+          "text": "A buyer isn’t only buying past results.",
+          "gapAfter": 0.25
+        },
+        {
+          "id": "lesson_5",
+          "text": "They need to see how the company can keep working after the founder leaves.",
+          "gapAfter": 0.7
+        },
+        {
+          "id": "lesson_6",
+          "text": "Start with three questions:",
+          "gapAfter": 0.35
+        },
+        {
+          "id": "lesson_7",
+          "text": "Who owns each key relationship?",
+          "gapAfter": 0.6
+        },
+        {
+          "id": "lesson_8",
+          "text": "Can someone else run the critical work?",
+          "gapAfter": 0.6
+        },
+        {
+          "id": "lesson_9",
+          "text": "Are the decisions and processes written down?",
+          "gapAfter": 0
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "mood": "resolve",
+      "leadIn": 0.3,
+      "tail": 3.4,
+      "segments": [
+        {
+          "id": "cta_1",
+          "text": "If the answer is always “the founder,” start fixing that before you plan your exit.",
+          "gapAfter": 0.6
+        },
+        {
+          "id": "cta_2",
+          "text": "Want to assess how transferable your business is?",
+          "gapAfter": 0.3
+        },
+        {
+          "id": "cta_3",
+          "text": "Message EXIT to discuss a business exit-readiness review.",
+          "gapAfter": 0
+        }
+      ]
+    }
+  ],
+  "music": {
+    "duck": 0.6
+  }
+}

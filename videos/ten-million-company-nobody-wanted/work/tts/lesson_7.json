@@ -1,0 +1,32 @@
+{
+ "id": "lesson_7",
+ "text": "Who owns each key relationship?",
+ "duration": 2.378,
+ "words": [
+  {
+   "text": "Who",
+   "start": 0.0,
+   "end": 0.175
+  },
+  {
+   "text": "owns",
+   "start": 0.188,
+   "end": 0.575
+  },
+  {
+   "text": "each",
+   "start": 0.587,
+   "end": 0.91
+  },
+  {
+   "text": "key",
+   "start": 0.922,
+   "end": 1.193
+  },
+  {
+   "text": "relationship",
+   "start": 1.206,
+   "end": 2.25
+  }
+ ]
+}

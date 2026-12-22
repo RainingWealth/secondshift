@@ -1,0 +1,47 @@
+{
+ "id": "cta_2",
+ "text": "Want to assess how transferable your business is?",
+ "duration": 2.903,
+ "words": [
+  {
+   "text": "Want",
+   "start": 0.0,
+   "end": 0.222
+  },
+  {
+   "text": "to",
+   "start": 0.235,
+   "end": 0.351
+  },
+  {
+   "text": "assess",
+   "start": 0.364,
+   "end": 0.802
+  },
+  {
+   "text": "how",
+   "start": 0.815,
+   "end": 1.034
+  },
+  {
+   "text": "transferable",
+   "start": 1.047,
+   "end": 1.742
+  },
+  {
+   "text": "your",
+   "start": 1.755,
+   "end": 1.884
+  },
+  {
+   "text": "business",
+   "start": 1.897,
+   "end": 2.361
+  },
+  {
+   "text": "is",
+   "start": 2.374,
+   "end": 2.838
+  }
+ ]
+}

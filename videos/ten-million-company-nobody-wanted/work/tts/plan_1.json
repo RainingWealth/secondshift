@@ -1,0 +1,67 @@
+{
+ "id": "plan_1",
+ "text": "The handover plan was mostly: \u201cI\u2019ll explain it when the time comes.\u201d",
+ "duration": 4.305,
+ "words": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.061
+  },
+  {
+   "text": "handover",
+   "start": 0.074,
+   "end": 0.628
+  },
+  {
+   "text": "plan",
+   "start": 0.641,
+   "end": 0.925
+  },
+  {
+   "text": "was",
+   "start": 0.938,
+   "end": 1.169
+  },
+  {
+   "text": "mostly",
+   "start": 1.182,
+   "end": 1.852
+  },
+  {
+   "text": "I\u2019ll",
+   "start": 2.059,
+   "end": 2.265
+  },
+  {
+   "text": "explain",
+   "start": 2.278,
+   "end": 2.742
+  },
+  {
+   "text": "it",
+   "start": 2.755,
+   "end": 2.896
+  },
+  {
+   "text": "when",
+   "start": 2.909,
+   "end": 3.102
+  },
+  {
+   "text": "the",
+   "start": 3.115,
+   "end": 3.218
+  },
+  {
+   "text": "time",
+   "start": 3.231,
+   "end": 3.554
+  },
+  {
+   "text": "comes",
+   "start": 3.566,
+   "end": 4.224
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "team_2",
+ "text": "One employee said, \u201cYou\u2019ll need to check with him.\u201d",
+ "duration": 2.856,
+ "words": [
+  {
+   "text": "One",
+   "start": 0.0,
+   "end": 0.198
+  },
+  {
+   "text": "employee",
+   "start": 0.211,
+   "end": 0.636
+  },
+  {
+   "text": "said",
+   "start": 0.649,
+   "end": 1.139
+  },
+  {
+   "text": "You\u2019ll",
+   "start": 1.294,
+   "end": 1.538
+  },
+  {
+   "text": "need",
+   "start": 1.551,
+   "end": 1.77
+  },
+  {
+   "text": "to",
+   "start": 1.783,
+   "end": 1.886
+  },
+  {
+   "text": "check",
+   "start": 1.899,
+   "end": 2.17
+  },
+  {
+   "text": "with",
+   "start": 2.183,
+   "end": 2.35
+  },
+  {
+   "text": "him",
+   "start": 2.363,
+   "end": 2.853
+  }
+ ]
+}

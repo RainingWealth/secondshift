@@ -1,0 +1,52 @@
+{
+ "id": "team_3",
+ "text": "A major customer wanted the founder on every call.",
+ "duration": 3.085,
+ "words": [
+  {
+   "text": "A",
+   "start": 0.0,
+   "end": 0.054
+  },
+  {
+   "text": "major",
+   "start": 0.067,
+   "end": 0.454
+  },
+  {
+   "text": "customer",
+   "start": 0.466,
+   "end": 0.995
+  },
+  {
+   "text": "wanted",
+   "start": 1.008,
+   "end": 1.381
+  },
+  {
+   "text": "the",
+   "start": 1.394,
+   "end": 1.485
+  },
+  {
+   "text": "founder",
+   "start": 1.497,
+   "end": 1.923
+  },
+  {
+   "text": "on",
+   "start": 1.936,
+   "end": 2.103
+  },
+  {
+   "text": "every",
+   "start": 2.116,
+   "end": 2.399
+  },
+  {
+   "text": "call",
+   "start": 2.412,
+   "end": 3.018
+  }
+ ]
+}

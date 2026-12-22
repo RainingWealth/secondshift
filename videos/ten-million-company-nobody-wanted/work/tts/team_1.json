@@ -1,0 +1,52 @@
+{
+ "id": "team_1",
+ "text": "So the buyer asked to speak with the team.",
+ "duration": 2.468,
+ "words": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.218
+  },
+  {
+   "text": "the",
+   "start": 0.231,
+   "end": 0.385
+  },
+  {
+   "text": "buyer",
+   "start": 0.398,
+   "end": 0.733
+  },
+  {
+   "text": "asked",
+   "start": 0.746,
+   "end": 1.029
+  },
+  {
+   "text": "to",
+   "start": 1.042,
+   "end": 1.133
+  },
+  {
+   "text": "speak",
+   "start": 1.145,
+   "end": 1.506
+  },
+  {
+   "text": "with",
+   "start": 1.519,
+   "end": 1.687
+  },
+  {
+   "text": "the",
+   "start": 1.7,
+   "end": 1.828
+  },
+  {
+   "text": "team",
+   "start": 1.841,
+   "end": 2.447
+  }
+ ]
+}

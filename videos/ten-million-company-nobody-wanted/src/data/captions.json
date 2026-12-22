@@ -1,0 +1,1593 @@
+{
+ "pages": [
+  {
+   "scene": "hook",
+   "seg": "hook_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "He",
+     "s": 0.133,
+     "e": 0.245,
+     "tone": "none"
+    },
+    {
+     "t": "built",
+     "s": 0.258,
+     "e": 0.542,
+     "tone": "none"
+    },
+    {
+     "t": "a",
+     "s": 0.555,
+     "e": 0.645,
+     "tone": "none"
+    },
+    {
+     "t": "ten-million-dollar",
+     "s": 0.658,
+     "e": 1.534,
+     "tone": "none"
+    },
+    {
+     "t": "company.",
+     "s": 1.547,
+     "e": 2.256,
+     "tone": "none"
+    }
+   ],
+   "start": 0.083,
+   "end": 2.603,
+   "text": "He built a ten-million-dollar company."
+  },
+  {
+   "scene": "hook",
+   "seg": "hook_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Then",
+     "s": 2.633,
+     "e": 2.86,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 2.873,
+     "e": 3.002,
+     "tone": "none"
+    },
+    {
+     "t": "buyer",
+     "s": 3.015,
+     "e": 3.375,
+     "tone": "none"
+    },
+    {
+     "t": "asked",
+     "s": 3.388,
+     "e": 3.685,
+     "tone": "none"
+    },
+    {
+     "t": "one",
+     "s": 3.698,
+     "e": 3.93,
+     "tone": "none"
+    },
+    {
+     "t": "question:",
+     "s": 3.942,
+     "e": 4.6,
+     "tone": "none"
+    }
+   ],
+   "start": 2.603,
+   "end": 4.789,
+   "text": "Then the buyer asked one question:"
+  },
+  {
+   "scene": "hook",
+   "seg": "hook_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "\u201cWhat",
+     "s": 4.819,
+     "e": 5.051,
+     "tone": "none"
+    },
+    {
+     "t": "happens",
+     "s": 5.064,
+     "e": 5.502,
+     "tone": "none"
+    },
+    {
+     "t": "when",
+     "s": 5.515,
+     "e": 5.708,
+     "tone": "none"
+    },
+    {
+     "t": "you\u2019re",
+     "s": 5.721,
+     "e": 5.85,
+     "tone": "none"
+    },
+    {
+     "t": "gone?\u201d",
+     "s": 5.863,
+     "e": 6.314,
+     "tone": "red"
+    }
+   ],
+   "start": 4.789,
+   "end": 6.664,
+   "text": "\u201cWhat happens when you\u2019re gone?\u201d"
+  },
+  {
+   "scene": "built",
+   "seg": "built_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "For",
+     "s": 7.567,
+     "e": 7.717,
+     "tone": "none"
+    },
+    {
+     "t": "thirty",
+     "s": 7.73,
+     "e": 8.129,
+     "tone": "none"
+    },
+    {
+     "t": "years,",
+     "s": 8.142,
+     "e": 8.773,
+     "tone": "none"
+    }
+   ],
+   "start": 7.517,
+   "end": 8.988,
+   "text": "For thirty years,"
+  },
+  {
+   "scene": "built",
+   "seg": "built_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "he",
+     "s": 9.018,
+     "e": 9.224,
+     "tone": "none"
+    },
+    {
+     "t": "had",
+     "s": 9.237,
+     "e": 9.444,
+     "tone": "none"
+    },
+    {
+     "t": "been",
+     "s": 9.456,
+     "e": 9.663,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 9.676,
+     "e": 9.792,
+     "tone": "none"
+    },
+    {
+     "t": "answer",
+     "s": 9.804,
+     "e": 10.217,
+     "tone": "none"
+    },
+    {
+     "t": "to",
+     "s": 10.23,
+     "e": 10.371,
+     "tone": "none"
+    },
+    {
+     "t": "everything.",
+     "s": 10.384,
+     "e": 11.145,
+     "tone": "none"
+    }
+   ],
+   "start": 8.988,
+   "end": 11.495,
+   "text": "he had been the answer to everything."
+  },
+  {
+   "scene": "depend",
+   "seg": "depend_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "The",
+     "s": 11.967,
+     "e": 12.096,
+     "tone": "none"
+    },
+    {
+     "t": "biggest",
+     "s": 12.109,
+     "e": 12.547,
+     "tone": "none"
+    },
+    {
+     "t": "customers",
+     "s": 12.56,
+     "e": 13.166,
+     "tone": "amber"
+    },
+    {
+     "t": "called",
+     "s": 13.179,
+     "e": 13.462,
+     "tone": "none"
+    },
+    {
+     "t": "him.",
+     "s": 13.475,
+     "e": 14.016,
+     "tone": "none"
+    }
+   ],
+   "start": 11.917,
+   "end": 14.366,
+   "text": "The biggest customers called him."
+  },
+  {
+   "scene": "depend",
+   "seg": "depend_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Staff",
+     "s": 14.467,
+     "e": 14.901,
+     "tone": "none"
+    },
+    {
+     "t": "waited",
+     "s": 14.914,
+     "e": 15.301,
+     "tone": "none"
+    },
+    {
+     "t": "for",
+     "s": 15.314,
+     "e": 15.494,
+     "tone": "none"
+    },
+    {
+     "t": "his",
+     "s": 15.507,
+     "e": 15.752,
+     "tone": "none"
+    },
+    {
+     "t": "approval.",
+     "s": 15.765,
+     "e": 16.525,
+     "tone": "amber"
+    }
+   ],
+   "start": 14.417,
+   "end": 16.875,
+   "text": "Staff waited for his approval."
+  },
+  {
+   "scene": "depend",
+   "seg": "depend_3",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Even",
+     "s": 17.033,
+     "e": 17.285,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 17.297,
+     "e": 17.401,
+     "tone": "none"
+    },
+    {
+     "t": "way",
+     "s": 17.413,
+     "e": 17.684,
+     "tone": "none"
+    },
+    {
+     "t": "work",
+     "s": 17.697,
+     "e": 17.993,
+     "tone": "none"
+    },
+    {
+     "t": "got",
+     "s": 18.006,
+     "e": 18.238,
+     "tone": "none"
+    },
+    {
+     "t": "done",
+     "s": 18.251,
+     "e": 18.535,
+     "tone": "none"
+    },
+    {
+     "t": "lived",
+     "s": 18.547,
+     "e": 18.895,
+     "tone": "none"
+    },
+    {
+     "t": "mostly",
+     "s": 18.908,
+     "e": 19.398,
+     "tone": "none"
+    },
+    {
+     "t": "in",
+     "s": 19.411,
+     "e": 19.578,
+     "tone": "none"
+    },
+    {
+     "t": "his",
+     "s": 19.591,
+     "e": 19.836,
+     "tone": "none"
+    },
+    {
+     "t": "head.",
+     "s": 19.849,
+     "e": 20.352,
+     "tone": "amber"
+    }
+   ],
+   "start": 16.983,
+   "end": 20.702,
+   "text": "Even the way work got done lived mostly in his head."
+  },
+  {
+   "scene": "buyer",
+   "seg": "buyer_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "He",
+     "s": 21.2,
+     "e": 21.307,
+     "tone": "none"
+    },
+    {
+     "t": "thought",
+     "s": 21.32,
+     "e": 21.603,
+     "tone": "none"
+    },
+    {
+     "t": "buyers",
+     "s": 21.616,
+     "e": 22.041,
+     "tone": "none"
+    },
+    {
+     "t": "would",
+     "s": 22.054,
+     "e": 22.209,
+     "tone": "none"
+    },
+    {
+     "t": "see",
+     "s": 22.222,
+     "e": 22.518,
+     "tone": "none"
+    },
+    {
+     "t": "thirty",
+     "s": 22.531,
+     "e": 22.956,
+     "tone": "none"
+    },
+    {
+     "t": "years",
+     "s": 22.969,
+     "e": 23.291,
+     "tone": "none"
+    },
+    {
+     "t": "of",
+     "s": 23.304,
+     "e": 23.42,
+     "tone": "none"
+    },
+    {
+     "t": "success.",
+     "s": 23.433,
+     "e": 24.271,
+     "tone": "none"
+    }
+   ],
+   "start": 21.15,
+   "end": 24.621,
+   "text": "He thought buyers would see thirty years of success."
+  },
+  {
+   "scene": "buyer",
+   "seg": "buyer_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "They",
+     "s": 24.7,
+     "e": 24.825,
+     "tone": "none"
+    },
+    {
+     "t": "saw",
+     "s": 24.838,
+     "e": 25.096,
+     "tone": "none"
+    },
+    {
+     "t": "a",
+     "s": 25.108,
+     "e": 25.173,
+     "tone": "none"
+    },
+    {
+     "t": "company",
+     "s": 25.186,
+     "e": 25.637,
+     "tone": "none"
+    },
+    {
+     "t": "that",
+     "s": 25.65,
+     "e": 25.843,
+     "tone": "none"
+    },
+    {
+     "t": "might",
+     "s": 25.856,
+     "e": 26.088,
+     "tone": "none"
+    },
+    {
+     "t": "lose",
+     "s": 26.101,
+     "e": 26.423,
+     "tone": "none"
+    },
+    {
+     "t": "its",
+     "s": 26.436,
+     "e": 26.616,
+     "tone": "none"
+    },
+    {
+     "t": "customers,",
+     "s": 26.629,
+     "e": 27.428,
+     "tone": "amber"
+    }
+   ],
+   "start": 24.65,
+   "end": 27.63,
+   "text": "They saw a company that might lose its customers,"
+  },
+  {
+   "scene": "buyer",
+   "seg": "buyer_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "decisions",
+     "s": 27.66,
+     "e": 28.394,
+     "tone": "amber"
+    },
+    {
+     "t": "and",
+     "s": 28.485,
+     "e": 28.549,
+     "tone": "none"
+    },
+    {
+     "t": "momentum",
+     "s": 28.562,
+     "e": 29.155,
+     "tone": "red"
+    },
+    {
+     "t": "when",
+     "s": 29.168,
+     "e": 29.322,
+     "tone": "none"
+    },
+    {
+     "t": "he",
+     "s": 29.335,
+     "e": 29.438,
+     "tone": "none"
+    },
+    {
+     "t": "stepped",
+     "s": 29.451,
+     "e": 29.786,
+     "tone": "none"
+    },
+    {
+     "t": "away.",
+     "s": 29.799,
+     "e": 30.302,
+     "tone": "none"
+    }
+   ],
+   "start": 27.63,
+   "end": 30.652,
+   "text": "decisions and momentum when he stepped away."
+  },
+  {
+   "scene": "team",
+   "seg": "team_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "So",
+     "s": 31.133,
+     "e": 31.351,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 31.364,
+     "e": 31.518,
+     "tone": "none"
+    },
+    {
+     "t": "buyer",
+     "s": 31.531,
+     "e": 31.866,
+     "tone": "none"
+    },
+    {
+     "t": "asked",
+     "s": 31.879,
+     "e": 32.162,
+     "tone": "none"
+    },
+    {
+     "t": "to",
+     "s": 32.175,
+     "e": 32.266,
+     "tone": "none"
+    },
+    {
+     "t": "speak",
+     "s": 32.278,
+     "e": 32.639,
+     "tone": "none"
+    },
+    {
+     "t": "with",
+     "s": 32.652,
+     "e": 32.82,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 32.833,
+     "e": 32.961,
+     "tone": "none"
+    },
+    {
+     "t": "team.",
+     "s": 32.974,
+     "e": 33.58,
+     "tone": "none"
+    }
+   ],
+   "start": 31.083,
+   "end": 33.87,
+   "text": "So the buyer asked to speak with the team."
+  },
+  {
+   "scene": "team",
+   "seg": "team_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "One",
+     "s": 33.9,
+     "e": 34.098,
+     "tone": "none"
+    },
+    {
+     "t": "employee",
+     "s": 34.111,
+     "e": 34.536,
+     "tone": "none"
+    },
+    {
+     "t": "said,",
+     "s": 34.549,
+     "e": 35.039,
+     "tone": "none"
+    },
+    {
+     "t": "\u201cYou\u2019ll",
+     "s": 35.194,
+     "e": 35.438,
+     "tone": "none"
+    },
+    {
+     "t": "need",
+     "s": 35.451,
+     "e": 35.67,
+     "tone": "none"
+    },
+    {
+     "t": "to",
+     "s": 35.683,
+     "e": 35.786,
+     "tone": "none"
+    },
+    {
+     "t": "check",
+     "s": 35.799,
+     "e": 36.07,
+     "tone": "none"
+    },
+    {
+     "t": "with",
+     "s": 36.083,
+     "e": 36.25,
+     "tone": "none"
+    },
+    {
+     "t": "him.\u201d",
+     "s": 36.263,
+     "e": 36.753,
+     "tone": "none"
+    }
+   ],
+   "start": 33.87,
+   "end": 37.103,
+   "text": "One employee said, \u201cYou\u2019ll need to check with him.\u201d"
+  },
+  {
+   "scene": "team",
+   "seg": "team_3",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "A",
+     "s": 37.2,
+     "e": 37.254,
+     "tone": "none"
+    },
+    {
+     "t": "major",
+     "s": 37.267,
+     "e": 37.654,
+     "tone": "none"
+    },
+    {
+     "t": "customer",
+     "s": 37.666,
+     "e": 38.195,
+     "tone": "none"
+    },
+    {
+     "t": "wanted",
+     "s": 38.208,
+     "e": 38.581,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 38.594,
+     "e": 38.685,
+     "tone": "none"
+    },
+    {
+     "t": "founder",
+     "s": 38.697,
+     "e": 39.123,
+     "tone": "amber"
+    },
+    {
+     "t": "on",
+     "s": 39.136,
+     "e": 39.303,
+     "tone": "none"
+    },
+    {
+     "t": "every",
+     "s": 39.316,
+     "e": 39.599,
+     "tone": "none"
+    },
+    {
+     "t": "call.",
+     "s": 39.612,
+     "e": 40.218,
+     "tone": "none"
+    }
+   ],
+   "start": 37.15,
+   "end": 40.568,
+   "text": "A major customer wanted the founder on every call."
+  },
+  {
+   "scene": "plan",
+   "seg": "plan_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "The",
+     "s": 41.033,
+     "e": 41.094,
+     "tone": "none"
+    },
+    {
+     "t": "handover",
+     "s": 41.107,
+     "e": 41.661,
+     "tone": "none"
+    },
+    {
+     "t": "plan",
+     "s": 41.674,
+     "e": 41.958,
+     "tone": "none"
+    },
+    {
+     "t": "was",
+     "s": 41.971,
+     "e": 42.202,
+     "tone": "none"
+    },
+    {
+     "t": "mostly:",
+     "s": 42.215,
+     "e": 42.885,
+     "tone": "none"
+    },
+    {
+     "t": "\u201cI\u2019ll",
+     "s": 43.092,
+     "e": 43.298,
+     "tone": "none"
+    }
+   ],
+   "start": 40.983,
+   "end": 43.281,
+   "text": "The handover plan was mostly: \u201cI\u2019ll"
+  },
+  {
+   "scene": "plan",
+   "seg": "plan_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "explain",
+     "s": 43.311,
+     "e": 43.775,
+     "tone": "none"
+    },
+    {
+     "t": "it",
+     "s": 43.788,
+     "e": 43.929,
+     "tone": "none"
+    },
+    {
+     "t": "when",
+     "s": 43.942,
+     "e": 44.135,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 44.148,
+     "e": 44.251,
+     "tone": "none"
+    },
+    {
+     "t": "time",
+     "s": 44.264,
+     "e": 44.587,
+     "tone": "none"
+    },
+    {
+     "t": "comes.\u201d",
+     "s": 44.599,
+     "e": 45.257,
+     "tone": "none"
+    }
+   ],
+   "start": 43.281,
+   "end": 45.607,
+   "text": "explain it when the time comes.\u201d"
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "That",
+     "s": 46.6,
+     "e": 46.813,
+     "tone": "none"
+    },
+    {
+     "t": "was",
+     "s": 46.825,
+     "e": 47.019,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 47.032,
+     "e": 47.135,
+     "tone": "none"
+    },
+    {
+     "t": "moment",
+     "s": 47.148,
+     "e": 47.586,
+     "tone": "none"
+    },
+    {
+     "t": "he",
+     "s": 47.599,
+     "e": 47.766,
+     "tone": "none"
+    },
+    {
+     "t": "understood.",
+     "s": 47.779,
+     "e": 48.63,
+     "tone": "none"
+    }
+   ],
+   "start": 46.55,
+   "end": 48.98,
+   "text": "That was the moment he understood."
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "He",
+     "s": 49.167,
+     "e": 49.26,
+     "tone": "none"
+    },
+    {
+     "t": "hadn\u2019t",
+     "s": 49.273,
+     "e": 49.608,
+     "tone": "none"
+    },
+    {
+     "t": "built",
+     "s": 49.621,
+     "e": 49.891,
+     "tone": "none"
+    },
+    {
+     "t": "a",
+     "s": 49.904,
+     "e": 49.981,
+     "tone": "none"
+    },
+    {
+     "t": "business",
+     "s": 49.994,
+     "e": 50.51,
+     "tone": "none"
+    },
+    {
+     "t": "that",
+     "s": 50.523,
+     "e": 50.742,
+     "tone": "none"
+    },
+    {
+     "t": "could",
+     "s": 50.755,
+     "e": 51.0,
+     "tone": "none"
+    },
+    {
+     "t": "run",
+     "s": 51.012,
+     "e": 51.257,
+     "tone": "none"
+    },
+    {
+     "t": "without",
+     "s": 51.27,
+     "e": 51.592,
+     "tone": "none"
+    },
+    {
+     "t": "him.",
+     "s": 51.605,
+     "e": 52.146,
+     "tone": "none"
+    }
+   ],
+   "start": 49.117,
+   "end": 52.437,
+   "text": "He hadn\u2019t built a business that could run without him."
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_3",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "He\u2019d",
+     "s": 52.467,
+     "e": 52.673,
+     "tone": "none"
+    },
+    {
+     "t": "built",
+     "s": 52.686,
+     "e": 52.982,
+     "tone": "none"
+    },
+    {
+     "t": "a",
+     "s": 52.995,
+     "e": 53.085,
+     "tone": "none"
+    },
+    {
+     "t": "business",
+     "s": 53.098,
+     "e": 53.601,
+     "tone": "none"
+    },
+    {
+     "t": "around",
+     "s": 53.614,
+     "e": 53.962,
+     "tone": "none"
+    },
+    {
+     "t": "him.",
+     "s": 53.974,
+     "e": 54.49,
+     "tone": "none"
+    }
+   ],
+   "start": 52.437,
+   "end": 54.84,
+   "text": "He\u2019d built a business around him."
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_4",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "A",
+     "s": 55.2,
+     "e": 55.271,
+     "tone": "none"
+    },
+    {
+     "t": "buyer",
+     "s": 55.284,
+     "e": 55.657,
+     "tone": "none"
+    },
+    {
+     "t": "isn\u2019t",
+     "s": 55.67,
+     "e": 56.031,
+     "tone": "none"
+    },
+    {
+     "t": "only",
+     "s": 56.044,
+     "e": 56.34,
+     "tone": "none"
+    },
+    {
+     "t": "buying",
+     "s": 56.353,
+     "e": 56.662,
+     "tone": "none"
+    },
+    {
+     "t": "past",
+     "s": 56.675,
+     "e": 57.01,
+     "tone": "none"
+    },
+    {
+     "t": "results.",
+     "s": 57.023,
+     "e": 57.783,
+     "tone": "none"
+    }
+   ],
+   "start": 55.15,
+   "end": 58.07,
+   "text": "A buyer isn\u2019t only buying past results."
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_5",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "They",
+     "s": 58.1,
+     "e": 58.185,
+     "tone": "none"
+    },
+    {
+     "t": "need",
+     "s": 58.198,
+     "e": 58.43,
+     "tone": "none"
+    },
+    {
+     "t": "to",
+     "s": 58.443,
+     "e": 58.533,
+     "tone": "none"
+    },
+    {
+     "t": "see",
+     "s": 58.546,
+     "e": 58.842,
+     "tone": "none"
+    },
+    {
+     "t": "how",
+     "s": 58.855,
+     "e": 59.048,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 59.061,
+     "e": 59.177,
+     "tone": "none"
+    },
+    {
+     "t": "company",
+     "s": 59.19,
+     "e": 59.654,
+     "tone": "none"
+    },
+    {
+     "t": "can",
+     "s": 59.667,
+     "e": 59.886,
+     "tone": "none"
+    }
+   ],
+   "start": 58.07,
+   "end": 59.869,
+   "text": "They need to see how the company can"
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_5",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "keep",
+     "s": 59.899,
+     "e": 60.157,
+     "tone": "none"
+    },
+    {
+     "t": "working",
+     "s": 60.169,
+     "e": 60.556,
+     "tone": "none"
+    },
+    {
+     "t": "after",
+     "s": 60.569,
+     "e": 60.878,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 60.891,
+     "e": 60.981,
+     "tone": "none"
+    },
+    {
+     "t": "founder",
+     "s": 60.994,
+     "e": 61.342,
+     "tone": "amber"
+    },
+    {
+     "t": "leaves.",
+     "s": 61.355,
+     "e": 61.986,
+     "tone": "red"
+    }
+   ],
+   "start": 59.869,
+   "end": 62.336,
+   "text": "keep working after the founder leaves."
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_6",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Start",
+     "s": 62.767,
+     "e": 63.156,
+     "tone": "none"
+    },
+    {
+     "t": "with",
+     "s": 63.169,
+     "e": 63.362,
+     "tone": "none"
+    },
+    {
+     "t": "three",
+     "s": 63.375,
+     "e": 63.659,
+     "tone": "none"
+    },
+    {
+     "t": "questions:",
+     "s": 63.671,
+     "e": 64.509,
+     "tone": "none"
+    }
+   ],
+   "start": 62.717,
+   "end": 64.859,
+   "text": "Start with three questions:"
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_7",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Who",
+     "s": 64.933,
+     "e": 65.108,
+     "tone": "none"
+    },
+    {
+     "t": "owns",
+     "s": 65.121,
+     "e": 65.508,
+     "tone": "none"
+    },
+    {
+     "t": "each",
+     "s": 65.52,
+     "e": 65.843,
+     "tone": "none"
+    },
+    {
+     "t": "key",
+     "s": 65.855,
+     "e": 66.126,
+     "tone": "none"
+    },
+    {
+     "t": "relationship?",
+     "s": 66.139,
+     "e": 67.183,
+     "tone": "amber"
+    }
+   ],
+   "start": 64.883,
+   "end": 67.533,
+   "text": "Who owns each key relationship?"
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_8",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Can",
+     "s": 67.9,
+     "e": 68.032,
+     "tone": "none"
+    },
+    {
+     "t": "someone",
+     "s": 68.045,
+     "e": 68.483,
+     "tone": "none"
+    },
+    {
+     "t": "else",
+     "s": 68.496,
+     "e": 68.779,
+     "tone": "none"
+    },
+    {
+     "t": "run",
+     "s": 68.792,
+     "e": 69.024,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 69.037,
+     "e": 69.153,
+     "tone": "none"
+    },
+    {
+     "t": "critical",
+     "s": 69.166,
+     "e": 69.655,
+     "tone": "amber"
+    },
+    {
+     "t": "work?",
+     "s": 69.668,
+     "e": 70.184,
+     "tone": "none"
+    }
+   ],
+   "start": 67.85,
+   "end": 70.534,
+   "text": "Can someone else run the critical work?"
+  },
+  {
+   "scene": "lesson",
+   "seg": "lesson_9",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Are",
+     "s": 70.833,
+     "e": 70.942,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 70.955,
+     "e": 71.084,
+     "tone": "none"
+    },
+    {
+     "t": "decisions",
+     "s": 71.097,
+     "e": 71.741,
+     "tone": "amber"
+    },
+    {
+     "t": "and",
+     "s": 71.754,
+     "e": 71.921,
+     "tone": "none"
+    },
+    {
+     "t": "processes",
+     "s": 71.934,
+     "e": 72.63,
+     "tone": "none"
+    },
+    {
+     "t": "written",
+     "s": 72.643,
+     "e": 72.991,
+     "tone": "amber"
+    },
+    {
+     "t": "down?",
+     "s": 73.004,
+     "e": 73.506,
+     "tone": "none"
+    }
+   ],
+   "start": 70.783,
+   "end": 73.856,
+   "text": "Are the decisions and processes written down?"
+  },
+  {
+   "scene": "cta",
+   "seg": "cta_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "If",
+     "s": 74.967,
+     "e": 75.094,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 75.107,
+     "e": 75.236,
+     "tone": "none"
+    },
+    {
+     "t": "answer",
+     "s": 75.249,
+     "e": 75.648,
+     "tone": "none"
+    },
+    {
+     "t": "is",
+     "s": 75.661,
+     "e": 75.842,
+     "tone": "none"
+    },
+    {
+     "t": "always",
+     "s": 75.854,
+     "e": 76.164,
+     "tone": "none"
+    },
+    {
+     "t": "\u201cthe",
+     "s": 76.177,
+     "e": 76.293,
+     "tone": "none"
+    },
+    {
+     "t": "founder,\u201d",
+     "s": 76.305,
+     "e": 76.911,
+     "tone": "amber"
+    }
+   ],
+   "start": 74.917,
+   "end": 77.126,
+   "text": "If the answer is always \u201cthe founder,\u201d"
+  },
+  {
+   "scene": "cta",
+   "seg": "cta_1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "start",
+     "s": 77.156,
+     "e": 77.543,
+     "tone": "none"
+    },
+    {
+     "t": "fixing",
+     "s": 77.555,
+     "e": 78.032,
+     "tone": "none"
+    },
+    {
+     "t": "that",
+     "s": 78.045,
+     "e": 78.264,
+     "tone": "none"
+    },
+    {
+     "t": "before",
+     "s": 78.277,
+     "e": 78.625,
+     "tone": "none"
+    },
+    {
+     "t": "you",
+     "s": 78.638,
+     "e": 78.78,
+     "tone": "none"
+    },
+    {
+     "t": "plan",
+     "s": 78.793,
+     "e": 79.076,
+     "tone": "none"
+    },
+    {
+     "t": "your",
+     "s": 79.089,
+     "e": 79.231,
+     "tone": "none"
+    },
+    {
+     "t": "exit.",
+     "s": 79.244,
+     "e": 79.888,
+     "tone": "cyan"
+    }
+   ],
+   "start": 77.126,
+   "end": 80.238,
+   "text": "start fixing that before you plan your exit."
+  },
+  {
+   "scene": "cta",
+   "seg": "cta_2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Want",
+     "s": 80.567,
+     "e": 80.789,
+     "tone": "none"
+    },
+    {
+     "t": "to",
+     "s": 80.802,
+     "e": 80.918,
+     "tone": "none"
+    },
+    {
+     "t": "assess",
+     "s": 80.931,
+     "e": 81.369,
+     "tone": "none"
+    },
+    {
+     "t": "how",
+     "s": 81.382,
+     "e": 81.601,
+     "tone": "none"
+    },
+    {
+     "t": "transferable",
+     "s": 81.614,
+     "e": 82.309,
+     "tone": "none"
+    },
+    {
+     "t": "your",
+     "s": 82.322,
+     "e": 82.451,
+     "tone": "none"
+    },
+    {
+     "t": "business",
+     "s": 82.464,
+     "e": 82.928,
+     "tone": "none"
+    },
+    {
+     "t": "is?",
+     "s": 82.941,
+     "e": 83.405,
+     "tone": "none"
+    }
+   ],
+   "start": 80.517,
+   "end": 83.737,
+   "text": "Want to assess how transferable your business is?"
+  },
+  {
+   "scene": "cta",
+   "seg": "cta_3",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Message",
+     "s": 83.767,
+     "e": 84.274,
+     "tone": "none"
+    },
+    {
+     "t": "EXIT",
+     "s": 84.287,
+     "e": 84.674,
+     "tone": "cyan"
+    },
+    {
+     "t": "to",
+     "s": 84.686,
+     "e": 84.802,
+     "tone": "none"
+    },
+    {
+     "t": "discuss",
+     "s": 84.815,
+     "e": 85.292,
+     "tone": "none"
+    },
+    {
+     "t": "a",
+     "s": 85.305,
+     "e": 85.395,
+     "tone": "none"
+    }
+   ],
+   "start": 83.737,
+   "end": 85.378,
+   "text": "Message EXIT to discuss a"
+  },
+  {
+   "scene": "cta",
+   "seg": "cta_3",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "business",
+     "s": 85.408,
+     "e": 85.949,
+     "tone": "none"
+    },
+    {
+     "t": "exit-readiness",
+     "s": 85.962,
+     "e": 86.761,
+     "tone": "none"
+    },
+    {
+     "t": "review.",
+     "s": 86.774,
+     "e": 87.393,
+     "tone": "none"
+    }
+   ],
+   "start": 85.378,
+   "end": 87.743,
+   "text": "business exit-readiness review."
+  }
+ ]
+}
