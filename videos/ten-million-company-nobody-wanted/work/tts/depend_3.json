@@ -1,0 +1,62 @@
+{
+ "id": "depend_3",
+ "text": "Even the way work got done lived mostly in his head.",
+ "duration": 3.436,
+ "words": [
+  {
+   "text": "Even",
+   "start": 0.0,
+   "end": 0.252
+  },
+  {
+   "text": "the",
+   "start": 0.264,
+   "end": 0.368
+  },
+  {
+   "text": "way",
+   "start": 0.38,
+   "end": 0.651
+  },
+  {
+   "text": "work",
+   "start": 0.664,
+   "end": 0.96
+  },
+  {
+   "text": "got",
+   "start": 0.973,
+   "end": 1.205
+  },
+  {
+   "text": "done",
+   "start": 1.218,
+   "end": 1.502
+  },
+  {
+   "text": "lived",
+   "start": 1.514,
+   "end": 1.862
+  },
+  {
+   "text": "mostly",
+   "start": 1.875,
+   "end": 2.365
+  },
+  {
+   "text": "in",
+   "start": 2.378,
+   "end": 2.545
+  },
+  {
+   "text": "his",
+   "start": 2.558,
+   "end": 2.803
+  },
+  {
+   "text": "head",
+   "start": 2.816,
+   "end": 3.319
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "lesson_9",
+ "text": "Are the decisions and processes written down?",
+ "duration": 2.718,
+ "words": [
+  {
+   "text": "Are",
+   "start": 0.0,
+   "end": 0.109
+  },
+  {
+   "text": "the",
+   "start": 0.122,
+   "end": 0.251
+  },
+  {
+   "text": "decisions",
+   "start": 0.264,
+   "end": 0.908
+  },
+  {
+   "text": "and",
+   "start": 0.921,
+   "end": 1.088
+  },
+  {
+   "text": "processes",
+   "start": 1.101,
+   "end": 1.797
+  },
+  {
+   "text": "written",
+   "start": 1.81,
+   "end": 2.158
+  },
+  {
+   "text": "down",
+   "start": 2.171,
+   "end": 2.673
+  }
+ ]
+}

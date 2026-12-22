@@ -1,0 +1,37 @@
+{
+ "id": "lesson_3",
+ "text": "He\u2019d built a business around him.",
+ "duration": 2.046,
+ "words": [
+  {
+   "text": "He\u2019d",
+   "start": 0.0,
+   "end": 0.206
+  },
+  {
+   "text": "built",
+   "start": 0.219,
+   "end": 0.515
+  },
+  {
+   "text": "a",
+   "start": 0.528,
+   "end": 0.618
+  },
+  {
+   "text": "business",
+   "start": 0.631,
+   "end": 1.134
+  },
+  {
+   "text": "around",
+   "start": 1.147,
+   "end": 1.495
+  },
+  {
+   "text": "him",
+   "start": 1.507,
+   "end": 2.023
+  }
+ ]
+}

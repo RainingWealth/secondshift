@@ -1,0 +1,82 @@
+{
+ "id": "cta_1",
+ "text": "If the answer is always \u201cthe founder,\u201d start fixing that before you plan your exit.",
+ "duration": 5.005,
+ "words": [
+  {
+   "text": "If",
+   "start": 0.0,
+   "end": 0.127
+  },
+  {
+   "text": "the",
+   "start": 0.14,
+   "end": 0.269
+  },
+  {
+   "text": "answer",
+   "start": 0.282,
+   "end": 0.681
+  },
+  {
+   "text": "is",
+   "start": 0.694,
+   "end": 0.875
+  },
+  {
+   "text": "always",
+   "start": 0.887,
+   "end": 1.197
+  },
+  {
+   "text": "the",
+   "start": 1.21,
+   "end": 1.326
+  },
+  {
+   "text": "founder",
+   "start": 1.338,
+   "end": 1.944
+  },
+  {
+   "text": "start",
+   "start": 2.189,
+   "end": 2.576
+  },
+  {
+   "text": "fixing",
+   "start": 2.588,
+   "end": 3.065
+  },
+  {
+   "text": "that",
+   "start": 3.078,
+   "end": 3.297
+  },
+  {
+   "text": "before",
+   "start": 3.31,
+   "end": 3.658
+  },
+  {
+   "text": "you",
+   "start": 3.671,
+   "end": 3.813
+  },
+  {
+   "text": "plan",
+   "start": 3.826,
+   "end": 4.109
+  },
+  {
+   "text": "your",
+   "start": 4.122,
+   "end": 4.264
+  },
+  {
+   "text": "exit",
+   "start": 4.277,
+   "end": 4.921
+  }
+ ]
+}

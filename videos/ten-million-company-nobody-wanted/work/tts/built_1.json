@@ -1,0 +1,57 @@
+{
+ "id": "built_1",
+ "text": "For thirty years, he had been the answer to everything.",
+ "duration": 3.637,
+ "words": [
+  {
+   "text": "For",
+   "start": 0.0,
+   "end": 0.15
+  },
+  {
+   "text": "thirty",
+   "start": 0.163,
+   "end": 0.562
+  },
+  {
+   "text": "years",
+   "start": 0.575,
+   "end": 1.206
+  },
+  {
+   "text": "he",
+   "start": 1.451,
+   "end": 1.657
+  },
+  {
+   "text": "had",
+   "start": 1.67,
+   "end": 1.877
+  },
+  {
+   "text": "been",
+   "start": 1.889,
+   "end": 2.096
+  },
+  {
+   "text": "the",
+   "start": 2.109,
+   "end": 2.225
+  },
+  {
+   "text": "answer",
+   "start": 2.237,
+   "end": 2.65
+  },
+  {
+   "text": "to",
+   "start": 2.663,
+   "end": 2.804
+  },
+  {
+   "text": "everything",
+   "start": 2.817,
+   "end": 3.578
+  }
+ ]
+}

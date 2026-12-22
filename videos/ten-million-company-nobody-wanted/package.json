@@ -1,0 +1,32 @@
+{
+  "name": "ten-million-company-nobody-wanted",
+  "version": "1.0.0",
+  "private": true,
+  "description": "I Built a $10 Million Company Nobody Wanted to Buy (9:16 explainer)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "assets": "python3 scripts/narration.py && python3 scripts/build_timeline.py && python3 scripts/make_sfx.py && python3 scripts/compose_music.py && python3 scripts/export_narration.py",
+    "timeline": "python3 scripts/build_timeline.py",
+    "stills": "bash scripts/stills_at.sh",
+    "render:draft": "bash -c 'slug=$(python3 scripts/slug.py) && remotion render src/index.ts Main output/${slug}-draft.mp4 --scale=0.5 --crf=26'",
+    "render": "bash -c 'slug=$(python3 scripts/slug.py) && remotion render src/index.ts Main output/${slug}-raw.mp4'",
+    "thumbnail": "bash -c 'mkdir -p output && remotion still src/index.ts Thumbnail output/thumbnail.png --frame=0'",
+    "charsheet": "bash -c 'mkdir -p output && remotion still src/index.ts CharacterSheet output/character-sheet.png --frame=0'",
+    "master": "python3 scripts/master.py",
+    "qa": "python3 scripts/qa_transcribe.py",
+    "check": "python3 scripts/check_figures.py && python3 scripts/check_copy.py && python3 scripts/spellcheck.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.546",
+    "@remotion/fonts": "4.0.546",
+    "@remotion/media": "4.0.546",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.546"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

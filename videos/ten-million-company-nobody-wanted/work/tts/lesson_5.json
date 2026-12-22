@@ -1,0 +1,77 @@
+{
+ "id": "lesson_5",
+ "text": "They need to see how the company can keep working after the founder leaves.",
+ "duration": 3.967,
+ "words": [
+  {
+   "text": "They",
+   "start": 0.0,
+   "end": 0.085
+  },
+  {
+   "text": "need",
+   "start": 0.098,
+   "end": 0.33
+  },
+  {
+   "text": "to",
+   "start": 0.343,
+   "end": 0.433
+  },
+  {
+   "text": "see",
+   "start": 0.446,
+   "end": 0.742
+  },
+  {
+   "text": "how",
+   "start": 0.755,
+   "end": 0.948
+  },
+  {
+   "text": "the",
+   "start": 0.961,
+   "end": 1.077
+  },
+  {
+   "text": "company",
+   "start": 1.09,
+   "end": 1.554
+  },
+  {
+   "text": "can",
+   "start": 1.567,
+   "end": 1.786
+  },
+  {
+   "text": "keep",
+   "start": 1.799,
+   "end": 2.057
+  },
+  {
+   "text": "working",
+   "start": 2.069,
+   "end": 2.456
+  },
+  {
+   "text": "after",
+   "start": 2.469,
+   "end": 2.778
+  },
+  {
+   "text": "the",
+   "start": 2.791,
+   "end": 2.881
+  },
+  {
+   "text": "founder",
+   "start": 2.894,
+   "end": 3.242
+  },
+  {
+   "text": "leaves",
+   "start": 3.255,
+   "end": 3.886
+  }
+ ]
+}

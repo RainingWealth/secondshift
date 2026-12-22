@@ -1,0 +1,32 @@
+{
+ "id": "depend_2",
+ "text": "Staff waited for his approval.",
+ "duration": 2.113,
+ "words": [
+  {
+   "text": "Staff",
+   "start": 0.0,
+   "end": 0.434
+  },
+  {
+   "text": "waited",
+   "start": 0.447,
+   "end": 0.834
+  },
+  {
+   "text": "for",
+   "start": 0.847,
+   "end": 1.027
+  },
+  {
+   "text": "his",
+   "start": 1.04,
+   "end": 1.285
+  },
+  {
+   "text": "approval",
+   "start": 1.298,
+   "end": 2.058
+  }
+ ]
+}

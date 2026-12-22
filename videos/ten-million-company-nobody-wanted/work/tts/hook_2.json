@@ -1,0 +1,62 @@
+{
+ "id": "hook_2",
+ "text": "Then the buyer asked one question: \u201cWhat happens when you\u2019re gone?\u201d",
+ "duration": 3.76,
+ "words": [
+  {
+   "text": "Then",
+   "start": 0.0,
+   "end": 0.227
+  },
+  {
+   "text": "the",
+   "start": 0.24,
+   "end": 0.369
+  },
+  {
+   "text": "buyer",
+   "start": 0.382,
+   "end": 0.742
+  },
+  {
+   "text": "asked",
+   "start": 0.755,
+   "end": 1.052
+  },
+  {
+   "text": "one",
+   "start": 1.065,
+   "end": 1.297
+  },
+  {
+   "text": "question",
+   "start": 1.309,
+   "end": 1.967
+  },
+  {
+   "text": "What",
+   "start": 2.186,
+   "end": 2.418
+  },
+  {
+   "text": "happens",
+   "start": 2.431,
+   "end": 2.869
+  },
+  {
+   "text": "when",
+   "start": 2.882,
+   "end": 3.075
+  },
+  {
+   "text": "you\u2019re",
+   "start": 3.088,
+   "end": 3.217
+  },
+  {
+   "text": "gone",
+   "start": 3.23,
+   "end": 3.681
+  }
+ ]
+}

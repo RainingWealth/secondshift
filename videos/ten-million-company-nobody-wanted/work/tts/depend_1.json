@@ -1,0 +1,32 @@
+{
+ "id": "depend_1",
+ "text": "The biggest customers called him.",
+ "duration": 2.038,
+ "words": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.129
+  },
+  {
+   "text": "biggest",
+   "start": 0.142,
+   "end": 0.58
+  },
+  {
+   "text": "customers",
+   "start": 0.593,
+   "end": 1.199
+  },
+  {
+   "text": "called",
+   "start": 1.212,
+   "end": 1.495
+  },
+  {
+   "text": "him",
+   "start": 1.508,
+   "end": 2.049
+  }
+ ]
+}

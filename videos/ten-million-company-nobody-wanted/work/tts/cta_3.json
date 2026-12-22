@@ -1,0 +1,52 @@
+{
+ "id": "cta_3",
+ "text": "Message EXIT to discuss a business exit-readiness review.",
+ "duration": 3.81,
+ "words": [
+  {
+   "text": "Message",
+   "start": 0.0,
+   "end": 0.507
+  },
+  {
+   "text": "EXIT",
+   "start": 0.52,
+   "end": 0.907
+  },
+  {
+   "text": "to",
+   "start": 0.92,
+   "end": 1.036
+  },
+  {
+   "text": "discuss",
+   "start": 1.048,
+   "end": 1.525
+  },
+  {
+   "text": "a",
+   "start": 1.538,
+   "end": 1.628
+  },
+  {
+   "text": "business",
+   "start": 1.641,
+   "end": 2.182
+  },
+  {
+   "text": "exit",
+   "start": 2.195,
+   "end": 2.621
+  },
+  {
+   "text": "readiness",
+   "start": 2.633,
+   "end": 3.123
+  },
+  {
+   "text": "review",
+   "start": 3.136,
+   "end": 3.729
+  }
+ ]
+}
