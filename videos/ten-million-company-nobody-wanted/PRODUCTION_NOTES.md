@@ -28,7 +28,6 @@ Art: original SVG in code. Voice: Edge TTS en-SG-WayneNeural. Music: original sc
 Effects: synthesised. Fonts: Inter (OFL).
 
 ## Open before publishing
-- Checkpoint approval (hook plus payoff).
 - Listen on a phone: nobody has heard the voice.
 - Compliance review.
 - Re-voice through licensed Azure before paid ads; the Edge route is unofficial.

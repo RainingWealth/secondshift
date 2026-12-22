@@ -13,7 +13,7 @@ export const Thumbnail: React.FC = () => <Canvas>
     <rect x="300" y="1200" width="480" height="110" rx="12" fill="none" stroke={C.redDeep} strokeWidth="11"/>
     <Label x={540} y={1284} size={82} anchor="middle" fill={C.redDeep} weight={900}>{COPY.stamp}</Label>
   </g>
-  <CaseLabel x={540} y={290} anchor="middle"/>
-  <Headline lines={COPY.opening} f={100} at={0} y={430} size={108} accent={1} accentFill={C.red}/>
+  <CaseLabel x={540} y={240} anchor="middle"/>
+  <Headline lines={COPY.opening} f={100} at={0} y={342} size={108} accent={1} accentFill={C.red}/>
 </Canvas>;
 export default Thumbnail;
