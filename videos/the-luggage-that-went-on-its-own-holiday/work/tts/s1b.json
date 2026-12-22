@@ -1,0 +1,22 @@
+{
+ "id": "s1b",
+ "text": "We're in Switzerland!",
+ "duration": 1.435,
+ "words": [
+  {
+   "text": "We're",
+   "start": 0.0,
+   "end": 0.288
+  },
+  {
+   "text": "in",
+   "start": 0.301,
+   "end": 0.434
+  },
+  {
+   "text": "Switzerland",
+   "start": 0.447,
+   "end": 1.405
+  }
+ ]
+}

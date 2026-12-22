@@ -1,0 +1,42 @@
+{
+ "id": "s2b",
+ "text": "They had packed everything for the snow.",
+ "duration": 2.057,
+ "words": [
+  {
+   "text": "They",
+   "start": 0.0,
+   "end": 0.127
+  },
+  {
+   "text": "had",
+   "start": 0.139,
+   "end": 0.346
+  },
+  {
+   "text": "packed",
+   "start": 0.358,
+   "end": 0.629
+  },
+  {
+   "text": "everything",
+   "start": 0.642,
+   "end": 1.067
+  },
+  {
+   "text": "for",
+   "start": 1.08,
+   "end": 1.235
+  },
+  {
+   "text": "the",
+   "start": 1.248,
+   "end": 1.325
+  },
+  {
+   "text": "snow",
+   "start": 1.338,
+   "end": 1.944
+  }
+ ]
+}

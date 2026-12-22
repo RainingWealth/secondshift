@@ -1,0 +1,1008 @@
+{
+ "pages": [
+  {
+   "scene": "S1",
+   "seg": "s1a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Spain?!",
+     "s": 0.333,
+     "e": 1.097,
+     "tone": "amber"
+    }
+   ],
+   "start": 0.283,
+   "end": 1.37,
+   "text": "Spain?!"
+  },
+  {
+   "scene": "S1",
+   "seg": "s1b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "We're",
+     "s": 1.4,
+     "e": 1.688,
+     "tone": "none"
+    },
+    {
+     "t": "in",
+     "s": 1.701,
+     "e": 1.834,
+     "tone": "none"
+    },
+    {
+     "t": "Switzerland!",
+     "s": 1.847,
+     "e": 2.805,
+     "tone": "cyan"
+    }
+   ],
+   "start": 1.37,
+   "end": 3.155,
+   "text": "We're in Switzerland!"
+  },
+  {
+   "scene": "S2",
+   "seg": "s2a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "It",
+     "s": 4.7,
+     "e": 4.774,
+     "tone": "none"
+    },
+    {
+     "t": "was",
+     "s": 4.787,
+     "e": 4.942,
+     "tone": "none"
+    },
+    {
+     "t": "supposed",
+     "s": 4.955,
+     "e": 5.457,
+     "tone": "none"
+    },
+    {
+     "t": "to",
+     "s": 5.47,
+     "e": 5.586,
+     "tone": "none"
+    },
+    {
+     "t": "be",
+     "s": 5.599,
+     "e": 5.754,
+     "tone": "none"
+    },
+    {
+     "t": "their",
+     "s": 5.767,
+     "e": 5.947,
+     "tone": "none"
+    },
+    {
+     "t": "dream",
+     "s": 5.96,
+     "e": 6.308,
+     "tone": "none"
+    },
+    {
+     "t": "winter",
+     "s": 6.321,
+     "e": 6.669,
+     "tone": "none"
+    },
+    {
+     "t": "holiday.",
+     "s": 6.681,
+     "e": 7.416,
+     "tone": "amber"
+    }
+   ],
+   "start": 4.65,
+   "end": 7.766,
+   "text": "It was supposed to be their dream winter holiday."
+  },
+  {
+   "scene": "S2",
+   "seg": "s2b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "They",
+     "s": 7.9,
+     "e": 8.027,
+     "tone": "none"
+    },
+    {
+     "t": "had",
+     "s": 8.039,
+     "e": 8.246,
+     "tone": "none"
+    },
+    {
+     "t": "packed",
+     "s": 8.258,
+     "e": 8.529,
+     "tone": "none"
+    },
+    {
+     "t": "everything",
+     "s": 8.542,
+     "e": 8.967,
+     "tone": "none"
+    },
+    {
+     "t": "for",
+     "s": 8.98,
+     "e": 9.135,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 9.148,
+     "e": 9.225,
+     "tone": "none"
+    },
+    {
+     "t": "snow.",
+     "s": 9.238,
+     "e": 9.844,
+     "tone": "none"
+    }
+   ],
+   "start": 7.85,
+   "end": 10.194,
+   "text": "They had packed everything for the snow."
+  },
+  {
+   "scene": "S3",
+   "seg": "s3a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "They",
+     "s": 10.867,
+     "e": 11.005,
+     "tone": "none"
+    },
+    {
+     "t": "watched",
+     "s": 11.018,
+     "e": 11.327,
+     "tone": "none"
+    },
+    {
+     "t": "suitcase",
+     "s": 11.34,
+     "e": 11.933,
+     "tone": "amber"
+    },
+    {
+     "t": "after",
+     "s": 11.945,
+     "e": 12.268,
+     "tone": "none"
+    },
+    {
+     "t": "suitcase",
+     "s": 12.281,
+     "e": 12.86,
+     "tone": "amber"
+    },
+    {
+     "t": "go",
+     "s": 12.873,
+     "e": 13.092,
+     "tone": "none"
+    },
+    {
+     "t": "by.",
+     "s": 13.105,
+     "e": 13.582,
+     "tone": "none"
+    }
+   ],
+   "start": 10.817,
+   "end": 13.932,
+   "text": "They watched suitcase after suitcase go by."
+  },
+  {
+   "scene": "S3",
+   "seg": "s3b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Then",
+     "s": 14.133,
+     "e": 14.4,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 14.413,
+     "e": 14.542,
+     "tone": "none"
+    },
+    {
+     "t": "carousel",
+     "s": 14.555,
+     "e": 15.083,
+     "tone": "none"
+    },
+    {
+     "t": "stopped.",
+     "s": 15.096,
+     "e": 15.728,
+     "tone": "none"
+    }
+   ],
+   "start": 14.083,
+   "end": 16.078,
+   "text": "Then the carousel stopped."
+  },
+  {
+   "scene": "S3",
+   "seg": "s3c",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Their",
+     "s": 16.567,
+     "e": 16.728,
+     "tone": "none"
+    },
+    {
+     "t": "luggage",
+     "s": 16.741,
+     "e": 17.205,
+     "tone": "red"
+    },
+    {
+     "t": "was",
+     "s": 17.218,
+     "e": 17.476,
+     "tone": "red"
+    },
+    {
+     "t": "nowhere.",
+     "s": 17.489,
+     "e": 18.236,
+     "tone": "red"
+    }
+   ],
+   "start": 16.517,
+   "end": 18.586,
+   "text": "Their luggage was nowhere."
+  },
+  {
+   "scene": "S3",
+   "seg": "s3d",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Maybe",
+     "s": 18.967,
+     "e": 19.323,
+     "tone": "none"
+    },
+    {
+     "t": "it's",
+     "s": 19.335,
+     "e": 19.537,
+     "tone": "none"
+    },
+    {
+     "t": "coming",
+     "s": 19.55,
+     "e": 19.954,
+     "tone": "none"
+    },
+    {
+     "t": "on",
+     "s": 19.967,
+     "e": 20.118,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 20.131,
+     "e": 20.207,
+     "tone": "none"
+    },
+    {
+     "t": "next",
+     "s": 20.219,
+     "e": 20.548,
+     "tone": "none"
+    },
+    {
+     "t": "belt?",
+     "s": 20.56,
+     "e": 21.09,
+     "tone": "none"
+    }
+   ],
+   "start": 18.917,
+   "end": 21.44,
+   "text": "Maybe it's coming on the next belt?"
+  },
+  {
+   "scene": "S4",
+   "seg": "s4a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "The",
+     "s": 23.133,
+     "e": 23.299,
+     "tone": "none"
+    },
+    {
+     "t": "airline",
+     "s": 23.312,
+     "e": 23.763,
+     "tone": "none"
+    },
+    {
+     "t": "checked.",
+     "s": 23.776,
+     "e": 24.317,
+     "tone": "none"
+    }
+   ],
+   "start": 23.083,
+   "end": 24.667,
+   "text": "The airline checked."
+  },
+  {
+   "scene": "S4",
+   "seg": "s4b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Their",
+     "s": 24.867,
+     "e": 25.03,
+     "tone": "none"
+    },
+    {
+     "t": "luggage",
+     "s": 25.043,
+     "e": 25.507,
+     "tone": "amber"
+    },
+    {
+     "t": "had",
+     "s": 25.52,
+     "e": 25.739,
+     "tone": "none"
+    },
+    {
+     "t": "taken",
+     "s": 25.752,
+     "e": 26.138,
+     "tone": "none"
+    }
+   ],
+   "start": 24.817,
+   "end": 26.121,
+   "text": "Their luggage had taken"
+  },
+  {
+   "scene": "S4",
+   "seg": "s4b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "a",
+     "s": 26.151,
+     "e": 26.241,
+     "tone": "none"
+    },
+    {
+     "t": "completely",
+     "s": 26.254,
+     "e": 26.886,
+     "tone": "none"
+    },
+    {
+     "t": "different",
+     "s": 26.899,
+     "e": 27.298,
+     "tone": "none"
+    },
+    {
+     "t": "holiday.",
+     "s": 27.311,
+     "e": 28.058,
+     "tone": "amber"
+    }
+   ],
+   "start": 26.121,
+   "end": 28.408,
+   "text": "a completely different holiday."
+  },
+  {
+   "scene": "S5",
+   "seg": "s5a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Their",
+     "s": 31.0,
+     "e": 31.192,
+     "tone": "none"
+    },
+    {
+     "t": "jackets,",
+     "s": 31.205,
+     "e": 31.991,
+     "tone": "none"
+    },
+    {
+     "t": "gloves",
+     "s": 32.236,
+     "e": 32.906,
+     "tone": "none"
+    },
+    {
+     "t": "and",
+     "s": 32.996,
+     "e": 33.086,
+     "tone": "none"
+    },
+    {
+     "t": "thermals",
+     "s": 33.099,
+     "e": 33.537,
+     "tone": "none"
+    }
+   ],
+   "start": 30.95,
+   "end": 33.52,
+   "text": "Their jackets, gloves and thermals"
+  },
+  {
+   "scene": "S5",
+   "seg": "s5a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "were",
+     "s": 33.55,
+     "e": 33.756,
+     "tone": "none"
+    },
+    {
+     "t": "all",
+     "s": 33.769,
+     "e": 33.975,
+     "tone": "none"
+    },
+    {
+     "t": "packed",
+     "s": 33.988,
+     "e": 34.298,
+     "tone": "none"
+    },
+    {
+     "t": "beautifully.",
+     "s": 34.311,
+     "e": 35.161,
+     "tone": "none"
+    }
+   ],
+   "start": 33.52,
+   "end": 35.511,
+   "text": "were all packed beautifully."
+  },
+  {
+   "scene": "S5",
+   "seg": "s5b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Unfortunately,",
+     "s": 35.833,
+     "e": 36.883,
+     "tone": "none"
+    },
+    {
+     "t": "they",
+     "s": 37.077,
+     "e": 37.283,
+     "tone": "none"
+    },
+    {
+     "t": "were",
+     "s": 37.296,
+     "e": 37.476,
+     "tone": "none"
+    },
+    {
+     "t": "packed",
+     "s": 37.489,
+     "e": 37.785,
+     "tone": "none"
+    },
+    {
+     "t": "beautifully",
+     "s": 37.798,
+     "e": 38.404,
+     "tone": "none"
+    },
+    {
+     "t": "in",
+     "s": 38.417,
+     "e": 38.558,
+     "tone": "none"
+    },
+    {
+     "t": "Spain.",
+     "s": 38.571,
+     "e": 39.254,
+     "tone": "amber"
+    }
+   ],
+   "start": 35.783,
+   "end": 39.604,
+   "text": "Unfortunately, they were packed beautifully in Spain."
+  },
+  {
+   "scene": "S5",
+   "seg": "s5c",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Shopping",
+     "s": 40.233,
+     "e": 40.629,
+     "tone": "none"
+    },
+    {
+     "t": "first?",
+     "s": 40.641,
+     "e": 41.235,
+     "tone": "none"
+    }
+   ],
+   "start": 40.183,
+   "end": 41.585,
+   "text": "Shopping first?"
+  },
+  {
+   "scene": "S6",
+   "seg": "s6a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Instead",
+     "s": 42.5,
+     "e": 42.891,
+     "tone": "none"
+    },
+    {
+     "t": "of",
+     "s": 42.903,
+     "e": 43.045,
+     "tone": "none"
+    },
+    {
+     "t": "heading",
+     "s": 43.058,
+     "e": 43.419,
+     "tone": "none"
+    },
+    {
+     "t": "to",
+     "s": 43.432,
+     "e": 43.548,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 43.561,
+     "e": 43.651,
+     "tone": "none"
+    },
+    {
+     "t": "mountains,",
+     "s": 43.664,
+     "e": 44.463,
+     "tone": "none"
+    }
+   ],
+   "start": 42.45,
+   "end": 44.639,
+   "text": "Instead of heading to the mountains,"
+  },
+  {
+   "scene": "S6",
+   "seg": "s6a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "their",
+     "s": 44.669,
+     "e": 44.862,
+     "tone": "none"
+    },
+    {
+     "t": "first",
+     "s": 44.875,
+     "e": 45.21,
+     "tone": "none"
+    },
+    {
+     "t": "holiday",
+     "s": 45.223,
+     "e": 45.661,
+     "tone": "red"
+    },
+    {
+     "t": "expense",
+     "s": 45.674,
+     "e": 46.215,
+     "tone": "red"
+    },
+    {
+     "t": "was",
+     "s": 46.228,
+     "e": 46.447,
+     "tone": "none"
+    }
+   ],
+   "start": 44.639,
+   "end": 46.43,
+   "text": "their first holiday expense was"
+  },
+  {
+   "scene": "S6",
+   "seg": "s6a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "buying",
+     "s": 46.46,
+     "e": 46.769,
+     "tone": "none"
+    },
+    {
+     "t": "clothes",
+     "s": 46.782,
+     "e": 47.13,
+     "tone": "none"
+    },
+    {
+     "t": "they",
+     "s": 47.143,
+     "e": 47.324,
+     "tone": "none"
+    },
+    {
+     "t": "already",
+     "s": 47.336,
+     "e": 47.787,
+     "tone": "none"
+    },
+    {
+     "t": "owned.",
+     "s": 47.8,
+     "e": 48.29,
+     "tone": "none"
+    }
+   ],
+   "start": 46.43,
+   "end": 48.64,
+   "text": "buying clothes they already owned."
+  },
+  {
+   "scene": "S7",
+   "seg": "s7a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Travel",
+     "s": 52.9,
+     "e": 53.225,
+     "tone": "cyan"
+    },
+    {
+     "t": "insurance",
+     "s": 53.238,
+     "e": 53.792,
+     "tone": "cyan"
+    },
+    {
+     "t": "may",
+     "s": 53.805,
+     "e": 53.986,
+     "tone": "none"
+    },
+    {
+     "t": "include",
+     "s": 53.998,
+     "e": 54.385,
+     "tone": "none"
+    },
+    {
+     "t": "baggage",
+     "s": 54.398,
+     "e": 54.836,
+     "tone": "none"
+    },
+    {
+     "t": "delay",
+     "s": 54.849,
+     "e": 55.197,
+     "tone": "none"
+    },
+    {
+     "t": "benefits,",
+     "s": 55.21,
+     "e": 56.06,
+     "tone": "none"
+    }
+   ],
+   "start": 52.85,
+   "end": 56.262,
+   "text": "Travel insurance may include baggage delay benefits,"
+  },
+  {
+   "scene": "S7",
+   "seg": "s7a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "depending",
+     "s": 56.292,
+     "e": 56.937,
+     "tone": "none"
+    },
+    {
+     "t": "on",
+     "s": 56.95,
+     "e": 57.13,
+     "tone": "none"
+    },
+    {
+     "t": "your",
+     "s": 57.143,
+     "e": 57.297,
+     "tone": "none"
+    },
+    {
+     "t": "policy.",
+     "s": 57.31,
+     "e": 58.032,
+     "tone": "none"
+    }
+   ],
+   "start": 56.262,
+   "end": 58.382,
+   "text": "depending on your policy."
+  },
+  {
+   "scene": "S7",
+   "seg": "s7b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Report",
+     "s": 58.6,
+     "e": 58.991,
+     "tone": "cyan"
+    },
+    {
+     "t": "the",
+     "s": 59.004,
+     "e": 59.12,
+     "tone": "none"
+    },
+    {
+     "t": "delay,",
+     "s": 59.133,
+     "e": 59.777,
+     "tone": "none"
+    },
+    {
+     "t": "get",
+     "s": 59.983,
+     "e": 60.292,
+     "tone": "none"
+    },
+    {
+     "t": "written",
+     "s": 60.305,
+     "e": 60.666,
+     "tone": "cyan"
+    },
+    {
+     "t": "confirmation,",
+     "s": 60.679,
+     "e": 61.658,
+     "tone": "cyan"
+    }
+   ],
+   "start": 58.55,
+   "end": 61.873,
+   "text": "Report the delay, get written confirmation,"
+  },
+  {
+   "scene": "S7",
+   "seg": "s7b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "and",
+     "s": 61.903,
+     "e": 62.161,
+     "tone": "none"
+    },
+    {
+     "t": "keep",
+     "s": 62.174,
+     "e": 62.457,
+     "tone": "none"
+    },
+    {
+     "t": "your",
+     "s": 62.47,
+     "e": 62.625,
+     "tone": "none"
+    },
+    {
+     "t": "receipts.",
+     "s": 62.638,
+     "e": 63.463,
+     "tone": "cyan"
+    }
+   ],
+   "start": 61.873,
+   "end": 63.813,
+   "text": "and keep your receipts."
+  },
+  {
+   "scene": "S8",
+   "seg": "s8a",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "You",
+     "s": 64.633,
+     "e": 64.762,
+     "tone": "none"
+    },
+    {
+     "t": "can",
+     "s": 64.775,
+     "e": 65.02,
+     "tone": "none"
+    },
+    {
+     "t": "plan",
+     "s": 65.033,
+     "e": 65.393,
+     "tone": "none"
+    },
+    {
+     "t": "every",
+     "s": 65.406,
+     "e": 65.664,
+     "tone": "none"
+    },
+    {
+     "t": "stop.",
+     "s": 65.677,
+     "e": 66.231,
+     "tone": "none"
+    }
+   ],
+   "start": 64.583,
+   "end": 66.581,
+   "text": "You can plan every stop."
+  },
+  {
+   "scene": "S8",
+   "seg": "s8b",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Your",
+     "s": 66.8,
+     "e": 66.932,
+     "tone": "none"
+    },
+    {
+     "t": "suitcase",
+     "s": 66.945,
+     "e": 67.564,
+     "tone": "amber"
+    },
+    {
+     "t": "might",
+     "s": 67.576,
+     "e": 67.783,
+     "tone": "none"
+    },
+    {
+     "t": "have",
+     "s": 67.796,
+     "e": 68.066,
+     "tone": "none"
+    },
+    {
+     "t": "other",
+     "s": 68.079,
+     "e": 68.337,
+     "tone": "none"
+    },
+    {
+     "t": "plans.",
+     "s": 68.35,
+     "e": 69.097,
+     "tone": "none"
+    }
+   ],
+   "start": 66.75,
+   "end": 69.447,
+   "text": "Your suitcase might have other plans."
+  },
+  {
+   "scene": "S8",
+   "seg": "s8c",
+   "onScreen": false,
+   "words": [
+    {
+     "t": "Travelling",
+     "s": 69.767,
+     "e": 70.149,
+     "tone": "none"
+    },
+    {
+     "t": "soon?",
+     "s": 70.162,
+     "e": 70.729,
+     "tone": "none"
+    }
+   ],
+   "start": 69.717,
+   "end": 71.037,
+   "text": "Travelling soon?"
+  },
+  {
+   "scene": "S8",
+   "seg": "s8d",
+   "onScreen": false,
+   "words": [
+    {
+     "t": "Message",
+     "s": 71.067,
+     "e": 71.637,
+     "tone": "none"
+    },
+    {
+     "t": "Rain:",
+     "s": 71.65,
+     "e": 72.192,
+     "tone": "none"
+    },
+    {
+     "t": "TRAVEL.",
+     "s": 72.449,
+     "e": 73.132,
+     "tone": "amber"
+    }
+   ],
+   "start": 71.037,
+   "end": 73.482,
+   "text": "Message Rain: TRAVEL."
+  }
+ ]
+}

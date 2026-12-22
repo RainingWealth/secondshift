@@ -1,0 +1,250 @@
+{
+ "video": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920
+ },
+ "voices": {
+  "narrator": {
+   "name": "en-SG-WayneNeural",
+   "rate": "-3%",
+   "pitch": "-2Hz"
+  },
+  "chloe": {
+   "name": "en-SG-LunaNeural",
+   "rate": "-6%",
+   "pitch": "-3Hz",
+   "room": true
+  },
+  "jason": {
+   "name": "en-SG-WayneNeural",
+   "rate": "-1%",
+   "pitch": "+4Hz",
+   "semitones": 3,
+   "room": true
+  }
+ },
+ "displayPhrases": {},
+ "tones": {
+  "red": [
+   "^spain\\?",
+   "^nowhere",
+   "^expense"
+  ],
+  "cyan": [
+   "^switzerland",
+   "^insurance",
+   "^travel insurance",
+   "^report$",
+   "^written$",
+   "^confirmation",
+   "^receipts"
+  ],
+  "amber": [
+   "^luggage$",
+   "^spain$",
+   "^suitcase$",
+   "^holiday$",
+   "^TRAVEL$"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "leadIn": 0.35,
+   "tail": 1.5,
+   "segments": [
+    {
+     "id": "s1a",
+     "text": "Spain?!",
+     "gapAfter": 0.22,
+     "speaker": "chloe"
+    },
+    {
+     "id": "s1b",
+     "text": "We're in Switzerland!",
+     "gapAfter": 0,
+     "speaker": "chloe"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "leadIn": 0.35,
+   "tail": 0.7,
+   "segments": [
+    {
+     "id": "s2a",
+     "text": "It was supposed to be their dream winter holiday.",
+     "gapAfter": 0.45,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s2b",
+     "text": "They had packed everything for the snow.",
+     "gapAfter": 0,
+     "speaker": "narrator"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "leadIn": 0.2,
+   "tail": 1.4,
+   "segments": [
+    {
+     "id": "s3a",
+     "text": "They watched suitcase after suitcase go by.",
+     "gapAfter": 0.45,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s3b",
+     "text": "Then the carousel stopped.",
+     "gapAfter": 0.75,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s3c",
+     "text": "Their luggage was nowhere.",
+     "gapAfter": 0.7,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s3d",
+     "text": "Maybe it's coming on the next belt?",
+     "gapAfter": 0,
+     "speaker": "jason"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "leadIn": 0.5,
+   "tail": 2.6,
+   "segments": [
+    {
+     "id": "s4a",
+     "text": "The airline checked.",
+     "gapAfter": 0.45,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s4b",
+     "text": "Their luggage had taken a completely different holiday.",
+     "gapAfter": 0,
+     "speaker": "narrator",
+     "split": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "leadIn": 0.3,
+   "tail": 0.8,
+   "segments": [
+    {
+     "id": "s5a",
+     "text": "Their jackets, gloves and thermals were all packed beautifully.",
+     "gapAfter": 0.6,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s5b",
+     "text": "Unfortunately, they were packed beautifully in Spain.",
+     "gapAfter": 0.9,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s5c",
+     "text": "Shopping first?",
+     "gapAfter": 0,
+     "speaker": "jason"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "leadIn": 0.3,
+   "tail": 4.1,
+   "segments": [
+    {
+     "id": "s6a",
+     "text": "Instead of heading to the mountains, their first holiday expense was buying clothes they already owned.",
+     "gapAfter": 0,
+     "speaker": "narrator",
+     "split": [
+      6,
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "leadIn": 0.4,
+   "tail": 0.6,
+   "segments": [
+    {
+     "id": "s7a",
+     "text": "Travel insurance may include baggage delay benefits, depending on your policy.",
+     "gapAfter": 0.5,
+     "speaker": "narrator",
+     "split": [
+      7
+     ]
+    },
+    {
+     "id": "s7b",
+     "text": "Report the delay, get written confirmation, and keep your receipts.",
+     "gapAfter": 0,
+     "speaker": "narrator",
+     "split": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "leadIn": 0.5,
+   "tail": 2.3,
+   "segments": [
+    {
+     "id": "s8a",
+     "text": "You can plan every stop.",
+     "gapAfter": 0.45,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s8b",
+     "text": "Your suitcase might have other plans.",
+     "gapAfter": 0.6,
+     "speaker": "narrator"
+    },
+    {
+     "id": "s8c",
+     "text": "Travelling soon?",
+     "gapAfter": 0.3,
+     "speaker": "narrator",
+     "caption": false
+    },
+    {
+     "id": "s8d",
+     "text": "Message Rain: TRAVEL.",
+     "gapAfter": 0,
+     "speaker": "narrator",
+     "caption": false
+    }
+   ]
+  }
+ ],
+ "phraseTones": {
+  "luggage was nowhere": "red",
+  "holiday expense": "red",
+  "travel insurance": "cyan",
+  "written confirmation": "cyan"
+ }
+}

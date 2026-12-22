@@ -1,0 +1,47 @@
+{
+ "id": "s4b",
+ "text": "Their luggage had taken a completely different holiday.",
+ "duration": 3.245,
+ "words": [
+  {
+   "text": "Their",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "text": "luggage",
+   "start": 0.176,
+   "end": 0.64
+  },
+  {
+   "text": "had",
+   "start": 0.653,
+   "end": 0.872
+  },
+  {
+   "text": "taken",
+   "start": 0.885,
+   "end": 1.271
+  },
+  {
+   "text": "a",
+   "start": 1.284,
+   "end": 1.374
+  },
+  {
+   "text": "completely",
+   "start": 1.387,
+   "end": 2.019
+  },
+  {
+   "text": "different",
+   "start": 2.032,
+   "end": 2.431
+  },
+  {
+   "text": "holiday",
+   "start": 2.444,
+   "end": 3.191
+  }
+ ]
+}

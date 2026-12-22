@@ -1,0 +1,27 @@
+{
+ "id": "s3c",
+ "text": "Their luggage was nowhere.",
+ "duration": 1.704,
+ "words": [
+  {
+   "text": "Their",
+   "start": 0.0,
+   "end": 0.161
+  },
+  {
+   "text": "luggage",
+   "start": 0.174,
+   "end": 0.638
+  },
+  {
+   "text": "was",
+   "start": 0.651,
+   "end": 0.909
+  },
+  {
+   "text": "nowhere",
+   "start": 0.922,
+   "end": 1.669
+  }
+ ]
+}

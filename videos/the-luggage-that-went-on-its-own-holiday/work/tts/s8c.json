@@ -1,0 +1,17 @@
+{
+ "id": "s8c",
+ "text": "Travelling soon?",
+ "duration": 1.005,
+ "words": [
+  {
+   "text": "Travelling",
+   "start": 0.0,
+   "end": 0.382
+  },
+  {
+   "text": "soon",
+   "start": 0.395,
+   "end": 0.962
+  }
+ ]
+}

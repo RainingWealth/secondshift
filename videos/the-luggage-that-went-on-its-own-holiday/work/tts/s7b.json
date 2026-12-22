@@ -1,0 +1,57 @@
+{
+ "id": "s7b",
+ "text": "Report the delay, get written confirmation, and keep your receipts.",
+ "duration": 4.915,
+ "words": [
+  {
+   "text": "Report",
+   "start": 0.0,
+   "end": 0.391
+  },
+  {
+   "text": "the",
+   "start": 0.404,
+   "end": 0.52
+  },
+  {
+   "text": "delay",
+   "start": 0.533,
+   "end": 1.177
+  },
+  {
+   "text": "get",
+   "start": 1.383,
+   "end": 1.692
+  },
+  {
+   "text": "written",
+   "start": 1.705,
+   "end": 2.066
+  },
+  {
+   "text": "confirmation",
+   "start": 2.079,
+   "end": 3.058
+  },
+  {
+   "text": "and",
+   "start": 3.303,
+   "end": 3.561
+  },
+  {
+   "text": "keep",
+   "start": 3.574,
+   "end": 3.857
+  },
+  {
+   "text": "your",
+   "start": 3.87,
+   "end": 4.025
+  },
+  {
+   "text": "receipts",
+   "start": 4.038,
+   "end": 4.863
+  }
+ ]
+}

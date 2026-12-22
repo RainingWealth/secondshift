@@ -1,0 +1,17 @@
+{
+ "id": "s5c",
+ "text": "Shopping first?",
+ "duration": 1.164,
+ "words": [
+  {
+   "text": "Shopping",
+   "start": 0.0,
+   "end": 0.396
+  },
+  {
+   "text": "first",
+   "start": 0.408,
+   "end": 1.002
+  }
+ ]
+}

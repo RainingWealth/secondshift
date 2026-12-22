@@ -1,0 +1,37 @@
+{
+ "id": "s8b",
+ "text": "Your suitcase might have other plans.",
+ "duration": 2.372,
+ "words": [
+  {
+   "text": "Your",
+   "start": 0.0,
+   "end": 0.132
+  },
+  {
+   "text": "suitcase",
+   "start": 0.145,
+   "end": 0.764
+  },
+  {
+   "text": "might",
+   "start": 0.776,
+   "end": 0.983
+  },
+  {
+   "text": "have",
+   "start": 0.996,
+   "end": 1.266
+  },
+  {
+   "text": "other",
+   "start": 1.279,
+   "end": 1.537
+  },
+  {
+   "text": "plans",
+   "start": 1.55,
+   "end": 2.297
+  }
+ ]
+}

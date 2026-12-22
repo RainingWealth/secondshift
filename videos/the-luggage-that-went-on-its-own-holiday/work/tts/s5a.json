@@ -1,0 +1,52 @@
+{
+ "id": "s5a",
+ "text": "Their jackets, gloves and thermals were all packed beautifully.",
+ "duration": 4.227,
+ "words": [
+  {
+   "text": "Their",
+   "start": 0.0,
+   "end": 0.192
+  },
+  {
+   "text": "jackets",
+   "start": 0.205,
+   "end": 0.991
+  },
+  {
+   "text": "gloves",
+   "start": 1.236,
+   "end": 1.906
+  },
+  {
+   "text": "and",
+   "start": 1.996,
+   "end": 2.086
+  },
+  {
+   "text": "thermals",
+   "start": 2.099,
+   "end": 2.537
+  },
+  {
+   "text": "were",
+   "start": 2.55,
+   "end": 2.756
+  },
+  {
+   "text": "all",
+   "start": 2.769,
+   "end": 2.975
+  },
+  {
+   "text": "packed",
+   "start": 2.988,
+   "end": 3.298
+  },
+  {
+   "text": "beautifully",
+   "start": 3.311,
+   "end": 4.161
+  }
+ ]
+}
