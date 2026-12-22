@@ -1,7 +1,7 @@
 {
  "fps": 30,
- "totalFrames": 2726,
- "totalSeconds": 90.867,
+ "totalFrames": 2729,
+ "totalSeconds": 90.967,
  "scenes": [
   {
    "id": "hook",
@@ -1717,7 +1717,7 @@
    "id": "cta",
    "mood": "resolve",
    "start": 2240,
-   "end": 2726,
+   "end": 2729,
    "segments": [
     {
      "id": "cta_1",
@@ -1930,8 +1930,8 @@
      "text": "Message EXIT to discuss a business exit-readiness review.",
      "speaker": "narrator",
      "start": 2513,
-     "dur": 111,
-     "durSec": 3.708,
+     "dur": 114,
+     "durSec": 3.81,
      "caption": true,
      "words": [
       {
@@ -1953,8 +1953,8 @@
       {
        "spoken": "to",
        "display": "to",
-       "start": 84.686,
-       "end": 84.802,
+       "start": 84.687,
+       "end": 84.803,
        "frame": 2541,
        "tone": "none"
       },
@@ -1983,25 +1983,25 @@
        "tone": "none"
       },
       {
-       "spoken": "exit-readiness",
+       "spoken": "exit readiness",
        "display": "exit-readiness",
        "start": 85.962,
-       "end": 86.761,
+       "end": 86.89,
        "frame": 2579,
        "tone": "none"
       },
       {
        "spoken": "review",
        "display": "review.",
-       "start": 86.774,
-       "end": 87.393,
-       "frame": 2603,
+       "start": 86.903,
+       "end": 87.496,
+       "frame": 2607,
        "tone": "none"
       }
      ]
     }
    ],
-   "dur": 486
+   "dur": 489
   }
  ]
 }

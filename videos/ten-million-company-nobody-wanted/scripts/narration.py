@@ -24,7 +24,7 @@ async def synth(sg):
     for attempt in range(4):
         try:
             rate = sg.get("rate", voice.get("amountRate", voice["rate"]) if re.search(r"[0-9$£€]", sg["text"]) or AMOUNT_WORDS.search(sg["text"]) else voice["rate"])
-            c = edge_tts.Communicate(sg["text"], voice["name"], rate=rate,
+            c = edge_tts.Communicate(sg.get("say", sg["text"]), voice["name"], rate=rate,
                                      pitch=voice["pitch"], boundary="WordBoundary")
             audio, words = bytearray(), []
             async for ch in c.stream():

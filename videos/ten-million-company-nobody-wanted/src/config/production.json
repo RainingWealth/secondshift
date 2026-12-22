@@ -19,7 +19,9 @@
   "master": {
     "truePeak": -2.0
   },
-  "displayPhrases": {},
+  "displayPhrases": {
+    "exit readiness": "exit-readiness"
+  },
   "tones": {
     "red": [
       "^gone",
@@ -232,7 +234,8 @@
         {
           "id": "cta_3",
           "text": "Message EXIT to discuss a business exit-readiness review.",
-          "gapAfter": 0
+          "gapAfter": 0,
+          "say": "Message EXIT to discuss a business exit readiness review."
         }
       ]
     }
