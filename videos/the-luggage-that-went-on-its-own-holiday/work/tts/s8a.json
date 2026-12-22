@@ -1,0 +1,32 @@
+{
+ "id": "s8a",
+ "text": "You can plan every stop.",
+ "duration": 1.712,
+ "words": [
+  {
+   "text": "You",
+   "start": 0.0,
+   "end": 0.129
+  },
+  {
+   "text": "can",
+   "start": 0.142,
+   "end": 0.387
+  },
+  {
+   "text": "plan",
+   "start": 0.4,
+   "end": 0.76
+  },
+  {
+   "text": "every",
+   "start": 0.773,
+   "end": 1.031
+  },
+  {
+   "text": "stop",
+   "start": 1.044,
+   "end": 1.598
+  }
+ ]
+}

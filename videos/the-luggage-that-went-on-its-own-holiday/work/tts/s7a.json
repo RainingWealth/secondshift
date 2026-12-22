@@ -1,0 +1,62 @@
+{
+ "id": "s7a",
+ "text": "Travel insurance may include baggage delay benefits, depending on your policy.",
+ "duration": 5.201,
+ "words": [
+  {
+   "text": "Travel",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "text": "insurance",
+   "start": 0.338,
+   "end": 0.892
+  },
+  {
+   "text": "may",
+   "start": 0.905,
+   "end": 1.086
+  },
+  {
+   "text": "include",
+   "start": 1.098,
+   "end": 1.485
+  },
+  {
+   "text": "baggage",
+   "start": 1.498,
+   "end": 1.936
+  },
+  {
+   "text": "delay",
+   "start": 1.949,
+   "end": 2.297
+  },
+  {
+   "text": "benefits",
+   "start": 2.31,
+   "end": 3.16
+  },
+  {
+   "text": "depending",
+   "start": 3.392,
+   "end": 4.037
+  },
+  {
+   "text": "on",
+   "start": 4.05,
+   "end": 4.23
+  },
+  {
+   "text": "your",
+   "start": 4.243,
+   "end": 4.397
+  },
+  {
+   "text": "policy",
+   "start": 4.41,
+   "end": 5.132
+  }
+ ]
+}

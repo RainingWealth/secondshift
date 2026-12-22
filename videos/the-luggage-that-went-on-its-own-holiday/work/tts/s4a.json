@@ -1,0 +1,22 @@
+{
+ "id": "s4a",
+ "text": "The airline checked.",
+ "duration": 1.296,
+ "words": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.166
+  },
+  {
+   "text": "airline",
+   "start": 0.179,
+   "end": 0.63
+  },
+  {
+   "text": "checked",
+   "start": 0.643,
+   "end": 1.184
+  }
+ ]
+}

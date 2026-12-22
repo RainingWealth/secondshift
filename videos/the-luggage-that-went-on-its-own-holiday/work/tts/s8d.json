@@ -1,0 +1,22 @@
+{
+ "id": "s8d",
+ "text": "Message Rain: TRAVEL.",
+ "duration": 2.14,
+ "words": [
+  {
+   "text": "Message",
+   "start": 0.0,
+   "end": 0.57
+  },
+  {
+   "text": "Rain",
+   "start": 0.583,
+   "end": 1.125
+  },
+  {
+   "text": "TRAVEL",
+   "start": 1.382,
+   "end": 2.065
+  }
+ ]
+}

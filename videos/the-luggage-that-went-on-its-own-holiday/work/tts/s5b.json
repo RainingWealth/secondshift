@@ -1,0 +1,42 @@
+{
+ "id": "s5b",
+ "text": "Unfortunately, they were packed beautifully in Spain.",
+ "duration": 3.491,
+ "words": [
+  {
+   "text": "Unfortunately",
+   "start": 0.0,
+   "end": 1.05
+  },
+  {
+   "text": "they",
+   "start": 1.244,
+   "end": 1.45
+  },
+  {
+   "text": "were",
+   "start": 1.463,
+   "end": 1.643
+  },
+  {
+   "text": "packed",
+   "start": 1.656,
+   "end": 1.952
+  },
+  {
+   "text": "beautifully",
+   "start": 1.965,
+   "end": 2.571
+  },
+  {
+   "text": "in",
+   "start": 2.584,
+   "end": 2.725
+  },
+  {
+   "text": "Spain",
+   "start": 2.738,
+   "end": 3.421
+  }
+ ]
+}

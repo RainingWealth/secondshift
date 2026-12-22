@@ -1,0 +1,52 @@
+{
+ "id": "s2a",
+ "text": "It was supposed to be their dream winter holiday.",
+ "duration": 2.749,
+ "words": [
+  {
+   "text": "It",
+   "start": 0.0,
+   "end": 0.074
+  },
+  {
+   "text": "was",
+   "start": 0.087,
+   "end": 0.242
+  },
+  {
+   "text": "supposed",
+   "start": 0.255,
+   "end": 0.757
+  },
+  {
+   "text": "to",
+   "start": 0.77,
+   "end": 0.886
+  },
+  {
+   "text": "be",
+   "start": 0.899,
+   "end": 1.054
+  },
+  {
+   "text": "their",
+   "start": 1.067,
+   "end": 1.247
+  },
+  {
+   "text": "dream",
+   "start": 1.26,
+   "end": 1.608
+  },
+  {
+   "text": "winter",
+   "start": 1.621,
+   "end": 1.969
+  },
+  {
+   "text": "holiday",
+   "start": 1.981,
+   "end": 2.716
+  }
+ ]
+}

@@ -1,0 +1,1283 @@
+{
+ "fps": 30,
+ "totalFrames": 2265,
+ "totalSeconds": 75.5,
+ "scenes": [
+  {
+   "id": "S1",
+   "start": 0,
+   "end": 130,
+   "segments": [
+    {
+     "id": "s1a",
+     "speaker": "chloe",
+     "text": "Spain?!",
+     "start": 10,
+     "dur": 25,
+     "durSec": 0.845,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Spain",
+       "display": "Spain?!",
+       "start": 0.333,
+       "end": 1.097,
+       "frame": 10,
+       "tone": "amber"
+      }
+     ]
+    },
+    {
+     "id": "s1b",
+     "speaker": "chloe",
+     "text": "We're in Switzerland!",
+     "start": 42,
+     "dur": 43,
+     "durSec": 1.435,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "We're",
+       "display": "We're",
+       "start": 1.4,
+       "end": 1.688,
+       "frame": 42,
+       "tone": "none"
+      },
+      {
+       "spoken": "in",
+       "display": "in",
+       "start": 1.701,
+       "end": 1.834,
+       "frame": 51,
+       "tone": "none"
+      },
+      {
+       "spoken": "Switzerland",
+       "display": "Switzerland!",
+       "start": 1.847,
+       "end": 2.805,
+       "frame": 55,
+       "tone": "cyan"
+      }
+     ]
+    }
+   ],
+   "dur": 130
+  },
+  {
+   "id": "S2",
+   "start": 130,
+   "end": 320,
+   "segments": [
+    {
+     "id": "s2a",
+     "speaker": "narrator",
+     "text": "It was supposed to be their dream winter holiday.",
+     "start": 141,
+     "dur": 82,
+     "durSec": 2.749,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "It",
+       "display": "It",
+       "start": 4.7,
+       "end": 4.774,
+       "frame": 141,
+       "tone": "none"
+      },
+      {
+       "spoken": "was",
+       "display": "was",
+       "start": 4.787,
+       "end": 4.942,
+       "frame": 144,
+       "tone": "none"
+      },
+      {
+       "spoken": "supposed",
+       "display": "supposed",
+       "start": 4.955,
+       "end": 5.457,
+       "frame": 149,
+       "tone": "none"
+      },
+      {
+       "spoken": "to",
+       "display": "to",
+       "start": 5.47,
+       "end": 5.586,
+       "frame": 164,
+       "tone": "none"
+      },
+      {
+       "spoken": "be",
+       "display": "be",
+       "start": 5.599,
+       "end": 5.754,
+       "frame": 168,
+       "tone": "none"
+      },
+      {
+       "spoken": "their",
+       "display": "their",
+       "start": 5.767,
+       "end": 5.947,
+       "frame": 173,
+       "tone": "none"
+      },
+      {
+       "spoken": "dream",
+       "display": "dream",
+       "start": 5.96,
+       "end": 6.308,
+       "frame": 179,
+       "tone": "none"
+      },
+      {
+       "spoken": "winter",
+       "display": "winter",
+       "start": 6.321,
+       "end": 6.669,
+       "frame": 190,
+       "tone": "none"
+      },
+      {
+       "spoken": "holiday",
+       "display": "holiday.",
+       "start": 6.681,
+       "end": 7.416,
+       "frame": 200,
+       "tone": "amber"
+      }
+     ]
+    },
+    {
+     "id": "s2b",
+     "speaker": "narrator",
+     "text": "They had packed everything for the snow.",
+     "start": 237,
+     "dur": 62,
+     "durSec": 2.057,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "They",
+       "display": "They",
+       "start": 7.9,
+       "end": 8.027,
+       "frame": 237,
+       "tone": "none"
+      },
+      {
+       "spoken": "had",
+       "display": "had",
+       "start": 8.039,
+       "end": 8.246,
+       "frame": 241,
+       "tone": "none"
+      },
+      {
+       "spoken": "packed",
+       "display": "packed",
+       "start": 8.258,
+       "end": 8.529,
+       "frame": 248,
+       "tone": "none"
+      },
+      {
+       "spoken": "everything",
+       "display": "everything",
+       "start": 8.542,
+       "end": 8.967,
+       "frame": 256,
+       "tone": "none"
+      },
+      {
+       "spoken": "for",
+       "display": "for",
+       "start": 8.98,
+       "end": 9.135,
+       "frame": 269,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 9.148,
+       "end": 9.225,
+       "frame": 274,
+       "tone": "none"
+      },
+      {
+       "spoken": "snow",
+       "display": "snow.",
+       "start": 9.238,
+       "end": 9.844,
+       "frame": 277,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 190
+  },
+  {
+   "id": "S3",
+   "start": 320,
+   "end": 679,
+   "segments": [
+    {
+     "id": "s3a",
+     "speaker": "narrator",
+     "text": "They watched suitcase after suitcase go by.",
+     "start": 326,
+     "dur": 84,
+     "durSec": 2.813,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "They",
+       "display": "They",
+       "start": 10.867,
+       "end": 11.005,
+       "frame": 326,
+       "tone": "none"
+      },
+      {
+       "spoken": "watched",
+       "display": "watched",
+       "start": 11.018,
+       "end": 11.327,
+       "frame": 331,
+       "tone": "none"
+      },
+      {
+       "spoken": "suitcase",
+       "display": "suitcase",
+       "start": 11.34,
+       "end": 11.933,
+       "frame": 340,
+       "tone": "amber"
+      },
+      {
+       "spoken": "after",
+       "display": "after",
+       "start": 11.945,
+       "end": 12.268,
+       "frame": 358,
+       "tone": "none"
+      },
+      {
+       "spoken": "suitcase",
+       "display": "suitcase",
+       "start": 12.281,
+       "end": 12.86,
+       "frame": 368,
+       "tone": "amber"
+      },
+      {
+       "spoken": "go",
+       "display": "go",
+       "start": 12.873,
+       "end": 13.092,
+       "frame": 386,
+       "tone": "none"
+      },
+      {
+       "spoken": "by",
+       "display": "by.",
+       "start": 13.105,
+       "end": 13.582,
+       "frame": 393,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s3b",
+     "speaker": "narrator",
+     "text": "Then the carousel stopped.",
+     "start": 424,
+     "dur": 51,
+     "durSec": 1.708,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Then",
+       "display": "Then",
+       "start": 14.133,
+       "end": 14.4,
+       "frame": 424,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 14.413,
+       "end": 14.542,
+       "frame": 432,
+       "tone": "none"
+      },
+      {
+       "spoken": "carousel",
+       "display": "carousel",
+       "start": 14.555,
+       "end": 15.083,
+       "frame": 437,
+       "tone": "none"
+      },
+      {
+       "spoken": "stopped",
+       "display": "stopped.",
+       "start": 15.096,
+       "end": 15.728,
+       "frame": 453,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s3c",
+     "speaker": "narrator",
+     "text": "Their luggage was nowhere.",
+     "start": 497,
+     "dur": 51,
+     "durSec": 1.704,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Their",
+       "display": "Their",
+       "start": 16.567,
+       "end": 16.728,
+       "frame": 497,
+       "tone": "none"
+      },
+      {
+       "spoken": "luggage",
+       "display": "luggage",
+       "start": 16.741,
+       "end": 17.205,
+       "frame": 502,
+       "tone": "red"
+      },
+      {
+       "spoken": "was",
+       "display": "was",
+       "start": 17.218,
+       "end": 17.476,
+       "frame": 517,
+       "tone": "red"
+      },
+      {
+       "spoken": "nowhere",
+       "display": "nowhere.",
+       "start": 17.489,
+       "end": 18.236,
+       "frame": 525,
+       "tone": "red"
+      }
+     ]
+    },
+    {
+     "id": "s3d",
+     "speaker": "jason",
+     "text": "Maybe it's coming on the next belt?",
+     "start": 569,
+     "dur": 67,
+     "durSec": 2.244,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Maybe",
+       "display": "Maybe",
+       "start": 18.967,
+       "end": 19.323,
+       "frame": 569,
+       "tone": "none"
+      },
+      {
+       "spoken": "it's",
+       "display": "it's",
+       "start": 19.335,
+       "end": 19.537,
+       "frame": 580,
+       "tone": "none"
+      },
+      {
+       "spoken": "coming",
+       "display": "coming",
+       "start": 19.55,
+       "end": 19.954,
+       "frame": 586,
+       "tone": "none"
+      },
+      {
+       "spoken": "on",
+       "display": "on",
+       "start": 19.967,
+       "end": 20.118,
+       "frame": 599,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 20.131,
+       "end": 20.207,
+       "frame": 604,
+       "tone": "none"
+      },
+      {
+       "spoken": "next",
+       "display": "next",
+       "start": 20.219,
+       "end": 20.548,
+       "frame": 607,
+       "tone": "none"
+      },
+      {
+       "spoken": "belt",
+       "display": "belt?",
+       "start": 20.56,
+       "end": 21.09,
+       "frame": 617,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 359
+  },
+  {
+   "id": "S4",
+   "start": 679,
+   "end": 921,
+   "segments": [
+    {
+     "id": "s4a",
+     "speaker": "narrator",
+     "text": "The airline checked.",
+     "start": 694,
+     "dur": 39,
+     "durSec": 1.296,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "The",
+       "display": "The",
+       "start": 23.133,
+       "end": 23.299,
+       "frame": 694,
+       "tone": "none"
+      },
+      {
+       "spoken": "airline",
+       "display": "airline",
+       "start": 23.312,
+       "end": 23.763,
+       "frame": 699,
+       "tone": "none"
+      },
+      {
+       "spoken": "checked",
+       "display": "checked.",
+       "start": 23.776,
+       "end": 24.317,
+       "frame": 713,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s4b",
+     "speaker": "narrator",
+     "text": "Their luggage had taken a completely different holiday.",
+     "start": 746,
+     "dur": 97,
+     "durSec": 3.245,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Their",
+       "display": "Their",
+       "start": 24.867,
+       "end": 25.03,
+       "frame": 746,
+       "tone": "none"
+      },
+      {
+       "spoken": "luggage",
+       "display": "luggage",
+       "start": 25.043,
+       "end": 25.507,
+       "frame": 751,
+       "tone": "amber"
+      },
+      {
+       "spoken": "had",
+       "display": "had",
+       "start": 25.52,
+       "end": 25.739,
+       "frame": 766,
+       "tone": "none"
+      },
+      {
+       "spoken": "taken",
+       "display": "taken",
+       "start": 25.752,
+       "end": 26.138,
+       "frame": 773,
+       "tone": "none"
+      },
+      {
+       "spoken": "a",
+       "display": "a",
+       "start": 26.151,
+       "end": 26.241,
+       "frame": 785,
+       "tone": "none"
+      },
+      {
+       "spoken": "completely",
+       "display": "completely",
+       "start": 26.254,
+       "end": 26.886,
+       "frame": 788,
+       "tone": "none"
+      },
+      {
+       "spoken": "different",
+       "display": "different",
+       "start": 26.899,
+       "end": 27.298,
+       "frame": 807,
+       "tone": "none"
+      },
+      {
+       "spoken": "holiday",
+       "display": "holiday.",
+       "start": 27.311,
+       "end": 28.058,
+       "frame": 819,
+       "tone": "amber"
+      }
+     ]
+    }
+   ],
+   "dur": 242
+  },
+  {
+   "id": "S5",
+   "start": 921,
+   "end": 1266,
+   "segments": [
+    {
+     "id": "s5a",
+     "speaker": "narrator",
+     "text": "Their jackets, gloves and thermals were all packed beautifully.",
+     "start": 930,
+     "dur": 127,
+     "durSec": 4.227,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Their",
+       "display": "Their",
+       "start": 31.0,
+       "end": 31.192,
+       "frame": 930,
+       "tone": "none"
+      },
+      {
+       "spoken": "jackets",
+       "display": "jackets,",
+       "start": 31.205,
+       "end": 31.991,
+       "frame": 936,
+       "tone": "none"
+      },
+      {
+       "spoken": "gloves",
+       "display": "gloves",
+       "start": 32.236,
+       "end": 32.906,
+       "frame": 967,
+       "tone": "none"
+      },
+      {
+       "spoken": "and",
+       "display": "and",
+       "start": 32.996,
+       "end": 33.086,
+       "frame": 990,
+       "tone": "none"
+      },
+      {
+       "spoken": "thermals",
+       "display": "thermals",
+       "start": 33.099,
+       "end": 33.537,
+       "frame": 993,
+       "tone": "none"
+      },
+      {
+       "spoken": "were",
+       "display": "were",
+       "start": 33.55,
+       "end": 33.756,
+       "frame": 1006,
+       "tone": "none"
+      },
+      {
+       "spoken": "all",
+       "display": "all",
+       "start": 33.769,
+       "end": 33.975,
+       "frame": 1013,
+       "tone": "none"
+      },
+      {
+       "spoken": "packed",
+       "display": "packed",
+       "start": 33.988,
+       "end": 34.298,
+       "frame": 1020,
+       "tone": "none"
+      },
+      {
+       "spoken": "beautifully",
+       "display": "beautifully.",
+       "start": 34.311,
+       "end": 35.161,
+       "frame": 1029,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s5b",
+     "speaker": "narrator",
+     "text": "Unfortunately, they were packed beautifully in Spain.",
+     "start": 1075,
+     "dur": 105,
+     "durSec": 3.491,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Unfortunately",
+       "display": "Unfortunately,",
+       "start": 35.833,
+       "end": 36.883,
+       "frame": 1075,
+       "tone": "none"
+      },
+      {
+       "spoken": "they",
+       "display": "they",
+       "start": 37.077,
+       "end": 37.283,
+       "frame": 1112,
+       "tone": "none"
+      },
+      {
+       "spoken": "were",
+       "display": "were",
+       "start": 37.296,
+       "end": 37.476,
+       "frame": 1119,
+       "tone": "none"
+      },
+      {
+       "spoken": "packed",
+       "display": "packed",
+       "start": 37.489,
+       "end": 37.785,
+       "frame": 1125,
+       "tone": "none"
+      },
+      {
+       "spoken": "beautifully",
+       "display": "beautifully",
+       "start": 37.798,
+       "end": 38.404,
+       "frame": 1134,
+       "tone": "none"
+      },
+      {
+       "spoken": "in",
+       "display": "in",
+       "start": 38.417,
+       "end": 38.558,
+       "frame": 1153,
+       "tone": "none"
+      },
+      {
+       "spoken": "Spain",
+       "display": "Spain.",
+       "start": 38.571,
+       "end": 39.254,
+       "frame": 1157,
+       "tone": "amber"
+      }
+     ]
+    },
+    {
+     "id": "s5c",
+     "speaker": "jason",
+     "text": "Shopping first?",
+     "start": 1207,
+     "dur": 35,
+     "durSec": 1.164,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Shopping",
+       "display": "Shopping",
+       "start": 40.233,
+       "end": 40.629,
+       "frame": 1207,
+       "tone": "none"
+      },
+      {
+       "spoken": "first",
+       "display": "first?",
+       "start": 40.641,
+       "end": 41.235,
+       "frame": 1219,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 345
+  },
+  {
+   "id": "S6",
+   "start": 1266,
+   "end": 1575,
+   "segments": [
+    {
+     "id": "s6a",
+     "speaker": "narrator",
+     "text": "Instead of heading to the mountains, their first holiday expense was buying clothes they already owned.",
+     "start": 1275,
+     "dur": 178,
+     "durSec": 5.917,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Instead",
+       "display": "Instead",
+       "start": 42.5,
+       "end": 42.891,
+       "frame": 1275,
+       "tone": "none"
+      },
+      {
+       "spoken": "of",
+       "display": "of",
+       "start": 42.903,
+       "end": 43.045,
+       "frame": 1287,
+       "tone": "none"
+      },
+      {
+       "spoken": "heading",
+       "display": "heading",
+       "start": 43.058,
+       "end": 43.419,
+       "frame": 1292,
+       "tone": "none"
+      },
+      {
+       "spoken": "to",
+       "display": "to",
+       "start": 43.432,
+       "end": 43.548,
+       "frame": 1303,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 43.561,
+       "end": 43.651,
+       "frame": 1307,
+       "tone": "none"
+      },
+      {
+       "spoken": "mountains",
+       "display": "mountains,",
+       "start": 43.664,
+       "end": 44.463,
+       "frame": 1310,
+       "tone": "none"
+      },
+      {
+       "spoken": "their",
+       "display": "their",
+       "start": 44.669,
+       "end": 44.862,
+       "frame": 1340,
+       "tone": "none"
+      },
+      {
+       "spoken": "first",
+       "display": "first",
+       "start": 44.875,
+       "end": 45.21,
+       "frame": 1346,
+       "tone": "none"
+      },
+      {
+       "spoken": "holiday",
+       "display": "holiday",
+       "start": 45.223,
+       "end": 45.661,
+       "frame": 1357,
+       "tone": "red"
+      },
+      {
+       "spoken": "expense",
+       "display": "expense",
+       "start": 45.674,
+       "end": 46.215,
+       "frame": 1370,
+       "tone": "red"
+      },
+      {
+       "spoken": "was",
+       "display": "was",
+       "start": 46.228,
+       "end": 46.447,
+       "frame": 1387,
+       "tone": "none"
+      },
+      {
+       "spoken": "buying",
+       "display": "buying",
+       "start": 46.46,
+       "end": 46.769,
+       "frame": 1394,
+       "tone": "none"
+      },
+      {
+       "spoken": "clothes",
+       "display": "clothes",
+       "start": 46.782,
+       "end": 47.13,
+       "frame": 1403,
+       "tone": "none"
+      },
+      {
+       "spoken": "they",
+       "display": "they",
+       "start": 47.143,
+       "end": 47.324,
+       "frame": 1414,
+       "tone": "none"
+      },
+      {
+       "spoken": "already",
+       "display": "already",
+       "start": 47.336,
+       "end": 47.787,
+       "frame": 1420,
+       "tone": "none"
+      },
+      {
+       "spoken": "owned",
+       "display": "owned.",
+       "start": 47.8,
+       "end": 48.29,
+       "frame": 1434,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 309
+  },
+  {
+   "id": "S7",
+   "start": 1575,
+   "end": 1924,
+   "segments": [
+    {
+     "id": "s7a",
+     "speaker": "narrator",
+     "text": "Travel insurance may include baggage delay benefits, depending on your policy.",
+     "start": 1587,
+     "dur": 156,
+     "durSec": 5.201,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Travel",
+       "display": "Travel",
+       "start": 52.9,
+       "end": 53.225,
+       "frame": 1587,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "insurance",
+       "display": "insurance",
+       "start": 53.238,
+       "end": 53.792,
+       "frame": 1597,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "may",
+       "display": "may",
+       "start": 53.805,
+       "end": 53.986,
+       "frame": 1614,
+       "tone": "none"
+      },
+      {
+       "spoken": "include",
+       "display": "include",
+       "start": 53.998,
+       "end": 54.385,
+       "frame": 1620,
+       "tone": "none"
+      },
+      {
+       "spoken": "baggage",
+       "display": "baggage",
+       "start": 54.398,
+       "end": 54.836,
+       "frame": 1632,
+       "tone": "none"
+      },
+      {
+       "spoken": "delay",
+       "display": "delay",
+       "start": 54.849,
+       "end": 55.197,
+       "frame": 1645,
+       "tone": "none"
+      },
+      {
+       "spoken": "benefits",
+       "display": "benefits,",
+       "start": 55.21,
+       "end": 56.06,
+       "frame": 1656,
+       "tone": "none"
+      },
+      {
+       "spoken": "depending",
+       "display": "depending",
+       "start": 56.292,
+       "end": 56.937,
+       "frame": 1689,
+       "tone": "none"
+      },
+      {
+       "spoken": "on",
+       "display": "on",
+       "start": 56.95,
+       "end": 57.13,
+       "frame": 1708,
+       "tone": "none"
+      },
+      {
+       "spoken": "your",
+       "display": "your",
+       "start": 57.143,
+       "end": 57.297,
+       "frame": 1714,
+       "tone": "none"
+      },
+      {
+       "spoken": "policy",
+       "display": "policy.",
+       "start": 57.31,
+       "end": 58.032,
+       "frame": 1719,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s7b",
+     "speaker": "narrator",
+     "text": "Report the delay, get written confirmation, and keep your receipts.",
+     "start": 1758,
+     "dur": 147,
+     "durSec": 4.915,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Report",
+       "display": "Report",
+       "start": 58.6,
+       "end": 58.991,
+       "frame": 1758,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 59.004,
+       "end": 59.12,
+       "frame": 1770,
+       "tone": "none"
+      },
+      {
+       "spoken": "delay",
+       "display": "delay,",
+       "start": 59.133,
+       "end": 59.777,
+       "frame": 1774,
+       "tone": "none"
+      },
+      {
+       "spoken": "get",
+       "display": "get",
+       "start": 59.983,
+       "end": 60.292,
+       "frame": 1799,
+       "tone": "none"
+      },
+      {
+       "spoken": "written",
+       "display": "written",
+       "start": 60.305,
+       "end": 60.666,
+       "frame": 1809,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "confirmation",
+       "display": "confirmation,",
+       "start": 60.679,
+       "end": 61.658,
+       "frame": 1820,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "and",
+       "display": "and",
+       "start": 61.903,
+       "end": 62.161,
+       "frame": 1857,
+       "tone": "none"
+      },
+      {
+       "spoken": "keep",
+       "display": "keep",
+       "start": 62.174,
+       "end": 62.457,
+       "frame": 1865,
+       "tone": "none"
+      },
+      {
+       "spoken": "your",
+       "display": "your",
+       "start": 62.47,
+       "end": 62.625,
+       "frame": 1874,
+       "tone": "none"
+      },
+      {
+       "spoken": "receipts",
+       "display": "receipts.",
+       "start": 62.638,
+       "end": 63.463,
+       "frame": 1879,
+       "tone": "cyan"
+      }
+     ]
+    }
+   ],
+   "dur": 349
+  },
+  {
+   "id": "S8",
+   "start": 1924,
+   "end": 2265,
+   "segments": [
+    {
+     "id": "s8a",
+     "speaker": "narrator",
+     "text": "You can plan every stop.",
+     "start": 1939,
+     "dur": 51,
+     "durSec": 1.712,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "You",
+       "display": "You",
+       "start": 64.633,
+       "end": 64.762,
+       "frame": 1939,
+       "tone": "none"
+      },
+      {
+       "spoken": "can",
+       "display": "can",
+       "start": 64.775,
+       "end": 65.02,
+       "frame": 1943,
+       "tone": "none"
+      },
+      {
+       "spoken": "plan",
+       "display": "plan",
+       "start": 65.033,
+       "end": 65.393,
+       "frame": 1951,
+       "tone": "none"
+      },
+      {
+       "spoken": "every",
+       "display": "every",
+       "start": 65.406,
+       "end": 65.664,
+       "frame": 1962,
+       "tone": "none"
+      },
+      {
+       "spoken": "stop",
+       "display": "stop.",
+       "start": 65.677,
+       "end": 66.231,
+       "frame": 1970,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s8b",
+     "speaker": "narrator",
+     "text": "Your suitcase might have other plans.",
+     "start": 2004,
+     "dur": 71,
+     "durSec": 2.372,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Your",
+       "display": "Your",
+       "start": 66.8,
+       "end": 66.932,
+       "frame": 2004,
+       "tone": "none"
+      },
+      {
+       "spoken": "suitcase",
+       "display": "suitcase",
+       "start": 66.945,
+       "end": 67.564,
+       "frame": 2008,
+       "tone": "amber"
+      },
+      {
+       "spoken": "might",
+       "display": "might",
+       "start": 67.576,
+       "end": 67.783,
+       "frame": 2027,
+       "tone": "none"
+      },
+      {
+       "spoken": "have",
+       "display": "have",
+       "start": 67.796,
+       "end": 68.066,
+       "frame": 2034,
+       "tone": "none"
+      },
+      {
+       "spoken": "other",
+       "display": "other",
+       "start": 68.079,
+       "end": 68.337,
+       "frame": 2042,
+       "tone": "none"
+      },
+      {
+       "spoken": "plans",
+       "display": "plans.",
+       "start": 68.35,
+       "end": 69.097,
+       "frame": 2050,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s8c",
+     "speaker": "narrator",
+     "text": "Travelling soon?",
+     "start": 2093,
+     "dur": 30,
+     "durSec": 1.005,
+     "caption": false,
+     "words": [
+      {
+       "spoken": "Travelling",
+       "display": "Travelling",
+       "start": 69.767,
+       "end": 70.149,
+       "frame": 2093,
+       "tone": "none"
+      },
+      {
+       "spoken": "soon",
+       "display": "soon?",
+       "start": 70.162,
+       "end": 70.729,
+       "frame": 2105,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s8d",
+     "speaker": "narrator",
+     "text": "Message Rain: TRAVEL.",
+     "start": 2132,
+     "dur": 64,
+     "durSec": 2.14,
+     "caption": false,
+     "words": [
+      {
+       "spoken": "Message",
+       "display": "Message",
+       "start": 71.067,
+       "end": 71.637,
+       "frame": 2132,
+       "tone": "none"
+      },
+      {
+       "spoken": "Rain",
+       "display": "Rain:",
+       "start": 71.65,
+       "end": 72.192,
+       "frame": 2150,
+       "tone": "none"
+      },
+      {
+       "spoken": "TRAVEL",
+       "display": "TRAVEL.",
+       "start": 72.449,
+       "end": 73.132,
+       "frame": 2173,
+       "tone": "amber"
+      }
+     ]
+    }
+   ],
+   "dur": 341
+  }
+ ]
+}

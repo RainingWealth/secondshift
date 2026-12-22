@@ -1,0 +1,27 @@
+{
+ "id": "s3b",
+ "text": "Then the carousel stopped.",
+ "duration": 1.708,
+ "words": [
+  {
+   "text": "Then",
+   "start": 0.0,
+   "end": 0.267
+  },
+  {
+   "text": "the",
+   "start": 0.28,
+   "end": 0.409
+  },
+  {
+   "text": "carousel",
+   "start": 0.422,
+   "end": 0.95
+  },
+  {
+   "text": "stopped",
+   "start": 0.963,
+   "end": 1.595
+  }
+ ]
+}

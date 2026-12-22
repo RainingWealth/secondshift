@@ -1,0 +1,42 @@
+{
+ "id": "s3a",
+ "text": "They watched suitcase after suitcase go by.",
+ "duration": 2.813,
+ "words": [
+  {
+   "text": "They",
+   "start": 0.0,
+   "end": 0.138
+  },
+  {
+   "text": "watched",
+   "start": 0.151,
+   "end": 0.46
+  },
+  {
+   "text": "suitcase",
+   "start": 0.473,
+   "end": 1.066
+  },
+  {
+   "text": "after",
+   "start": 1.078,
+   "end": 1.401
+  },
+  {
+   "text": "suitcase",
+   "start": 1.414,
+   "end": 1.993
+  },
+  {
+   "text": "go",
+   "start": 2.006,
+   "end": 2.225
+  },
+  {
+   "text": "by",
+   "start": 2.238,
+   "end": 2.715
+  }
+ ]
+}
