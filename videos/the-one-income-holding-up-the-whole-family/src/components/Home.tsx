@@ -33,7 +33,7 @@ const Calendar: React.FC<{turn: number}> = ({turn}) => {
 };
 
 /** One HDB dining corner for the whole film. time: 0 morning, 1 evening. drift moves the view outside for parallax. */
-export const Room: React.FC<{time: number; drift?: number; turn?: number}> = ({time, drift = 0, turn = 0}) => {
+export const Room: React.FC<{time: number; drift?: number; turn?: number; floorless?: boolean}> = ({time, drift = 0, turn = 0, floorless = false}) => {
   const m = (a: string, b: string) => hexMix(a, b, time);
   return <g>
     <defs>
@@ -44,9 +44,11 @@ export const Room: React.FC<{time: number; drift?: number; turn?: number}> = ({t
       <clipPath id="pane"><rect x="318" y="110" width="420" height="440"/></clipPath>
     </defs>
     <rect x="-900" y="-2200" width="2900" height="3400" fill="url(#wall)"/>
-    <rect x="-900" y="1100" width="2900" height="1700" fill={m('#1F2C41', '#131C2D')}/>
-    <path d="M-900 1104H2000" stroke="#0E1623" strokeWidth="10" opacity=".6"/>
-    {[1210, 1360, 1560, 1820, 2150].map((v) => <path key={v} d={`M-900 ${v}H2000`} stroke="#0E1623" strokeWidth="4" opacity=".35"/>)}
+    {floorless ? <rect x="-900" y="1100" width="2900" height="1700" fill={m('#263850', '#152033')}/> : <>
+      <rect x="-900" y="1100" width="2900" height="1700" fill={m('#1F2C41', '#131C2D')}/>
+      <path d="M-900 1104H2000" stroke="#0E1623" strokeWidth="10" opacity=".6"/>
+      {[1210, 1360, 1560, 1820, 2150].map((v) => <path key={v} d={`M-900 ${v}H2000`} stroke="#0E1623" strokeWidth="4" opacity=".35"/>)}
+    </>}
     {/* window, HDB block opposite */}
     <g clipPath="url(#pane)">
       <rect x="318" y="110" width="420" height="440" fill="url(#sky)"/>

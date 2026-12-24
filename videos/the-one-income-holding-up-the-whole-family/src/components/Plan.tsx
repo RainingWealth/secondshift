@@ -7,14 +7,16 @@ import {clamp01, mix} from '../lib/anim';
 export const BOARD = {x: 78, y: 262, w: 924, h: 690};
 
 /** Each picture shows the risk, never a payout. p draws the picture, q its key stroke. */
-const Risk: React.FC<{i: number; p: number; q: number; g: number}> = ({i, p, q, g}) => {
+const Risk: React.FC<{i: number; p: number; q: number; g: number; pulse?: number; mark?: number}> = ({i, p, q, g, pulse = 0, mark = 0}) => {
   if (i === 0) return <g>
     <path d="M0 40H190" opacity={p > .02 ? 1 : 0} pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - p} stroke={C.cyanDeep} strokeWidth="20" strokeLinecap="round"/>
-    <path d="M232 40H640" stroke={C.redDeep} strokeWidth="10" strokeDasharray="24 26" opacity={.75 * p}/>
+    <path d="M232 40H640" stroke={C.red} strokeWidth={46 * pulse} opacity={.3 * pulse}/>
+    <path d="M232 40H640" stroke={C.redDeep} strokeWidth={10 + 12 * pulse} strokeDasharray="24 26" opacity={(.75 + .25 * pulse) * p}/>
     <path d="M680 40H770" stroke={C.cyanDeep} strokeWidth="20" strokeLinecap="round" opacity={p}/>
     {q > 0 ? <><path d={`M250 40H${mix(250, 442, q)}`} stroke={C.cyan} strokeWidth="30" strokeLinecap="round"/>
       <circle cx={250 + ((g * 3) % 192) * q} cy="40" r="6" fill="#EFFFFF"/>
       <path d={`M250 70V84H${mix(250, 442, q)}V70`} stroke={C.cyanDeep} strokeWidth="6" fill="none" strokeLinejoin="round"/></> : null}
+    {mark > 0 ? <path d={`M462 62V92H${mix(462, 660, mark)}${mark > .98 ? 'V62' : ''}`} stroke={C.redDeep} strokeWidth="11" fill="none" strokeLinejoin="round" strokeLinecap="round"/> : null}
   </g>;
   const person = (x: number, s: number, fill: string) => <g key={x} transform={`translate(${x} 100) scale(${s})`} fill={fill}><circle cy="-92" r="25"/><path d="M-38 0V-24Q-38 -58 0 -58Q38 -58 38 -24V0Z"/></g>;
   if (i === 1) return <g opacity={p}>
@@ -28,9 +30,9 @@ const Risk: React.FC<{i: number; p: number; q: number; g: number}> = ({i, p, q, 
   </g>;
 };
 
-export type CardState = {land: number; active: number; p?: number; q?: number};
+export type CardState = {land: number; active: number; p?: number; q?: number; pulse?: number; mark?: number};
 /** The budget sheet turned into a planning view: three separate kinds of cover, one explained at a time. */
-export const PlanBoard: React.FC<{g: number; open: number; cards: CardState[]; dimIdle?: number}> = ({g, open, cards, dimIdle = 0}) => {
+export const PlanBoard: React.FC<{g: number; open: number; cards: CardState[]; dimIdle?: number; /** How far below its place a card starts. */ rise?: number}> = ({g, open, cards, dimIdle = 0, rise = 120}) => {
   const {x, y, w, h} = BOARD;
   let cy = y + 100;
   const total = cards.reduce((s, c) => s + c.active, 0);
@@ -43,14 +45,14 @@ export const PlanBoard: React.FC<{g: number; open: number; cards: CardState[]; d
       const top = cy; cy += ch + 16;
       if (c.land <= 0) return null;
       const mid = top + mix(ch / 2, 58, clamp01(c.active * 2.2));
-      return <g key={i} opacity={clamp01(c.land * 2) * mix(1 - .42 * dimIdle, 1, c.active)} transform={`translate(0 ${(1 - c.land) * 120})`}>
+      return <g key={i} opacity={clamp01(c.land * 2) * mix(1 - .42 * dimIdle, 1, c.active)} transform={`translate(0 ${(1 - c.land) * rise})`}>
         <rect x={x + 34} y={top + 7} width={w - 68} height={ch} rx="20" fill="#050D18" opacity=".35"/>
         <rect x={x + 28} y={top} width={w - 56} height={ch} rx="20" fill={PAPER} stroke={C.cyan} strokeWidth={6 * c.active}/>
         <rect x={x + 28} y={top} width="16" height={ch} rx="8" fill={C.cyanDeep}/>
         <Label x={x + 74} y={mid + 21} size={mix(60, 64, c.active)} fill={INK} weight={900}>{COPY.covers[i]}</Label>
         {c.active > .6 ? <g opacity={clamp01((c.active - .6) / .35)}>
           <Label x={x + 74} y={top + 136} size={46} fill="#4A586C" weight={700}>{COPY.risks[i]}</Label>
-          <g transform={`translate(${x + 78} ${top + 178}) scale(1)`} fill="none"><Risk i={i} p={c.p ?? 0} q={c.q ?? 0} g={g}/></g>
+          <g transform={`translate(${x + 78} ${top + 178}) scale(1)`} fill="none"><Risk i={i} p={c.p ?? 0} q={c.q ?? 0} g={g} pulse={c.pulse} mark={c.mark}/></g>
         </g> : null}
       </g>;
     })}

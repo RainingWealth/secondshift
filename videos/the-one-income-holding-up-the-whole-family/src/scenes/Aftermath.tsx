@@ -3,7 +3,7 @@ import {Canvas} from '../components/Artwork';
 import {Budget} from '../components/Budget';
 import {CuteRig} from '../components/characters/CuteRig';
 import {Injured} from '../components/Injured';
-import {Burst, Helmet, NightRoom, Tag} from '../components/Sets';
+import {Burst, Floor, Helmet, NightRoom, Tag} from '../components/Sets';
 import {at, shake} from '../lib/act';
 import {easeInOut, easeOut, lin, mix, prog} from '../lib/anim';
 import {useClock} from '../lib/scene';
@@ -31,8 +31,7 @@ const Home: React.FC<{g: number}> = ({g}) => {
   const size = mix(.7, .94, roll), y = mix(1110, 1268, roll), x = 540;
   return <g>
     <rect x="-100" y="-100" width="1300" height="2100" fill="#1A2539"/>
-    <rect x="-100" y="1080" width="1300" height="900" fill="#141D2E"/>
-    <path d="M-100 1080H1200" stroke="#0B111E" strokeWidth="14"/>
+    <Floor y={1080}/>
     <rect x="270" y="300" width="540" height="800" fill="#5E4638"/>
     <rect x="304" y="334" width="472" height="746" fill="#8E9DB8"/>
     <path d="M304 334H776" stroke="#F4E3BE" strokeWidth="22"/>
@@ -50,7 +49,7 @@ const Home: React.FC<{g: number}> = ({g}) => {
 const Hook: React.FC<{g: number}> = ({g}) => {
   const k = prog(g, HOOK, SHEET_AT - HOOK, lin);
   return <g>
-    <NightRoom z={1.7} px={260} py={600} sy={800} dark={.55} glow={.5}/>
+    <NightRoom z={1.7} px={260} py={600} sy={800} dark={.55} glow={.5} floor={1170}/>
     <g transform={`translate(300 720) scale(${1 + .12 * k}) translate(-300 -720)`}>
       <path d="M90 330H520" stroke="#8A6E58" strokeWidth="34" strokeLinecap="round"/>
       <WorkBag x={300} y={362} s={1.45} swing={Math.sin((g - HOOK) / 9) * 2.4 * (1 - k)}/>
@@ -67,9 +66,10 @@ const Sheet: React.FC<{g: number}> = ({g}) => {
   const [sx, sy] = shake(g, snap, 18);
   const z = 1.03 + .05 * k + (g >= snap ? .05 * prog(g, snap, 4) : 0);
   return <g>
-    <NightRoom z={1.25} px={560} sy={1000} dark={.46}/>
+    <NightRoom z={1.25} px={560} sy={1000} dark={.46} floor={1240}/>
     <g transform={`translate(${sx} ${sy}) translate(540 900) scale(${z}) translate(-540 -900)`}>
       <Injured x={490} y={866} size={.8} t={g} expression={g >= snap ? 'hurt' : 'reflective'} gaze={{x: 0, y: 5}}/>
+      <path d="M20 1300H92V1650H20Z M990 1300H1062V1650H990Z" fill="#35292A"/>
       <rect x="-60" y="836" width="1200" height="520" rx="30" fill="#5B473D"/>
       <Budget g={g} income={1} broken={g >= snap ? 1 : 0} bills={[0, 1, 2].map(() => ({land: 0, stamp: 0}))}/>
       <Burst x={720} y={934} k={g - snap} r={70} color="#F06262"/>

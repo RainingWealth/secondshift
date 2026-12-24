@@ -47,6 +47,8 @@ export type CuteRigProps = {
   overArms?: React.ReactNode; headExtra?: React.ReactNode;
   /** Argument face: no blink, no blush, slanted lids, turned-down open mouth. */
   fierce?: boolean;
+  /** Head size relative to the body, e.g. to make a child read as a child. */
+  headScale?: number;
   /** Hurt, tired face: no blush, no blink, mouth corners down even while speaking. */
   sorrow?: boolean;
   /** Upper eyelids: drop 0..1 of the eye, slant >0 lowers the inner corner (anger), <0 the outer (sorrow). */
@@ -200,7 +202,7 @@ const HeldItem: React.FC<{item: CuteItem; w: Pt; flip: boolean; slip: number; ti
 };
 
 /** Approved cute vector face, shared unchanged by every look. Feet anchor at position; adult height about 830 units. */
-export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'robert' || look === 'robertYoung' ? 'warmSmile' : 'neutral'), posture = 'standing', view = 'front', gesture, gaze = {}, size = 1, position = {x: 540, y: 1500}, t, dim = 0, chair = true, briefcase, facing = 'right', item, slip = 0, itemTitle, itemValue, itemTone, run = 0, lean = 0, slump = 0, part = 'all', talk = 0, arms: armsOverride, backNode, legsNode, overArms, headExtra, fierce = false, sorrow = false, lids}) => {
+export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'robert' || look === 'robertYoung' ? 'warmSmile' : 'neutral'), posture = 'standing', view = 'front', gesture, gaze = {}, size = 1, position = {x: 540, y: 1500}, t, dim = 0, chair = true, briefcase, facing = 'right', item, slip = 0, itemTitle, itemValue, itemTone, run = 0, lean = 0, slump = 0, part = 'all', talk = 0, arms: armsOverride, backNode, legsNode, overArms, headExtra, fierce = false, sorrow = false, lids, headScale}) => {
   const now = t ?? 0;
   const p = CUTE_PALETTES[look];
   const mood = fierce ? {...FACE[expression], blush: 0, browIn: 17, browOut: -12} : sorrow ? {...FACE[expression], blush: 0} : FACE[expression];
@@ -496,7 +498,7 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
     <path d={`M${eyeL - 30} -20 l18 -6 M${eyeR - 30} -20 l18 -6`} stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" opacity="0.7" />
   </g> : null;
 
-  const hs = p.headScale ?? 1;
+  const hs = headScale ?? p.headScale ?? 1;
   const head = <g transform={`translate(0 ${headY + breath + (hs - 1) * 120}) rotate(${mood.tilt + sway + slump * 5}) scale(${hs})`}>
     {p.cap ? null : hairBack()}
     {p.hairStyle !== 'bob' ? <g fill={d(p.skin)} stroke={d(p.shade)} strokeWidth="3"><ellipse cx="-150" cy="22" rx="23" ry="29" /><ellipse cx="150" cy="22" rx="23" ry="29" /></g> : null}

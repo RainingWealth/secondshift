@@ -12,7 +12,8 @@ import {at} from './lib/act';
 const StoryCaptions: React.FC = () => {
   const g = useCurrentFrame();
   const k = g - at('a2', 'accident');
-  return <Captions hidden={(k >= 3 && k < 9) || (g >= segEnd('t3') + 3 && g < SCENE.covers.start)} />;
+  // Headlights and flash (k < 3): no grey strip, navy words on the white. Black frames: nothing.
+  return <Captions hidden={(k >= 3 && k < 9) || (g >= segEnd('t3') + 3 && g < SCENE.covers.start)} band={!(k >= -5 && k < 3)} ink={k >= 0 && k < 3} />;
 };
 import {DisputeScene} from './scenes/Dispute';
 import {AccidentScene} from './scenes/Accident';

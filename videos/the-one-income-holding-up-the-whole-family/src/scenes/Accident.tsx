@@ -136,6 +136,7 @@ const Aftershock: React.FC<{g: number; from: number}> = ({g, from}) => {
       {Array.from({length: 26}, (_, i) => <rect key={i} x={rand(i) * 1200 - 60} y={480 + rand(i + 30) * 900} width={60 + rand(i + 60) * 190} height="6" rx="3" fill={i % 4 ? '#3C547A' : '#9C7F55'} opacity=".55"/>)}
       {[0, 1].map((i) => <rect key={i} x={-120 + i * 700} y="1270" width="380" height="34" fill="#5E6B84" opacity=".7"/>)}
       {[180, 520, 880].map((x, i) => <path key={x} d={`M${x} 430q-20 180 14 380`} stroke={i === 1 ? '#E9B35F' : '#6F93C4'} strokeWidth="26" strokeLinecap="round" opacity=".16"/>)}
+      {Array.from({length: 14}, (_, i) => <rect key={i} x={rand(i + 90) * 1100 - 40} y={1350 + rand(i + 120) * 520} width={90 + rand(i + 150) * 220} height="7" rx="3.5" fill={i % 4 ? '#2C4266' : '#6E5C45'} opacity=".5"/>)}
       <ellipse cx="350" cy="1085" rx="230" ry="44" fill="#000" opacity=".45"/>
       <g transform="translate(340 1060) rotate(-24) scale(1.35)"><path d="M-168 -30Q0 30 168 -30Q120 40 0 44Q-120 40 -168 -30Z" fill="#2A3242"/><Helmet strap={false} crack/></g>
       <path d="M255 1100q-40 40 -90 24M262 1108q10 46 60 52" fill="none" stroke="#2A3242" strokeWidth="14" strokeLinecap="round"/>

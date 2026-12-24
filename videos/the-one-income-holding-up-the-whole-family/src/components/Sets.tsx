@@ -7,13 +7,38 @@ import {Room, Tag} from './Home';
 export {Tag};
 
 /** The same HDB dining corner as before, at night: (px, py) of the room lands on screen (sx, sy). */
-export const NightRoom: React.FC<{z?: number; px?: number; py?: number; sx?: number; sy?: number; dark?: number; glow?: number; time?: number}> =
-  ({z = 1.15, px = 540, py = 850, sx = 540, sy = 1090, dark = .34, glow = 1, time = 1}) => <g>
-    <g transform={`translate(${sx} ${sy}) scale(${z}) translate(${-px} ${-py})`}><Room time={time} turn={1}/></g>
+export const NightRoom: React.FC<{z?: number; px?: number; py?: number; sx?: number; sy?: number; dark?: number; glow?: number; time?: number; floor?: number}> =
+  ({z = 1.15, px = 540, py = 850, sx = 540, sy = 1090, dark = .34, glow = 1, time = 1, floor}) => <g>
+    <g transform={`translate(${sx} ${sy}) scale(${z}) translate(${-px} ${-py})`}><Room time={time} turn={1} floorless={floor !== undefined}/></g>
     <rect x="-300" y="-300" width="1700" height="2500" fill="#060B16" opacity={dark}/>
     <defs><radialGradient id="lampPool"><stop stopColor="#FFC877" stopOpacity=".3"/><stop offset="1" stopColor="#FFC877" stopOpacity="0"/></radialGradient></defs>
     <ellipse cx="540" cy="780" rx="760" ry="640" fill="url(#lampPool)" opacity={glow}/>
+    {floor !== undefined ? <Floor y={floor}/> : null}
   </g>;
+
+/** A quiet navy floor: boards, a soft pool of lamplight, low contrast so captions stay clean. y is the wall's base. */
+export const Floor: React.FC<{y: number}> = ({y}) => <g>
+  <defs>
+    <linearGradient id="boards" x1="0" y1="0" x2="0" y2="1"><stop stopColor="#1D2942"/><stop offset="1" stopColor="#141D31"/></linearGradient>
+    <radialGradient id="floorLamp"><stop stopColor="#FFC877" stopOpacity=".17"/><stop offset="1" stopColor="#FFC877" stopOpacity="0"/></radialGradient>
+  </defs>
+  <rect x="-500" y={y} width="2100" height={2300 - y} fill="url(#boards)"/>
+  {[36, 92, 166, 262, 384, 536, 722].map((d, i) => <g key={d} stroke="#0B1222" strokeWidth="4" opacity=".6">
+    <path d={`M-500 ${y + d}H1600`}/>
+    {[0, 1, 2, 3].map((j) => {
+      const x = -100 + j * 390 + (i % 3) * 130, next = [36, 92, 166, 262, 384, 536, 722, 950][i + 1];
+      return <path key={j} d={`M${x} ${y + d}L${540 + (x - 540) * (1 + (next - d) / 900)} ${y + next}`}/>;
+    })}
+  </g>)}
+  <ellipse cx="600" cy={y + 200} rx="640" ry="260" fill="url(#floorLamp)"/>
+  <rect x="-500" y={y - 14} width="2100" height="16" fill="#2B3854"/>
+  <path d={`M-500 ${y + 4}H1600`} stroke="#090F1D" strokeWidth="9" opacity=".8"/>
+</g>;
+
+/** Soft contact shadow under feet or wheels. */
+export const Shadow: React.FC<{x: number; y: number; rx: number}> = ({x, y, rx}) => <g fill="#03060D">
+  <ellipse cx={x} cy={y} rx={rx} ry={rx * .12} opacity=".3"/><ellipse cx={x} cy={y - 2} rx={rx * .78} ry={rx * .06} opacity=".45"/>
+</g>;
 
 export const Wash: React.FC<{h?: number; opacity?: number}> = ({h = 620, opacity = 1}) => <g opacity={opacity}>
   <defs><linearGradient id="topWash" x2="0" y2="1"><stop stopColor={C.navy} stopOpacity=".97"/><stop offset=".68" stopColor={C.navy} stopOpacity=".86"/><stop offset="1" stopColor={C.navy} stopOpacity="0"/></linearGradient></defs>
