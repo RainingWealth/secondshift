@@ -9,9 +9,9 @@ import {FPS} from '../lib/timeline';
 type Page = {onScreen: boolean; speaker?: string; start: number; end: number; text: string; words: Array<{t: string; s: number; e: number; tone: string}>};
 const PAGES = (caps as unknown as {pages: Page[]}).pages.filter((p) => p.onScreen);
 const TONE: Record<string, string> = {cyan: C.cyan, amber: C.amber, red: C.red, none: C.white, amount: C.white};
-type SpeakerSpec = {label?: string; accent?: 'cyan' | 'red' | 'amber'};
+type SpeakerSpec = {label?: string; accent?: 'cyan' | 'red' | 'amber' | 'white'};
 const SPEAKERS = (production as {speakers?: Record<string, SpeakerSpec>}).speakers ?? {};
-const SPEAKER_ACCENT: Record<NonNullable<SpeakerSpec['accent']>, string> = {cyan: C.cyan, red: C.red, amber: C.amber};
+const SPEAKER_ACCENT: Record<NonNullable<SpeakerSpec['accent']>, string> = {cyan: C.cyan, red: C.red, amber: C.amber, white: C.white};
 
 export const Captions: React.FC<{hidden?: boolean}> = ({hidden}) => {
   const g = useCurrentFrame();
@@ -44,9 +44,9 @@ export const Captions: React.FC<{hidden?: boolean}> = ({hidden}) => {
           })}
         </div>
       </div>
-      {speaker ? <div style={{position: 'absolute', left: 0, right: 0, top: CAP.top - 31, display: 'flex', justifyContent: 'center', opacity: op, transform: `translateY(${(1 - op) * 4}px)`}}>
-        <span style={{fontFamily: FONT.text, fontSize: 19, lineHeight: '24px', fontWeight: 800, letterSpacing: '0.16em', color: speaker.accent,
-          padding: '0 12px', borderRadius: 12, border: `1px solid ${speaker.accent}66`, background: 'rgba(16,24,39,0.78)', textShadow: '0 1px 8px rgba(0,0,0,0.55)'}}>{speaker.label}</span>
+      {speaker ? <div style={{position: 'absolute', left: 0, right: 0, top: CAP.top - 35, display: 'flex', justifyContent: 'center', opacity: op, transform: `translateY(${(1 - op) * 4}px)`}}>
+        <span style={{fontFamily: FONT.text, fontSize: 26, lineHeight: '32px', fontWeight: 800, letterSpacing: '0.16em', color: speaker.accent,
+          padding: '0 16px', borderRadius: 18, border: `1px solid ${speaker.accent}66`, background: 'rgba(16,24,39,0.78)', textShadow: '0 1px 8px rgba(0,0,0,0.55)'}}>{speaker.label}</span>
       </div> : null}
     </AbsoluteFill>
   );

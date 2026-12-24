@@ -1,8 +1,9 @@
 /** Every visible word lives here, apart from captions. Lines marked (brief) are verbatim from the handoff. */
 export const COPY = {
   label: 'ILLUSTRATIVE FICTIONAL COMPOSITE',
-  message: 'I can’t come to work today.',                                   // (brief)
-  opening: ['ONE PAY CHEQUE.', 'THE WHOLE HOUSEHOLD.'],                     // (brief)
+  heading: ['ONE ACCIDENT.', 'NO PAY CHEQUE.'],                             // (brief)
+  overdue: 'OVERDUE',                                                        // (brief)
+  caller: 'Home',                                                            // (brief)
   budget: 'Household budget', income: 'Income',
   bills: ['Mortgage', 'Childcare', 'Groceries'],                           // (brief)
   due: 'DUE',

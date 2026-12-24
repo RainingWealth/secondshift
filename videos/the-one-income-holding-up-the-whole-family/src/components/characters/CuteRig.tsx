@@ -37,7 +37,23 @@ export type CuteRigProps = {
   slump?: number;
   /** 'arms' draws only arms, hands and held item, so they can be layered over a table drawn after the body. */
   part?: 'all' | 'arms';
+  /** Speaking mouth, 0..1 open. Replaces the expression's mouth while above 0. */
+  talk?: number;
+  /** Replace either arm's elbow and wrist (rig units). Left and right are screen sides before mirroring. */
+  arms?: {left?: ArmPose; right?: ArmPose};
+  /** Drawn behind the body instead of the chair, and legs drawn instead of the rig's own. Neither leans with the torso. */
+  backNode?: React.ReactNode; legsNode?: React.ReactNode;
+  /** Drawn over the torso and arms, and over the face. */
+  overArms?: React.ReactNode; headExtra?: React.ReactNode;
+  /** Argument face: no blink, no blush, slanted lids, turned-down open mouth. */
+  fierce?: boolean;
+  /** Hurt, tired face: no blush, no blink, mouth corners down even while speaking. */
+  sorrow?: boolean;
+  /** Upper eyelids: drop 0..1 of the eye, slant >0 lowers the inner corner (anger), <0 the outer (sorrow). */
+  lids?: Lids;
 };
+export type Lids = {drop: number; slant: number};
+export type ArmPose = {elbow: [number, number]; wrist: [number, number]};
 
 type Hair = 'bob' | 'combed' | 'short' | 'bun' | 'pony' | 'curly' | 'crop';
 type Wardrobe = 'overshirt' | 'cardigan' | 'shirt' | 'sweater' | 'shawl' | 'polo' | 'blouse';
@@ -184,16 +200,17 @@ const HeldItem: React.FC<{item: CuteItem; w: Pt; flip: boolean; slip: number; ti
 };
 
 /** Approved cute vector face, shared unchanged by every look. Feet anchor at position; adult height about 830 units. */
-export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'robert' || look === 'robertYoung' ? 'warmSmile' : 'neutral'), posture = 'standing', view = 'front', gesture, gaze = {}, size = 1, position = {x: 540, y: 1500}, t, dim = 0, chair = true, briefcase, facing = 'right', item, slip = 0, itemTitle, itemValue, itemTone, run = 0, lean = 0, slump = 0, part = 'all'}) => {
+export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'robert' || look === 'robertYoung' ? 'warmSmile' : 'neutral'), posture = 'standing', view = 'front', gesture, gaze = {}, size = 1, position = {x: 540, y: 1500}, t, dim = 0, chair = true, briefcase, facing = 'right', item, slip = 0, itemTitle, itemValue, itemTone, run = 0, lean = 0, slump = 0, part = 'all', talk = 0, arms: armsOverride, backNode, legsNode, overArms, headExtra, fierce = false, sorrow = false, lids}) => {
   const now = t ?? 0;
   const p = CUTE_PALETTES[look];
-  const mood = FACE[expression];
+  const mood = fierce ? {...FACE[expression], blush: 0, browIn: 17, browOut: -12} : sorrow ? {...FACE[expression], blush: 0} : FACE[expression];
+  const lid: Lids | undefined = lids ?? (fierce ? {drop: .34, slant: .36} : undefined);
   const poseGesture = gesture ?? (look === 'brotherB' ? 'armsCrossed' : 'rest');
   const uid = React.useId().replace(/:/g, '');
   const d = (c: string) => dimColor(c, dim);
   const offset = {founder: 22, partner: 65, daniel: 24, rachel: 68, mrsTan: 67, vincent: 37, vincentYoung: 37, robert: 53, robertYoung: 53, adviser: 81, brotherA: 17, brotherB: 63, brotherC: 31, brotherD: 104, father: 50, mother: 80, girl: 120, boy: 9, grandpa: 43, grandma: 95, ben: 22, mei: 77, ahhock: 41, customerRep: 58, supplierRep: 88, driver: 12, worker1: 33, worker2: 71, worker3: 99, daddy: 40, mummy: 90, doctor: 60, amanda: 17, lawyerM: 28, eldestBro: 46, secondBro: 84, amandaCream: 5, kelvin: 63, adrian: 31, lawyer: 104, staff1: 50, staff2: 80, staff3: 120, staff4: 9}[look];
   const phase = (((now + offset) % 131) + 131) % 131;
-  const blink = phase < 6 ? Math.max(0.08, Math.abs(phase - 3) / 3) : 1;
+  const blink = phase < 6 && !fierce && !sorrow ? Math.max(0.08, Math.abs(phase - 3) / 3) : 1;
   const breath = Math.sin(now / 27) * 3;
   const sway = Math.sin(now / 71 + offset) * 1.2;
   const seated = posture === 'seated';
@@ -208,6 +225,8 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
   const armPose = (side: number): {elbow: Pt; wrist: Pt} => {
     const rest = {elbow: [side * 138, T + 135] as Pt, wrist: [side * (seated ? 96 : 136), T + (seated ? 222 : 236)] as Pt};
     const lead = side > 0;
+    const forced = lead ? armsOverride?.right : armsOverride?.left;
+    if (forced) return forced;
     switch (poseGesture) {
       case 'onTable': return {elbow: [side * 140, T + 150], wrist: [side * 56, T + 208]};
       case 'holding': return {elbow: [side * 144, T + 150], wrist: [side * 62, T + 132]};
@@ -259,7 +278,10 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
           <path d={`M${mx + ux * 8} ${my + uy * 8} L${mx + ux * 9} ${my + uy * 9}`} stroke={d(p.edge)} strokeWidth="60" strokeLinecap="butt" opacity="0.55" />
         </g>;
       })() : null}
-      <path d={`M${s[0]} ${s[1] - 12} Q${e[0]} ${e[1] - 48} ${e[0] + side * 8} ${e[1] - 8}`} fill="none" stroke={d(p.jacketHi)} strokeWidth="9" strokeLinecap="round" opacity="0.8" />
+      <path d={(side > 0 ? armsOverride?.right : armsOverride?.left)
+        // a posed arm bends further than the built-in ones: keep the highlight on the sleeve itself
+        ? `M${s[0]} ${s[1] - 10} Q${(s[0] + e[0]) / 2} ${(s[1] + e[1]) / 2 - 10} ${.25 * s[0] + .5 * e[0] + .25 * w[0]} ${.25 * s[1] + .5 * e[1] + .25 * w[1] - 10}`
+        : `M${s[0]} ${s[1] - 12} Q${e[0]} ${e[1] - 48} ${e[0] + side * 8} ${e[1] - 8}`} fill="none" stroke={d(p.jacketHi)} strokeWidth="9" strokeLinecap="round" opacity="0.8" />
       <g transform={`translate(${w[0]} ${w[1]}) rotate(${handAngle})`}>
         <path d="M-26 -18H26V2H-26Z" fill={d(p.jacketHi)} stroke={d(p.edge)} strokeWidth="3"/>
         <circle cx="17" cy="-8" r="3" fill={d(p.edge)}/>
@@ -419,7 +441,12 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
         <circle cx={x - 10 * sx + gx} cy={-6 + gy} r={small ? 8 : 11} fill="#FFFFFF" />
         <circle cx={x + 11 * sx + gx} cy={23 + gy} r="5" fill="#FFFFFF" />
       </g>
-      {expression === 'deadpan' ? <g><path d={`M${x - 34 * sx} ${8 - ry * .5} V${8 - ry - 4} H${x + 34 * sx} V${8 - ry * .5}Z`} fill={d(p.skin)}/><path d={`M${x - 31 * sx} ${8 - ry * .5} H${x + 31 * sx}`} stroke={faceInk} strokeWidth="8" strokeLinecap="round" /></g> : <path d={`M${x - 33 * sx} ${8 - ry * 0.55} Q${x} ${8 - ry * 1.32} ${x + 33 * sx} ${8 - ry * 0.55}`} fill="none" stroke={faceInk} strokeWidth="9" strokeLinecap="round" />}
+      {lid ? (() => {
+        const top = 8 - ry - 8, w = 35 * sx, inner = x < turn ? 1 : -1;
+        const mid = 8 - ry + lid.drop * 2 * ry, yIn = mid + lid.slant * ry * .7, yOut = mid - lid.slant * ry * .7;
+        const yl = inner > 0 ? yOut : yIn, yr = inner > 0 ? yIn : yOut;
+        return <g><path d={`M${x - w} ${top}H${x + w}V${yr}L${x - w} ${yl}Z`} fill={d(p.skin)}/><path d={`M${x - w} ${yl}L${x + w} ${yr}`} stroke={faceInk} strokeWidth="10" strokeLinecap="round"/></g>;
+      })() : expression === 'deadpan' ? <g><path d={`M${x - 34 * sx} ${8 - ry * .5} V${8 - ry - 4} H${x + 34 * sx} V${8 - ry * .5}Z`} fill={d(p.skin)}/><path d={`M${x - 31 * sx} ${8 - ry * .5} H${x + 31 * sx}`} stroke={faceInk} strokeWidth="8" strokeLinecap="round" /></g> : <path d={`M${x - 33 * sx} ${8 - ry * 0.55} Q${x} ${8 - ry * 1.32} ${x + 33 * sx} ${8 - ry * 0.55}`} fill="none" stroke={faceInk} strokeWidth="9" strokeLinecap="round" />}
       {p.female ? <path d={`M${x + Math.sign(x - turn) * 31 * sx} ${8 - ry * 0.56} l${Math.sign(x - turn) * 13} -8`} stroke={faceInk} strokeWidth="6" strokeLinecap="round" /> : null}
     </g>;
   };
@@ -427,6 +454,20 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
   const brow = (x: number, side: number) => expression === 'deadpan' ? <path d={`M${x - 24} -52 H${x + 24}`} stroke={faceInk} strokeWidth="8" strokeLinecap="round" /> : <path d={`M${x - side * 24} ${-52 + mood.browIn} Q${x} ${-60 + (mood.browIn + mood.browOut) / 2} ${x + side * 24} ${-52 + mood.browOut}`} fill="none" stroke={faceInk} strokeWidth={p.female ? 8 : p.heavyBrow ? 15 : 11} strokeLinecap="round" />;
   const mouth = () => {
     const line = d('#9A4A48');
+    if (fierce) {
+      const open = 92 + Math.max(.15, talk) * 34;
+      return <g><path d={`M-37 103 Q-34 70 0 70 Q34 70 37 103 Q0 ${2 * open - 103} -37 103Z`} fill={line} stroke={line} strokeWidth="5" strokeLinejoin="round"/>
+        <path d="M-25 82 Q0 70 25 82 L23 89 Q0 80 -23 89Z" fill="#FFFDF9"/></g>;
+    }
+    if (sorrow && talk > 0.08) {
+      const h = 6 + talk * 16;
+      return <path d={`M-22 ${94 + h * .3} Q-18 78 0 78 Q18 78 22 ${94 + h * .3} Q0 ${82 + h * .5} -22 ${94 + h * .3}Z`} fill={line} stroke={line} strokeWidth="6" strokeLinejoin="round"/>;
+    }
+    if (talk > 0.08) {
+      const h = 12 + talk * 36, w = expression === 'angry' ? 36 : expression === 'sad' || expression === 'hurt' || expression === 'reflective' ? 19 : 25;
+      return <g><path d={`M${-w} 78 Q0 ${expression === 'angry' ? 70 : 74} ${w} 78 Q${w * .82} ${78 + h} 0 ${78 + h} Q${-w * .82} ${78 + h} ${-w} 78Z`} fill={line}/>
+        {talk > .5 ? <path d={`M${-w * .45} ${72 + h} Q0 ${62 + h} ${w * .45} ${72 + h} Q0 ${82 + h} ${-w * .45} ${72 + h}Z`} fill="#F29A93"/> : null}</g>;
+    }
     switch (mood.mouth) {
       case 'stiffSmile': return <g><path d="M-49 77 Q0 69 49 77 L43 99 Q0 107 -43 99Z" fill="#FFFDF9" stroke={line} strokeWidth="5" strokeLinejoin="round" /><path d="M-29 80 V99 M-10 78 V101 M10 78 V101 M29 80 V99" stroke="#D9C6B9" strokeWidth="2" /></g>;
       case 'level': return <path d="M-26 87 H26" stroke={line} strokeWidth="7" strokeLinecap="round" />;
@@ -479,6 +520,7 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
     {p.ruffled ? <path d="M-88 -150 L-108 -177 L-69 -165 L-43 -188 L-37 -167 M65 -157 L99 -173 L91 -147" fill={ink} stroke={ink} strokeWidth="6" strokeLinejoin="round" /> : null}
     {mood.tear ? <g><path d="M96 66 Q86 92 96 106 Q112 92 96 66Z" fill="#BFE8FF" stroke="#7FC4EA" strokeWidth="3" /><circle cx="94" cy="92" r="4" fill="#fff" opacity="0.9" /></g> : null}
     {p.sideburns ? <g fill={d(p.sideburns)} opacity="0.95"><path d="M-146 -6 Q-152 34 -140 66 L-124 64 Q-130 24 -128 -2Z" /><path d="M146 -6 Q152 34 140 66 L124 64 Q130 24 128 -2Z" /></g> : null}
+    {headExtra}
     {p.grey ? <path d="M-132 -70 Q-124 -112 -92 -136" fill="none" stroke={d('#B9B4BC')} strokeWidth="5" strokeLinecap="round" opacity="0.75" /> : null}
   </g>;
 
@@ -506,15 +548,17 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
   </g>;
   return <g transform={`translate(${position.x} ${position.y}) scale(${facing === 'left' ? -rigSize : rigSize} ${rigSize})`}>
     <ellipse cx="0" cy="-4" rx="150" ry="17" fill="#000000" opacity="0.22" />
+    {backNode}
+    {legsNode}
     <g transform={`rotate(${bodyTilt} 0 -228)`}>
-      {seated && chair ? <g>
+      {seated && chair && !backNode ? <g>
         <rect x="-148" y={T - 6} width="296" height={-T - 150} rx="46" fill={d(chairPalette.back)} stroke={d(chairPalette.edge)} strokeWidth="7" />
         <path d={`M-118 ${B + 66} V-12 M118 ${B + 66} V-12`} stroke={d(chairPalette.legs)} strokeWidth="20" strokeLinecap="round" />
         <rect x="-164" y={B + 28} width="328" height="42" rx="21" fill={d(chairPalette.seat)} />
       </g> : null}
-      <g transform={`scale(${bw} 1)`}>{legs}</g>
+      {legsNode ? null : <g transform={`scale(${bw} 1)`}>{legs}</g>}
       {carriedCase}
-      <g transform={`translate(0 ${breath * 0.45})`}><g transform={`scale(${bw} 1)`}>{torso}{arm(-1)}{behind ? null : arm(1)}</g></g>
+      <g transform={`translate(0 ${breath * 0.45})`}><g transform={`scale(${bw} 1)`}>{torso}{arm(-1)}{behind ? null : arm(1)}</g>{overArms}</g>
       {head}
       {behind ? <g transform={`translate(0 ${breath * 0.45})`}><g transform={`scale(${bw} 1)`}>{arm(1)}</g></g> : null}
       {itemNode}

@@ -53,4 +53,28 @@ write('chair', noise(.8, 120, 900) * np.sin(np.pi * t / .8) ** 2 * (.7 + .3 * si
 d = 4.0
 t = t_(d)
 write('room', norm(noise(d, 60, 700)) + .25 * norm(noise(d, 800, 2600)) * (.5 + .5 * sine(.7, t)), .045)
+def hit(t, at):
+    u = np.maximum(0, t - at)
+    return u, (t >= at)
+
+t = t_(.6)   # a hand and a bill slammed on a wooden table: a knock with weight, no sharp edge
+write('slam', norm(noise(.6, 60, 1400)) * np.exp(-t / .035) + .9 * np.sin(2 * np.pi * (95 - 40 * t) * t) * np.exp(-t / .11)
+      + .25 * norm(noise(.6, 500, 3000)) * np.exp(-t / .09), .75)
+t = t_(1.3)   # one dull thud
+write('thud', np.sin(2 * np.pi * (62 - 18 * t) * t) * np.exp(-t / .3) + .5 * norm(noise(1.3, 30, 320)) * np.exp(-t / .12), .85)
+t = t_(.9)   # heartbeat, two soft beats
+beat = np.zeros(len(t))
+for at, level in ((.02, 1.0), (.24, .7)):
+    u, on = hit(t, at)
+    beat += level * np.sin(2 * np.pi * 58 * u) * np.exp(-u / .07) * on
+write('heart', beat, .6)
+t = t_(1.6)   # wheelchair rolling in: soft rumble and a small squeak at each turn
+squeak = sum(np.sin(2 * np.pi * 1150 * hit(t, at)[0]) * np.exp(-hit(t, at)[0] / .04) * hit(t, at)[1] for at in (.2, .75, 1.3))
+write('wheel', norm(noise(1.6, 90, 700)) * np.sin(np.pi * t / 1.6) ** .7 * (.7 + .3 * sine(9, t)) + .1 * squeak, .25)
+t = t_(2.6)   # scooter, low and smooth
+write('scooter', (sine(92, t) + .4 * sine(184, t) + .5 * norm(noise(2.6, 60, 500))) * (.75 + .25 * sine(27, t)) * np.clip(t / .2, 0, 1) * np.clip((2.6 - t) / .3, 0, 1), .16)
+t = t_(.3)   # a short swish for the cuts
+write('swish', noise(.3, 500, 3200) * np.sin(np.pi * t / .3) ** 3, .2)
+t = t_(.34)
+write('pop', np.sin(2 * np.pi * (420 + 500 * t) * t) * np.exp(-t / .07), .18)
 print('effects written')

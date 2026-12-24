@@ -1,784 +1,992 @@
 {
  "pages": [
   {
-   "scene": "disruption",
-   "seg": "s1a",
-   "speaker": "narrator",
+   "scene": "dispute",
+   "seg": "d1",
+   "speaker": "wife",
    "onScreen": true,
    "words": [
     {
      "t": "The",
-     "s": 0.333,
-     "e": 0.38,
+     "s": 0.067,
+     "e": 0.094,
      "tone": "none"
     },
     {
-     "t": "message",
-     "s": 0.393,
-     "e": 0.895,
+     "t": "mortgage",
+     "s": 0.105,
+     "e": 0.585,
+     "tone": "amber"
+    },
+    {
+     "t": "is",
+     "s": 0.597,
+     "e": 0.753,
      "tone": "none"
     },
     {
-     "t": "came",
-     "s": 0.908,
-     "e": 1.192,
+     "t": "due",
+     "s": 0.764,
+     "e": 0.943,
      "tone": "none"
     },
     {
-     "t": "before",
-     "s": 1.205,
-     "e": 1.553,
-     "tone": "none"
-    },
-    {
-     "t": "breakfast:",
-     "s": 1.566,
-     "e": 2.339,
+     "t": "Friday.",
+     "s": 0.954,
+     "e": 1.568,
      "tone": "none"
     }
    ],
-   "start": 0.283,
-   "end": 2.689,
-   "text": "The message came before breakfast:"
+   "start": 0.017,
+   "end": 1.67,
+   "text": "The mortgage is due Friday."
   },
   {
-   "scene": "disruption",
-   "seg": "s1b",
-   "speaker": "narrator",
+   "scene": "dispute",
+   "seg": "d2",
+   "speaker": "wife",
    "onScreen": true,
    "words": [
     {
-     "t": "\u2018I",
+     "t": "Where's",
+     "s": 1.7,
+     "e": 1.915,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 1.926,
+     "e": 2.007,
+     "tone": "none"
+    },
+    {
+     "t": "money?",
+     "s": 2.019,
+     "e": 2.597,
+     "tone": "amber"
+    }
+   ],
+   "start": 1.67,
+   "end": 2.703,
+   "text": "Where's the money?"
+  },
+  {
+   "scene": "dispute",
+   "seg": "d3",
+   "speaker": "husband",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "I",
      "s": 2.733,
-     "e": 2.814,
+     "e": 2.789,
      "tone": "none"
     },
     {
-     "t": "can\u2019t",
-     "s": 2.827,
-     "e": 3.098,
+     "t": "can't",
+     "s": 2.8,
+     "e": 3.078,
      "tone": "none"
     },
     {
-     "t": "come",
-     "s": 3.11,
-     "e": 3.329,
+     "t": "even",
+     "s": 3.09,
+     "e": 3.344,
+     "tone": "none"
+    },
+    {
+     "t": "walk!",
+     "s": 3.356,
+     "e": 3.738,
+     "tone": "none"
+    }
+   ],
+   "start": 2.703,
+   "end": 3.837,
+   "text": "I can't even walk!"
+  },
+  {
+   "scene": "dispute",
+   "seg": "d4",
+   "speaker": "husband",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "How",
+     "s": 3.867,
+     "e": 4.01,
+     "tone": "none"
+    },
+    {
+     "t": "am",
+     "s": 4.022,
+     "e": 4.169,
+     "tone": "none"
+    },
+    {
+     "t": "I",
+     "s": 4.182,
+     "e": 4.255,
+     "tone": "none"
+    },
+    {
+     "t": "supposed",
+     "s": 4.267,
+     "e": 4.758,
      "tone": "none"
     },
     {
      "t": "to",
-     "s": 3.342,
-     "e": 3.471,
+     "s": 4.77,
+     "e": 4.868,
+     "tone": "none"
+    },
+    {
+     "t": "work?",
+     "s": 4.88,
+     "e": 5.383,
+     "tone": "none"
+    }
+   ],
+   "start": 3.837,
+   "end": 5.733,
+   "text": "How am I supposed to work?"
+  },
+  {
+   "scene": "accident",
+   "seg": "a1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Six",
+     "s": 6.367,
+     "e": 6.712,
+     "tone": "none"
+    },
+    {
+     "t": "weeks",
+     "s": 6.725,
+     "e": 7.073,
+     "tone": "none"
+    },
+    {
+     "t": "earlier,",
+     "s": 7.086,
+     "e": 7.64,
+     "tone": "none"
+    }
+   ],
+   "start": 6.317,
+   "end": 7.842,
+   "text": "Six weeks earlier,"
+  },
+  {
+   "scene": "accident",
+   "seg": "a1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "he",
+     "s": 7.872,
+     "e": 8.078,
+     "tone": "none"
+    },
+    {
+     "t": "left",
+     "s": 8.091,
+     "e": 8.4,
+     "tone": "none"
+    },
+    {
+     "t": "for",
+     "s": 8.413,
+     "e": 8.568,
      "tone": "none"
     },
     {
      "t": "work",
-     "s": 3.484,
-     "e": 3.716,
+     "s": 8.581,
+     "e": 8.838,
      "tone": "none"
     },
     {
-     "t": "today.\u2019",
-     "s": 3.729,
-     "e": 4.283,
+     "t": "like",
+     "s": 8.851,
+     "e": 9.122,
+     "tone": "none"
+    },
+    {
+     "t": "any",
+     "s": 9.135,
+     "e": 9.418,
+     "tone": "none"
+    },
+    {
+     "t": "other",
+     "s": 9.431,
+     "e": 9.676,
+     "tone": "none"
+    },
+    {
+     "t": "morning.",
+     "s": 9.689,
+     "e": 10.307,
      "tone": "none"
     }
    ],
-   "start": 2.689,
-   "end": 4.633,
-   "text": "\u2018I can\u2019t come to work today.\u2019"
+   "start": 7.842,
+   "end": 10.537,
+   "text": "he left for work like any other morning."
   },
   {
-   "scene": "household",
-   "seg": "s2",
+   "scene": "accident",
+   "seg": "a2",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
-     "t": "In",
-     "s": 4.9,
-     "e": 5.046,
+     "t": "Then",
+     "s": 10.567,
+     "e": 10.82,
      "tone": "none"
     },
     {
-     "t": "this",
-     "s": 5.059,
-     "e": 5.317,
+     "t": "came",
+     "s": 10.834,
+     "e": 11.181,
      "tone": "none"
     },
-    {
-     "t": "home,",
-     "s": 5.33,
-     "e": 5.845,
-     "tone": "none"
-    },
-    {
-     "t": "one",
-     "s": 6.051,
-     "e": 6.335,
-     "tone": "none"
-    },
-    {
-     "t": "salary",
-     "s": 6.348,
-     "e": 6.824,
-     "tone": "none"
-    },
-    {
-     "t": "covers",
-     "s": 6.837,
-     "e": 7.288,
-     "tone": "none"
-    }
-   ],
-   "start": 4.85,
-   "end": 7.271,
-   "text": "In this home, one salary covers"
-  },
-  {
-   "scene": "household",
-   "seg": "s2",
-   "speaker": "narrator",
-   "onScreen": true,
-   "words": [
     {
      "t": "the",
-     "s": 7.301,
-     "e": 7.404,
+     "s": 11.195,
+     "e": 11.348,
      "tone": "none"
     },
     {
-     "t": "mortgage,",
-     "s": 7.417,
-     "e": 8.19,
-     "tone": "amber"
+     "t": "accident.",
+     "s": 11.362,
+     "e": 12.237,
+     "tone": "none"
+    }
+   ],
+   "start": 10.537,
+   "end": 12.587,
+   "text": "Then came the accident."
+  },
+  {
+   "scene": "aftermath",
+   "seg": "m1",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "He",
+     "s": 13.7,
+     "e": 13.816,
+     "tone": "none"
     },
     {
-     "t": "childcare",
-     "s": 8.422,
-     "e": 9.067,
-     "tone": "amber"
+     "t": "survived.",
+     "s": 13.829,
+     "e": 14.627,
+     "tone": "none"
+    }
+   ],
+   "start": 13.65,
+   "end": 14.937,
+   "text": "He survived."
+  },
+  {
+   "scene": "aftermath",
+   "seg": "m2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "But",
+     "s": 14.967,
+     "e": 15.057,
+     "tone": "none"
     },
+    {
+     "t": "he",
+     "s": 15.069,
+     "e": 15.185,
+     "tone": "none"
+    },
+    {
+     "t": "can't",
+     "s": 15.198,
+     "e": 15.469,
+     "tone": "none"
+    },
+    {
+     "t": "do",
+     "s": 15.482,
+     "e": 15.636,
+     "tone": "none"
+    },
+    {
+     "t": "his",
+     "s": 15.649,
+     "e": 15.843,
+     "tone": "none"
+    },
+    {
+     "t": "job,",
+     "s": 15.856,
+     "e": 16.229,
+     "tone": "none"
+    }
+   ],
+   "start": 14.937,
+   "end": 16.444,
+   "text": "But he can't do his job,"
+  },
+  {
+   "scene": "aftermath",
+   "seg": "m2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
     {
      "t": "and",
-     "s": 9.17,
-     "e": 9.286,
+     "s": 16.474,
+     "e": 16.667,
      "tone": "none"
     },
     {
-     "t": "groceries.",
-     "s": 9.299,
-     "e": 10.226,
-     "tone": "amber"
+     "t": "his",
+     "s": 16.68,
+     "e": 16.886,
+     "tone": "none"
+    },
+    {
+     "t": "paid",
+     "s": 16.899,
+     "e": 17.144,
+     "tone": "none"
+    },
+    {
+     "t": "leave",
+     "s": 17.157,
+     "e": 17.402,
+     "tone": "none"
+    },
+    {
+     "t": "has",
+     "s": 17.415,
+     "e": 17.673,
+     "tone": "none"
+    },
+    {
+     "t": "run",
+     "s": 17.685,
+     "e": 17.917,
+     "tone": "none"
+    },
+    {
+     "t": "out.",
+     "s": 17.93,
+     "e": 18.304,
+     "tone": "none"
     }
    ],
-   "start": 7.271,
-   "end": 10.576,
-   "text": "the mortgage, childcare and groceries."
+   "start": 16.444,
+   "end": 18.654,
+   "text": "and his paid leave has run out."
   },
   {
-   "scene": "interruption",
-   "seg": "s4",
+   "scene": "bills",
+   "seg": "b1",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
-     "t": "By",
-     "s": 11.1,
-     "e": 11.267,
+     "t": "His",
+     "s": 18.833,
+     "e": 19.039,
      "tone": "none"
     },
     {
-     "t": "evening,",
-     "s": 11.28,
-     "e": 11.925,
+     "t": "was",
+     "s": 19.052,
+     "e": 19.296,
      "tone": "none"
     },
     {
      "t": "the",
-     "s": 12.118,
-     "e": 12.285,
+     "s": 19.309,
+     "e": 19.438,
      "tone": "none"
     },
     {
-     "t": "bills",
-     "s": 12.298,
-     "e": 12.659,
+     "t": "only",
+     "s": 19.451,
+     "e": 19.747,
+     "tone": "none"
+    },
+    {
+     "t": "salary.",
+     "s": 19.76,
+     "e": 20.508,
      "tone": "amber"
-    },
-    {
-     "t": "are",
-     "s": 12.672,
-     "e": 12.801,
-     "tone": "none"
-    },
-    {
-     "t": "still",
-     "s": 12.814,
-     "e": 13.123,
-     "tone": "none"
-    },
-    {
-     "t": "there,",
-     "s": 13.136,
-     "e": 13.574,
-     "tone": "none"
     }
    ],
-   "start": 11.05,
-   "end": 13.815,
-   "text": "By evening, the bills are still there,"
+   "start": 18.783,
+   "end": 20.737,
+   "text": "His was the only salary."
   },
   {
-   "scene": "interruption",
-   "seg": "s4",
-   "speaker": "narrator",
-   "onScreen": true,
-   "words": [
-    {
-     "t": "but",
-     "s": 13.845,
-     "e": 14.025,
-     "tone": "none"
-    },
-    {
-     "t": "the",
-     "s": 14.038,
-     "e": 14.167,
-     "tone": "none"
-    },
-    {
-     "t": "pay",
-     "s": 14.18,
-     "e": 14.412,
-     "tone": "none"
-    },
-    {
-     "t": "cheque",
-     "s": 14.425,
-     "e": 14.734,
-     "tone": "none"
-    },
-    {
-     "t": "may",
-     "s": 14.747,
-     "e": 14.901,
-     "tone": "none"
-    },
-    {
-     "t": "be",
-     "s": 14.914,
-     "e": 15.108,
-     "tone": "none"
-    },
-    {
-     "t": "interrupted.",
-     "s": 15.12,
-     "e": 16.022,
-     "tone": "red"
-    }
-   ],
-   "start": 13.815,
-   "end": 16.372,
-   "text": "but the pay cheque may be interrupted."
-  },
-  {
-   "scene": "assumption",
-   "seg": "s5",
+   "scene": "bills",
+   "seg": "b2",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "The",
-     "s": 16.633,
-     "e": 16.698,
+     "s": 20.767,
+     "e": 20.83,
      "tone": "none"
     },
     {
-     "t": "family",
-     "s": 16.711,
-     "e": 17.111,
+     "t": "mortgage",
+     "s": 20.843,
+     "e": 21.423,
+     "tone": "amber"
+    },
+    {
+     "t": "didn't",
+     "s": 21.435,
+     "e": 21.796,
      "tone": "none"
     },
     {
-     "t": "doesn\u2019t",
-     "s": 17.124,
-     "e": 17.536,
-     "tone": "none"
-    },
-    {
-     "t": "need",
-     "s": 17.549,
-     "e": 17.755,
-     "tone": "none"
-    },
-    {
-     "t": "a",
-     "s": 17.768,
-     "e": 17.871,
-     "tone": "none"
-    },
-    {
-     "t": "promise",
-     "s": 17.884,
-     "e": 18.322,
+     "t": "stop.",
+     "s": 21.809,
+     "e": 22.35,
      "tone": "none"
     }
    ],
-   "start": 16.583,
-   "end": 18.305,
-   "text": "The family doesn\u2019t need a promise"
+   "start": 20.737,
+   "end": 22.7,
+   "text": "The mortgage didn't stop."
   },
   {
-   "scene": "assumption",
-   "seg": "s5",
+   "scene": "bills",
+   "seg": "b3",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
-     "t": "that",
-     "s": 18.335,
-     "e": 18.528,
+     "t": "Childcare",
+     "s": 22.767,
+     "e": 23.307,
+     "tone": "amber"
+    },
+    {
+     "t": "didn't",
+     "s": 23.32,
+     "e": 23.694,
      "tone": "none"
     },
     {
-     "t": "nothing",
-     "s": 18.541,
-     "e": 18.966,
-     "tone": "none"
-    },
-    {
-     "t": "can",
-     "s": 18.979,
-     "e": 19.211,
-     "tone": "none"
-    },
-    {
-     "t": "go",
-     "s": 19.224,
-     "e": 19.417,
-     "tone": "none"
-    },
-    {
-     "t": "wrong.",
-     "s": 19.43,
-     "e": 19.933,
+     "t": "stop.",
+     "s": 23.707,
+     "e": 24.287,
      "tone": "none"
     }
    ],
-   "start": 18.305,
-   "end": 20.283,
-   "text": "that nothing can go wrong."
+   "start": 22.717,
+   "end": 24.603,
+   "text": "Childcare didn't stop."
   },
   {
-   "scene": "reframe",
-   "seg": "s6",
+   "scene": "bills",
+   "seg": "b4",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
-     "t": "They",
-     "s": 20.567,
-     "e": 20.707,
+     "t": "Groceries",
+     "s": 24.633,
+     "e": 25.254,
+     "tone": "amber"
+    },
+    {
+     "t": "didn't",
+     "s": 25.267,
+     "e": 25.641,
      "tone": "none"
     },
     {
-     "t": "need",
-     "s": 20.72,
-     "e": 20.965,
+     "t": "stop.",
+     "s": 25.653,
+     "e": 26.22,
      "tone": "none"
-    },
-    {
-     "t": "to",
-     "s": 20.978,
-     "e": 21.107,
-     "tone": "none"
-    },
-    {
-     "t": "plan",
-     "s": 21.12,
-     "e": 21.468,
-     "tone": "cyan"
     }
    ],
-   "start": 20.517,
-   "end": 21.451,
-   "text": "They need to plan"
+   "start": 24.603,
+   "end": 26.57,
+   "text": "Groceries didn't stop."
   },
   {
-   "scene": "reframe",
-   "seg": "s6",
+   "scene": "turn",
+   "seg": "t1",
+   "speaker": "wife",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "We",
+     "s": 27.033,
+     "e": 27.217,
+     "tone": "none"
+    },
+    {
+     "t": "insured",
+     "s": 27.231,
+     "e": 27.745,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 27.759,
+     "e": 27.898,
+     "tone": "none"
+    },
+    {
+     "t": "bike.",
+     "s": 27.912,
+     "e": 28.495,
+     "tone": "none"
+    }
+   ],
+   "start": 26.983,
+   "end": 28.737,
+   "text": "We insured the bike."
+  },
+  {
+   "scene": "turn",
+   "seg": "t2",
+   "speaker": "wife",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "We",
+     "s": 28.767,
+     "e": 28.943,
+     "tone": "none"
+    },
+    {
+     "t": "insured",
+     "s": 28.958,
+     "e": 29.493,
+     "tone": "none"
+    },
+    {
+     "t": "the",
+     "s": 29.508,
+     "e": 29.612,
+     "tone": "none"
+    },
+    {
+     "t": "phone.",
+     "s": 29.627,
+     "e": 30.401,
+     "tone": "none"
+    }
+   ],
+   "start": 28.737,
+   "end": 30.703,
+   "text": "We insured the phone."
+  },
+  {
+   "scene": "turn",
+   "seg": "t3",
+   "speaker": "wife",
+   "onScreen": true,
+   "words": [
+    {
+     "t": "Who",
+     "s": 30.733,
+     "e": 30.949,
+     "tone": "none"
+    },
+    {
+     "t": "insured",
+     "s": 30.965,
+     "e": 31.559,
+     "tone": "none"
+    },
+    {
+     "t": "your",
+     "s": 31.575,
+     "e": 31.762,
+     "tone": "none"
+    },
+    {
+     "t": "income?",
+     "s": 31.778,
+     "e": 32.637,
+     "tone": "none"
+    }
+   ],
+   "start": 30.703,
+   "end": 32.987,
+   "text": "Who insured your income?"
+  },
+  {
+   "scene": "covers",
+   "seg": "c1",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
-     "t": "for",
-     "s": 21.481,
-     "e": 21.635,
+     "t": "That's",
+     "s": 33.9,
+     "e": 34.244,
      "tone": "none"
     },
     {
-     "t": "what",
-     "s": 21.648,
-     "e": 21.854,
+     "t": "the",
+     "s": 34.257,
+     "e": 34.438,
      "tone": "none"
     },
     {
-     "t": "happens",
-     "s": 21.867,
-     "e": 22.37,
-     "tone": "none"
-    },
-    {
-     "t": "if",
-     "s": 22.383,
-     "e": 22.576,
-     "tone": "none"
-    },
-    {
-     "t": "it",
-     "s": 22.589,
-     "e": 22.744,
-     "tone": "none"
-    },
-    {
-     "t": "does.",
-     "s": 22.756,
-     "e": 23.362,
+     "t": "gap.",
+     "s": 34.451,
+     "e": 35.043,
      "tone": "none"
     }
    ],
-   "start": 21.451,
-   "end": 23.712,
-   "text": "for what happens if it does."
+   "start": 33.85,
+   "end": 35.393,
+   "text": "That's the gap."
   },
   {
-   "scene": "distinction",
-   "seg": "s7a",
+   "scene": "covers",
+   "seg": "c2",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "Income",
-     "s": 24.1,
-     "e": 24.478,
+     "s": 35.467,
+     "e": 35.846,
      "tone": "none"
     },
     {
      "t": "protection",
-     "s": 24.491,
-     "e": 25.045,
+     "s": 35.859,
+     "e": 36.426,
      "tone": "cyan"
     },
     {
      "t": "may",
-     "s": 25.058,
-     "e": 25.2,
+     "s": 36.439,
+     "e": 36.568,
      "tone": "none"
     },
     {
      "t": "replace",
-     "s": 25.213,
-     "e": 25.677,
+     "s": 36.581,
+     "e": 37.045,
      "tone": "none"
     },
     {
      "t": "part",
-     "s": 25.689,
-     "e": 25.921,
+     "s": 37.057,
+     "e": 37.315,
      "tone": "none"
     },
     {
      "t": "of",
-     "s": 25.934,
-     "e": 26.115,
+     "s": 37.328,
+     "e": 37.47,
+     "tone": "none"
+    },
+    {
+     "t": "your",
+     "s": 37.483,
+     "e": 37.612,
      "tone": "none"
     },
     {
      "t": "income",
-     "s": 26.128,
-     "e": 26.527,
+     "s": 37.624,
+     "e": 38.024,
      "tone": "none"
     }
    ],
-   "start": 24.05,
-   "end": 26.51,
-   "text": "Income protection may replace part of income"
+   "start": 35.417,
+   "end": 38.007,
+   "text": "Income protection may replace part of your income"
   },
   {
-   "scene": "distinction",
-   "seg": "s7a",
+   "scene": "covers",
+   "seg": "c2",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "during",
-     "s": 26.54,
-     "e": 26.836,
+     "s": 38.037,
+     "e": 38.333,
      "tone": "none"
     },
     {
      "t": "a",
-     "s": 26.849,
-     "e": 26.927,
+     "s": 38.346,
+     "e": 38.423,
      "tone": "none"
     },
     {
      "t": "covered",
-     "s": 26.939,
-     "e": 27.352,
+     "s": 38.436,
+     "e": 38.849,
      "tone": "none"
     },
     {
      "t": "disability.",
-     "s": 27.365,
-     "e": 28.254,
+     "s": 38.862,
+     "e": 39.764,
      "tone": "none"
     }
    ],
-   "start": 26.51,
-   "end": 28.604,
+   "start": 38.007,
+   "end": 40.103,
    "text": "during a covered disability."
   },
   {
-   "scene": "distinction",
-   "seg": "s7b",
+   "scene": "covers",
+   "seg": "c3",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "Life",
-     "s": 28.733,
-     "e": 28.985,
+     "s": 40.133,
+     "e": 40.393,
      "tone": "none"
     },
     {
      "t": "cover",
-     "s": 28.998,
-     "e": 29.307,
+     "s": 40.406,
+     "e": 40.998,
      "tone": "cyan"
     },
     {
      "t": "may",
-     "s": 29.32,
-     "e": 29.513,
-     "tone": "none"
-    },
-    {
-     "t": "provide",
-     "s": 29.526,
-     "e": 29.926,
-     "tone": "none"
-    },
-    {
-     "t": "financial",
-     "s": 29.938,
-     "e": 30.493,
+     "s": 41.243,
+     "e": 41.436,
      "tone": "none"
     },
     {
      "t": "support",
-     "s": 30.506,
-     "e": 30.995,
+     "s": 41.449,
+     "e": 41.888,
+     "tone": "none"
+    },
+    {
+     "t": "your",
+     "s": 41.9,
+     "e": 42.016,
+     "tone": "none"
+    },
+    {
+     "t": "family",
+     "s": 42.029,
+     "e": 42.506,
      "tone": "none"
     }
    ],
-   "start": 28.683,
-   "end": 30.978,
-   "text": "Life cover may provide financial support"
+   "start": 40.103,
+   "end": 42.489,
+   "text": "Life cover may support your family"
   },
   {
-   "scene": "distinction",
-   "seg": "s7b",
+   "scene": "covers",
+   "seg": "c3",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "if",
-     "s": 31.008,
-     "e": 31.15,
+     "s": 42.519,
+     "e": 42.674,
      "tone": "none"
     },
     {
-     "t": "the",
-     "s": 31.163,
-     "e": 31.292,
+     "t": "you",
+     "s": 42.687,
+     "e": 42.815,
      "tone": "none"
     },
     {
-     "t": "insured",
-     "s": 31.304,
-     "e": 31.73,
-     "tone": "none"
-    },
-    {
-     "t": "person",
-     "s": 31.743,
-     "e": 32.129,
-     "tone": "none"
-    },
-    {
-     "t": "dies.",
-     "s": 32.142,
-     "e": 32.799,
+     "t": "die.",
+     "s": 42.828,
+     "e": 43.266,
      "tone": "none"
     }
    ],
-   "start": 30.978,
-   "end": 33.149,
-   "text": "if the insured person dies."
+   "start": 42.489,
+   "end": 43.616,
+   "text": "if you die."
   },
   {
-   "scene": "distinction",
-   "seg": "s7c",
+   "scene": "covers",
+   "seg": "c4",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "Disability",
-     "s": 33.333,
-     "e": 34.099,
+     "s": 43.7,
+     "e": 44.466,
      "tone": "none"
     },
     {
      "t": "benefits",
-     "s": 34.112,
-     "e": 34.717,
+     "s": 44.479,
+     "e": 45.084,
      "tone": "cyan"
     },
     {
      "t": "depend",
-     "s": 34.73,
-     "e": 35.22,
+     "s": 45.097,
+     "e": 45.587,
      "tone": "none"
     },
     {
      "t": "on",
-     "s": 35.233,
-     "e": 35.375,
+     "s": 45.6,
+     "e": 45.742,
      "tone": "none"
     },
     {
      "t": "the",
-     "s": 35.387,
-     "e": 35.503,
+     "s": 45.754,
+     "e": 45.87,
      "tone": "none"
     },
     {
-     "t": "policy\u2019s",
-     "s": 35.516,
-     "e": 36.135,
+     "t": "policy's",
+     "s": 45.883,
+     "e": 46.502,
      "tone": "none"
     },
     {
      "t": "terms.",
-     "s": 36.148,
-     "e": 36.856,
+     "s": 46.515,
+     "e": 47.223,
      "tone": "amber"
     }
    ],
-   "start": 33.283,
-   "end": 37.206,
-   "text": "Disability benefits depend on the policy\u2019s terms."
+   "start": 43.65,
+   "end": 47.573,
+   "text": "Disability benefits depend on the policy's terms."
   },
   {
    "scene": "action",
-   "seg": "s8",
+   "seg": "x1",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "If",
-     "s": 37.667,
-     "e": 37.811,
+     "s": 47.733,
+     "e": 47.882,
      "tone": "none"
     },
     {
      "t": "one",
-     "s": 37.824,
-     "e": 38.056,
+     "s": 47.895,
+     "e": 48.127,
      "tone": "none"
     },
     {
      "t": "income",
-     "s": 38.069,
-     "e": 38.443,
+     "s": 48.14,
+     "e": 48.527,
      "tone": "none"
     },
     {
      "t": "supports",
-     "s": 38.456,
-     "e": 38.933,
+     "s": 48.54,
+     "e": 49.016,
      "tone": "none"
     },
     {
      "t": "your",
-     "s": 38.945,
-     "e": 39.074,
+     "s": 49.029,
+     "e": 49.158,
      "tone": "none"
     },
     {
      "t": "family,",
-     "s": 39.087,
-     "e": 39.744,
+     "s": 49.171,
+     "e": 49.828,
      "tone": "none"
     }
    ],
-   "start": 37.617,
-   "end": 39.933,
+   "start": 47.683,
+   "end": 50.017,
    "text": "If one income supports your family,"
   },
   {
    "scene": "action",
-   "seg": "s8",
+   "seg": "x1",
    "speaker": "narrator",
    "onScreen": true,
    "words": [
     {
      "t": "review",
-     "s": 39.963,
-     "e": 40.324,
+     "s": 50.047,
+     "e": 50.447,
      "tone": "cyan"
     },
     {
      "t": "the",
-     "s": 40.337,
-     "e": 40.479,
+     "s": 50.46,
+     "e": 50.601,
      "tone": "none"
     },
     {
      "t": "gap",
-     "s": 40.492,
-     "e": 40.762,
+     "s": 50.614,
+     "e": 50.988,
      "tone": "none"
     },
     {
      "t": "before",
-     "s": 40.775,
-     "e": 41.123,
+     "s": 51.194,
+     "e": 51.607,
      "tone": "none"
     },
     {
      "t": "you",
-     "s": 41.136,
-     "e": 41.252,
+     "s": 51.619,
+     "e": 51.735,
      "tone": "none"
     },
     {
      "t": "need",
-     "s": 41.265,
-     "e": 41.536,
+     "s": 51.748,
+     "e": 52.019,
      "tone": "none"
     },
     {
      "t": "to.",
-     "s": 41.549,
-     "e": 41.884,
+     "s": 52.032,
+     "e": 52.367,
      "tone": "none"
     }
    ],
-   "start": 39.933,
-   "end": 42.234,
+   "start": 50.017,
+   "end": 52.717,
    "text": "review the gap before you need to."
   }
  ]

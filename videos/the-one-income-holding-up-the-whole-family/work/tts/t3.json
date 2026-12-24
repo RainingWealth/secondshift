@@ -1,0 +1,27 @@
+{
+ "id": "t3",
+ "text": "Who insured your income?",
+ "duration": 1.97,
+ "words": [
+  {
+   "text": "Who",
+   "start": 0.0,
+   "end": 0.216
+  },
+  {
+   "text": "insured",
+   "start": 0.232,
+   "end": 0.826
+  },
+  {
+   "text": "your",
+   "start": 0.842,
+   "end": 1.029
+  },
+  {
+   "text": "income",
+   "start": 1.045,
+   "end": 1.904
+  }
+ ]
+}

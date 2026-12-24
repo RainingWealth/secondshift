@@ -1,0 +1,32 @@
+{
+ "id": "d1",
+ "text": "The mortgage is due Friday.",
+ "duration": 1.547,
+ "words": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.027
+  },
+  {
+   "text": "mortgage",
+   "start": 0.038,
+   "end": 0.518
+  },
+  {
+   "text": "is",
+   "start": 0.53,
+   "end": 0.686
+  },
+  {
+   "text": "due",
+   "start": 0.697,
+   "end": 0.876
+  },
+  {
+   "text": "Friday",
+   "start": 0.887,
+   "end": 1.501
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "id": "m1",
+ "text": "He survived.",
+ "duration": 0.975,
+ "words": [
+  {
+   "text": "He",
+   "start": 0.0,
+   "end": 0.116
+  },
+  {
+   "text": "survived",
+   "start": 0.129,
+   "end": 0.927
+  }
+ ]
+}

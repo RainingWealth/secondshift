@@ -4,21 +4,29 @@ import {C} from './config/theme';
 import {Captions} from './components/Captions';
 import {Grain, SafeZones, Vignette} from './components/Overlays';
 import {SceneWindow} from './lib/scene';
-import {TL} from './lib/timeline';
-import {DisruptionScene} from './scenes/Disruption';
-import {HouseholdScene} from './scenes/Household';
+import {SCENE, segEnd, TL} from './lib/timeline';
+import {useCurrentFrame} from 'remotion';
+import {at} from './lib/act';
+
+/** No caption over the six black frames, or over the wordless look on his face after her question. */
+const StoryCaptions: React.FC = () => {
+  const g = useCurrentFrame();
+  const k = g - at('a2', 'accident');
+  return <Captions hidden={(k >= 3 && k < 9) || (g >= segEnd('t3') + 3 && g < SCENE.covers.start)} />;
+};
+import {DisputeScene} from './scenes/Dispute';
+import {AccidentScene} from './scenes/Accident';
+import {AftermathScene} from './scenes/Aftermath';
 import {BillsScene} from './scenes/Bills';
-import {InterruptionScene} from './scenes/Interruption';
-import {AssumptionScene} from './scenes/Assumption';
-import {ReframeScene} from './scenes/Reframe';
-import {DistinctionScene} from './scenes/Distinction';
+import {TurnScene} from './scenes/Turn';
+import {CoversScene} from './scenes/Covers';
 import {ActionScene} from './scenes/Action';
 import {AudioLayer} from './lib/audio';
 
 export type VideoProps = {debug: boolean; audio: boolean};
 const SCENE_LAYOUTS: Record<string, React.ComponentType> = {
-  disruption: DisruptionScene, household: HouseholdScene, bills: BillsScene, interruption: InterruptionScene,
-  assumption: AssumptionScene, reframe: ReframeScene, distinction: DistinctionScene, action: ActionScene,
+  dispute: DisputeScene, accident: AccidentScene, aftermath: AftermathScene, bills: BillsScene,
+  turn: TurnScene, covers: CoversScene, action: ActionScene,
 };
 
 export const Video: React.FC<VideoProps> = ({debug, audio}) => (
@@ -27,7 +35,7 @@ export const Video: React.FC<VideoProps> = ({debug, audio}) => (
       const Scene = SCENE_LAYOUTS[scene.id];
       return <SceneWindow key={scene.id} id={scene.id}><Scene /></SceneWindow>;
     })}
-    <Captions />
+    <StoryCaptions />
     <Vignette strength={0.2} />
     <Grain opacity={0.045} />
     {debug ? <SafeZones /> : null}

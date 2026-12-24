@@ -1,0 +1,32 @@
+{
+ "id": "b1",
+ "text": "His was the only salary.",
+ "duration": 1.731,
+ "words": [
+  {
+   "text": "His",
+   "start": 0.0,
+   "end": 0.206
+  },
+  {
+   "text": "was",
+   "start": 0.219,
+   "end": 0.463
+  },
+  {
+   "text": "the",
+   "start": 0.476,
+   "end": 0.605
+  },
+  {
+   "text": "only",
+   "start": 0.618,
+   "end": 0.914
+  },
+  {
+   "text": "salary",
+   "start": 0.927,
+   "end": 1.675
+  }
+ ]
+}

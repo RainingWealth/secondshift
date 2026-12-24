@@ -1,0 +1,27 @@
+{
+ "id": "t1",
+ "text": "We insured the bike.",
+ "duration": 1.59,
+ "words": [
+  {
+   "text": "We",
+   "start": 0.0,
+   "end": 0.184
+  },
+  {
+   "text": "insured",
+   "start": 0.198,
+   "end": 0.712
+  },
+  {
+   "text": "the",
+   "start": 0.726,
+   "end": 0.865
+  },
+  {
+   "text": "bike",
+   "start": 0.879,
+   "end": 1.462
+  }
+ ]
+}

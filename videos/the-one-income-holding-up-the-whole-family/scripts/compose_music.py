@@ -12,9 +12,16 @@ FPS = TL['fps']
 TOTAL = TL['totalFrames'] / FPS
 SC = {s['id']: (s['start'] / FPS, s['end'] / FPS) for s in TL['scenes']}
 SEG = {g['id']: (g['start'] / FPS, g['start'] / FPS + g['durSec'], g) for s in TL['scenes'] for g in s['segments']}
-DIM = next(w['start'] for w in SEG['s4'][2]['words'] if w['display'].startswith('interrupted'))   # the income line dims
-PLAN = SEG['s6'][0] - .2     # the family starts planning
-END = SC['action'][1]
+
+def word(seg, start):
+    return next(w['start'] for w in SEG[seg][2]['words'] if w['display'].startswith(start))
+
+RIDE, HIT = 236 / FPS, word('a2', 'accident')
+MORNING = SC['accident'][0]
+AFTER = SC['aftermath'][0]
+BILLS, TURN, COVERS = SC['bills'][0], SC['turn'][0], SC['covers'][0]
+ACTION, END = SC['action']
+SLAMS = [word(s, 'didn') for s in ('b2', 'b3', 'b4')]
 events = []
 
 def event(t, order, msg):
@@ -42,24 +49,44 @@ def pads(start, end, chords, each, vel):
 
 MINOR = [(38, (57, 62, 65)), (34, (58, 62, 65)), (31, (58, 62, 67)), (33, (57, 61, 64))]
 MAJOR = [(38, (57, 62, 66)), (43, (59, 62, 67)), (33, (57, 61, 64)), (38, (57, 62, 66))]
-pads(0, DIM, MINOR, 4.8, 30)
-pads(PLAN, END - 3.6, MAJOR, 4.2, 36)
-pads(END - 3.6, TOTAL, [(38, (54, 57, 62, 66))], 4.0, 32)   # final resolve
 
-# sparse piano through the morning and evening
-at, i = .3, 0
-phrase = (62, 65, 69, 65, 60, 65, 67, 65)
-while at < DIM - .5:
-    note(4, at, 1.4, phrase[i % len(phrase)], 36 if i % 4 else 42)
-    at += .9; i += 1
-# three isolated notes while the partner studies the budget
-for at, pitch in ((SEG['s5'][0] - .3, 57), (SEG['s5'][0] + 1.3, 62), (SEG['s5'][0] + 2.7, 61)):
-    note(4, at, 2.0, pitch, 28)
-# gentle movement once there is a plan
-at, i = PLAN, 0
+# the argument: a low, tight bed (the heartbeat itself is an effect)
+for at, d in ((0.0, 3.1), (3.1, MORNING - 3.1)):
+    for p in (26, 38):
+        note(2, at, d, p, 46)
+    note(0, at, d, 45, 24)
+    note(0, at, d, 50 if at == 0 else 51, 20)
+# the ordinary morning, light and major until the headlights
+at, i = MORNING + .05, 0
+tune = (74, 78, 81, 78, 76, 79, 83, 79)
+while at < word('a2', 'Then') - .2:
+    note(3, at, .25, tune[i % len(tune)], 46)
+    if i % 4 == 0:
+        note(4, at, 1.0, (50, 55)[(i // 4) % 2], 40)
+    at += .3; i += 1
+pads(MORNING, word('a2', 'Then'), [(38, (62, 66, 69)), (43, (59, 62, 67))], 2.4, 24)
+# after: slow minor, a few piano notes
+pads(AFTER, BILLS, MINOR, 2.8, 30)
+at, i = AFTER + .2, 0
+for p in (69, 65, 62, 65, 67, 62, 58, 61, 62, 57, 58, 61):
+    if at < BILLS - .4:
+        note(4, at, 1.2, p, 34)
+    at += .55
+# the bills: a ticking low pulse that tightens at every slam
+at, i = BILLS, 0
+while at < TURN - .1:
+    n = sum(at >= h for h in SLAMS)
+    note(2, at, .2, (38, 38, 34, 33)[n], 46 + n * 6)
+    note(1, at, .12, (62, 65, 67, 69)[n], 22 + n * 5)
+    at += .4; i += 1
+pads(BILLS, TURN, [(26, (50, 57)), (22, (50, 53)), (19, (50, 55)), (21, (49, 57))], (TURN - BILLS) / 4, 24)
+# nothing at all for the question; warm from the gap onwards
+pads(COVERS, END - 3.6, MAJOR, 3.6, 34)
+pads(END - 3.6, TOTAL, [(38, (54, 57, 62, 66))], 4.0, 32)
+at, i = COVERS + .1, 0
 arp = (62, 66, 69, 74, 69, 66)
 while at < END - 4.0:
-    note(1, at, .5, arp[i % len(arp)], 30 if i % 6 else 38)
+    note(1, at, .5, arp[i % len(arp)], (28 if i % 6 else 36) + (6 if at >= ACTION else 0))
     if i % 6 == 0:
         note(4, at, 1.6, 50, 32)
     at += .45; i += 1
@@ -90,12 +117,13 @@ def dip(a, b, fade=.25):
     return 1 - u * u * (3 - 2 * u)
 
 env = np.ones(len(t))
-env *= 1 - .92 * (1 - dip(DIM - .05, SEG['s5'][0] - .3, .25))   # near silence as the income line dims
-env *= np.clip(t / .05, 0, 1) * np.clip((TOTAL - t) / 1.5, 0, 1)
+env *= np.clip((t - 0) / .02, 0, 1) * np.clip((TOTAL - t) / 1.5, 0, 1)
+env *= 1 - np.clip((t - HIT) / .05, 0, 1) * (t < AFTER - .1)       # the headlights cut the music dead
+env *= 1 - np.clip((t - (TURN - .06)) / .08, 0, 1) * np.clip((COVERS - t) / .12, 0, 1)   # silence for her question
 x *= env[:, None]
 rms = np.sqrt(np.mean(x[x.any(axis=1)] ** 2))
 x *= min(10 ** (-28.6 / 20) / rms, .7 / np.max(np.abs(x)))   # low enough that every narrated line leads the ducked bed by 12 dB
 with wave.open(str(PUB_AUDIO / 'music.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes())
-print(f'music.wav {TOTAL:.2f}s, drop at {DIM:.2f}s, plan at {PLAN:.2f}s')
+print(f'music.wav {TOTAL:.2f}s, silent {TURN:.2f}-{COVERS:.2f}s, impact {HIT:.2f}s')

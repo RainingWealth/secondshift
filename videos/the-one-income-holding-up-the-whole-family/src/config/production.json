@@ -1,197 +1,299 @@
 {
-  "slug": "the-one-income-holding-up-the-whole-family",
-  "video": {
-    "fps": 30,
-    "width": 1080,
-    "height": 1920,
-    "speed": 1.0
+ "slug": "the-one-income-holding-up-the-whole-family",
+ "video": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "speed": 1.0
+ },
+ "copyAllowList": [
+  "ILLUSTRATIVE FICTIONAL COMPOSITE",
+  "policy’s terms",
+  "policy's terms",
+  "policy terms"
+ ],
+ "speakers": {
+  "wife": {
+   "label": "WIFE",
+   "accent": "amber"
   },
-  "voice": {
-    "name": "en-SG-WayneNeural",
-    "rate": "-3%",
-    "pitch": "-2Hz",
-    "amountRate": "-3%"
-  },
-  "copyAllowList": [
-    "ILLUSTRATIVE FICTIONAL COMPOSITE",
-    "policy’s terms",
-    "policy terms"
-  ],
-  "speakers": {},
-  "master": {
-    "truePeak": -2.0
-  },
-  "displayPhrases": {},
-  "tones": {
-    "red": [
-      "^interrupted$"
-    ],
-    "amber": [
-      "^mortgage$",
-      "^childcare$",
-      "^groceries$",
-      "^bills$",
-      "^terms$"
-    ],
-    "cyan": [
-      "^plan$",
-      "^review$",
-      "^cover$",
-      "^protection$",
-      "^benefits$"
-    ]
-  },
-  "numberExpansions": {},
-  "spellcheckAllowList": [
-    "CTA",
-    "SG",
-    "WayneNeural",
-    "en",
-    "cheque",
-    "childcare",
-    "doesn"
-  ],
-  "scenes": [
-    {
-      "id": "disruption",
-      "mood": "crisis",
-      "leadIn": 0.35,
-      "tail": 0.45,
-      "segments": [
-        {
-          "id": "s1a",
-          "text": "The message came before breakfast:",
-          "gapAfter": 0.3
-        },
-        {
-          "id": "s1b",
-          "text": "‘I can’t come to work today.’",
-          "gapAfter": 0
-        }
-      ]
-    },
-    {
-      "id": "household",
-      "mood": "build",
-      "leadIn": 0.1,
-      "tail": 0,
-      "segments": [
-        {
-          "id": "s2",
-          "text": "In this home, one salary covers the mortgage, childcare and groceries.",
-          "gapAfter": 0,
-          "captionBreaks": [
-            "the"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bills",
-      "mood": "build",
-      "leadIn": 0,
-      "tail": 0.55,
-      "segments": [],
-      "startAt": {
-        "segment": "s2",
-        "word": "^the$",
-        "offset": -2
-      }
-    },
-    {
-      "id": "interruption",
-      "mood": "crisis",
-      "leadIn": 0.25,
-      "tail": 0,
-      "segments": [
-        {
-          "id": "s4",
-          "text": "By evening, the bills are still there, but the pay cheque may be interrupted.",
-          "gapAfter": 0
-        }
-      ]
-    },
-    {
-      "id": "assumption",
-      "mood": "still",
-      "leadIn": 0.5,
-      "tail": 0.4,
-      "segments": [
-        {
-          "id": "s5",
-          "text": "The family doesn’t need a promise that nothing can go wrong.",
-          "gapAfter": 0,
-          "captionBreaks": [
-            "that"
-          ]
-        }
-      ],
-      "startAt": {
-        "segment": "s4",
-        "word": "^but$",
-        "offset": -2
-      }
-    },
-    {
-      "id": "reframe",
-      "mood": "resolve",
-      "leadIn": 0.15,
-      "tail": 0.5,
-      "segments": [
-        {
-          "id": "s6",
-          "text": "They need to plan for what happens if it does.",
-          "gapAfter": 0,
-          "captionBreaks": [
-            "for"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "distinction",
-      "mood": "resolve",
-      "leadIn": 0.15,
-      "tail": 0.55,
-      "segments": [
-        {
-          "id": "s7a",
-          "text": "Income protection may replace part of income during a covered disability.",
-          "gapAfter": 0.4,
-          "captionBreaks": [
-            "during"
-          ]
-        },
-        {
-          "id": "s7b",
-          "text": "Life cover may provide financial support if the insured person dies.",
-          "gapAfter": 0.4,
-          "captionBreaks": [
-            "if"
-          ]
-        },
-        {
-          "id": "s7c",
-          "text": "Disability benefits depend on the policy’s terms.",
-          "gapAfter": 0
-        }
-      ]
-    },
-    {
-      "id": "action",
-      "mood": "resolve",
-      "leadIn": 0.2,
-      "tail": 2.6,
-      "segments": [
-        {
-          "id": "s8",
-          "text": "If one income supports your family, review the gap before you need to.",
-          "gapAfter": 0
-        }
-      ]
-    }
-  ],
-  "music": {
-    "duck": 0.6
+  "husband": {
+   "label": "HUSBAND",
+   "accent": "white"
   }
+ },
+ "master": {
+  "truePeak": -2.0
+ },
+ "displayPhrases": {},
+ "tones": {
+  "red": [],
+  "amber": [
+   "^mortgage$",
+   "^childcare$",
+   "^groceries$",
+   "^money$",
+   "^salary$",
+   "^terms$"
+  ],
+  "cyan": [
+   "^review$",
+   "^cover$",
+   "^protection$",
+   "^benefits$"
+  ]
+ },
+ "numberExpansions": {},
+ "spellcheckAllowList": [
+  "CTA",
+  "SG",
+  "WayneNeural",
+  "en",
+  "cheque",
+  "childcare",
+  "doesn",
+  "didn"
+ ],
+ "scenes": [
+  {
+   "id": "dispute",
+   "mood": "crisis",
+   "leadIn": 0.08,
+   "tail": 0.8,
+   "segments": [
+    {
+     "id": "d1",
+     "speaker": "wife",
+     "text": "The mortgage is due Friday.",
+     "gapAfter": 0.08,
+     "rate": "+12%",
+     "pitch": "+6Hz",
+     "gainDb": 2,
+     "pre": 0.015,
+     "post": 0.03
+    },
+    {
+     "id": "d2",
+     "speaker": "wife",
+     "text": "Where's the money?",
+     "gapAfter": 0.08,
+     "rate": "+8%",
+     "pitch": "+14Hz",
+     "gainDb": 2.5,
+     "pre": 0.015,
+     "post": 0.03
+    },
+    {
+     "id": "d3",
+     "speaker": "husband",
+     "text": "I can't even walk!",
+     "gapAfter": 0.1,
+     "rate": "+8%",
+     "pitch": "+10Hz",
+     "gainDb": 3,
+     "pre": 0.015,
+     "post": 0.03
+    },
+    {
+     "id": "d4",
+     "speaker": "husband",
+     "text": "How am I supposed to work?",
+     "gapAfter": 0,
+     "rate": "+2%",
+     "pitch": "+2Hz",
+     "gainDb": 1,
+     "pre": 0.015,
+     "post": 0.03
+    }
+   ]
+  },
+  {
+   "id": "accident",
+   "mood": "build",
+   "leadIn": 0.15,
+   "tail": 1.2,
+   "segments": [
+    {
+     "id": "a1",
+     "speaker": "narrator",
+     "text": "Six weeks earlier, he left for work like any other morning.",
+     "gapAfter": 0.2
+    },
+    {
+     "id": "a2",
+     "speaker": "narrator",
+     "text": "Then came the accident.",
+     "gapAfter": 0,
+     "rate": "-10%",
+     "pitch": "-4Hz"
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "mood": "still",
+   "leadIn": 0.2,
+   "tail": 0.3,
+   "segments": [
+    {
+     "id": "m1",
+     "speaker": "narrator",
+     "text": "He survived.",
+     "gapAfter": 0.3,
+     "rate": "-6%"
+    },
+    {
+     "id": "m2",
+     "speaker": "narrator",
+     "text": "But he can't do his job, and his paid leave has run out.",
+     "gapAfter": 0,
+     "say": "But he can't do his job; and his paid leave has run out."
+    }
+   ]
+  },
+  {
+   "id": "bills",
+   "mood": "crisis",
+   "leadIn": 0.1,
+   "tail": 0.4,
+   "segments": [
+    {
+     "id": "b1",
+     "speaker": "narrator",
+     "text": "His was the only salary.",
+     "gapAfter": 0.2
+    },
+    {
+     "id": "b2",
+     "speaker": "narrator",
+     "text": "The mortgage didn't stop.",
+     "gapAfter": 0.28
+    },
+    {
+     "id": "b3",
+     "speaker": "narrator",
+     "text": "Childcare didn't stop.",
+     "gapAfter": 0.28
+    },
+    {
+     "id": "b4",
+     "speaker": "narrator",
+     "text": "Groceries didn't stop.",
+     "gapAfter": 0
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "mood": "still",
+   "leadIn": 0.3,
+   "tail": 1.05,
+   "segments": [
+    {
+     "id": "t1",
+     "speaker": "wife",
+     "text": "We insured the bike.",
+     "gapAfter": 0.15,
+     "rate": "-10%",
+     "pitch": "-4Hz",
+     "gainDb": -1
+    },
+    {
+     "id": "t2",
+     "speaker": "wife",
+     "text": "We insured the phone.",
+     "gapAfter": 0.25,
+     "rate": "-16%",
+     "pitch": "-5Hz",
+     "gainDb": -1
+    },
+    {
+     "id": "t3",
+     "speaker": "wife",
+     "text": "Who insured your income?",
+     "gapAfter": 0,
+     "rate": "-20%",
+     "pitch": "-8Hz",
+     "gainDb": -1.5
+    }
+   ]
+  },
+  {
+   "id": "covers",
+   "mood": "resolve",
+   "leadIn": 0.15,
+   "tail": 0.3,
+   "segments": [
+    {
+     "id": "c1",
+     "speaker": "narrator",
+     "text": "That's the gap.",
+     "gapAfter": 0.3
+    },
+    {
+     "id": "c2",
+     "speaker": "narrator",
+     "text": "Income protection may replace part of your income during a covered disability.",
+     "gapAfter": 0.3,
+     "captionBreaks": [
+      "during"
+     ]
+    },
+    {
+     "id": "c3",
+     "speaker": "narrator",
+     "text": "Life cover may support your family if you die.",
+     "gapAfter": 0.3,
+     "captionBreaks": [
+      "if"
+     ],
+     "say": "Life cover, may support your family if you die."
+    },
+    {
+     "id": "c4",
+     "speaker": "narrator",
+     "text": "Disability benefits depend on the policy's terms.",
+     "gapAfter": 0
+    }
+   ]
+  },
+  {
+   "id": "action",
+   "mood": "resolve",
+   "leadIn": 0.15,
+   "tail": 2.55,
+   "segments": [
+    {
+     "id": "x1",
+     "speaker": "narrator",
+     "text": "If one income supports your family, review the gap before you need to.",
+     "gapAfter": 0,
+     "say": "If one income supports your family, review the gap, before you need to."
+    }
+   ]
+  }
+ ],
+ "music": {
+  "duck": 0.6
+ },
+ "voices": {
+  "narrator": {
+   "name": "en-SG-WayneNeural",
+   "rate": "-3%",
+   "pitch": "-2Hz"
+  },
+  "wife": {
+   "name": "en-SG-LunaNeural",
+   "rate": "+4%",
+   "pitch": "+0Hz",
+   "room": true
+  },
+  "husband": {
+   "name": "en-SG-WayneNeural",
+   "rate": "+4%",
+   "pitch": "+2Hz",
+   "semitones": 3,
+   "room": true
+  }
+ }
 }

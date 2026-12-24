@@ -1,0 +1,62 @@
+{
+ "id": "a1",
+ "text": "Six weeks earlier, he left for work like any other morning.",
+ "duration": 4.006,
+ "words": [
+  {
+   "text": "Six",
+   "start": 0.0,
+   "end": 0.345
+  },
+  {
+   "text": "weeks",
+   "start": 0.358,
+   "end": 0.706
+  },
+  {
+   "text": "earlier",
+   "start": 0.719,
+   "end": 1.273
+  },
+  {
+   "text": "he",
+   "start": 1.505,
+   "end": 1.711
+  },
+  {
+   "text": "left",
+   "start": 1.724,
+   "end": 2.033
+  },
+  {
+   "text": "for",
+   "start": 2.046,
+   "end": 2.201
+  },
+  {
+   "text": "work",
+   "start": 2.214,
+   "end": 2.471
+  },
+  {
+   "text": "like",
+   "start": 2.484,
+   "end": 2.755
+  },
+  {
+   "text": "any",
+   "start": 2.768,
+   "end": 3.051
+  },
+  {
+   "text": "other",
+   "start": 3.064,
+   "end": 3.309
+  },
+  {
+   "text": "morning",
+   "start": 3.322,
+   "end": 3.94
+  }
+ ]
+}

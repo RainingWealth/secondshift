@@ -1,0 +1,22 @@
+{
+ "id": "b3",
+ "text": "Childcare didn't stop.",
+ "duration": 1.612,
+ "words": [
+  {
+   "text": "Childcare",
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "text": "didn't",
+   "start": 0.553,
+   "end": 0.927
+  },
+  {
+   "text": "stop",
+   "start": 0.94,
+   "end": 1.52
+  }
+ ]
+}

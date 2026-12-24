@@ -1,0 +1,22 @@
+{
+ "id": "c1",
+ "text": "That's the gap.",
+ "duration": 1.255,
+ "words": [
+  {
+   "text": "That's",
+   "start": 0.0,
+   "end": 0.344
+  },
+  {
+   "text": "the",
+   "start": 0.357,
+   "end": 0.538
+  },
+  {
+   "text": "gap",
+   "start": 0.551,
+   "end": 1.143
+  }
+ ]
+}
