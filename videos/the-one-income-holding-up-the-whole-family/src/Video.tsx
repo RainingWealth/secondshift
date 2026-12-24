@@ -5,20 +5,20 @@ import {Captions} from './components/Captions';
 import {Grain, SafeZones, Vignette} from './components/Overlays';
 import {SceneWindow} from './lib/scene';
 import {TL} from './lib/timeline';
-import {HookScene} from './scenes/Hook';
-import {BuiltScene} from './scenes/Built';
-import {DependScene} from './scenes/Depend';
-import {BuyerScene} from './scenes/Buyer';
-import {TeamScene} from './scenes/Team';
-import {PlanScene} from './scenes/Plan';
-import {LessonScene} from './scenes/Lesson';
-import {CtaScene} from './scenes/Cta';
+import {DisruptionScene} from './scenes/Disruption';
+import {HouseholdScene} from './scenes/Household';
+import {BillsScene} from './scenes/Bills';
+import {InterruptionScene} from './scenes/Interruption';
+import {AssumptionScene} from './scenes/Assumption';
+import {ReframeScene} from './scenes/Reframe';
+import {DistinctionScene} from './scenes/Distinction';
+import {ActionScene} from './scenes/Action';
 import {AudioLayer} from './lib/audio';
 
 export type VideoProps = {debug: boolean; audio: boolean};
 const SCENE_LAYOUTS: Record<string, React.ComponentType> = {
-  hook: HookScene, built: BuiltScene, depend: DependScene, buyer: BuyerScene,
-  team: TeamScene, plan: PlanScene, lesson: LessonScene, cta: CtaScene,
+  disruption: DisruptionScene, household: HouseholdScene, bills: BillsScene, interruption: InterruptionScene,
+  assumption: AssumptionScene, reframe: ReframeScene, distinction: DistinctionScene, action: ActionScene,
 };
 
 export const Video: React.FC<VideoProps> = ({debug, audio}) => (

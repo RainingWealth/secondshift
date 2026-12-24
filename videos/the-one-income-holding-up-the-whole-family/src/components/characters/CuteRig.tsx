@@ -12,7 +12,7 @@ export type CuteLook = 'founder' | 'partner' | 'daniel' | 'rachel' | SuccessionL
 export type CuteExpression = 'smug' | 'frozenGrin' | 'deadpan' | 'neutral' | 'confident' | 'happy' | 'worried' | 'stunned' | 'concerned' | 'reflective' | 'determined' | 'distant' | 'warmSmile' | 'laugh' | 'angry' | 'cross' | 'expectant' | 'hurt' | 'sad' | 'alarmed' | 'guilty' | 'praying' | 'tearyJoy' | 'shocked' | 'melt' | 'cheer';
 export type CutePosture = 'seated' | 'standing';
 export type CuteView = 'front' | 'threeQuarter' | 'profile';
-export type CuteGesture = 'rest' | 'onTable' | 'holding' | 'pointing' | 'signing' | 'chin' | 'armsCrossed' | 'presenting' | 'fistsUp' | 'handshake' | 'phone' | 'clipboardChest' | 'tablet' | 'holdingPaper' | 'mugHold' | 'wave' | 'handsOnHead' | 'praying' | 'wipeTear' | 'cradle' | 'clapSmall';
+export type CuteGesture = 'rest' | 'onTable' | 'holding' | 'pointing' | 'signing' | 'chin' | 'armsCrossed' | 'presenting' | 'fistsUp' | 'handshake' | 'phone' | 'clipboardChest' | 'tablet' | 'holdingPaper' | 'mugHold' | 'wave' | 'handsOnHead' | 'praying' | 'wipeTear' | 'cradle' | 'clapSmall' | 'phoneBoth';
 export type CuteItem = 'mug' | 'tablet' | 'clipboard' | 'paper' | 'phone' | 'letter';
 export type CuteRigProps = {
   look: CuteLook; expression?: CuteExpression; posture?: CutePosture; view?: CuteView; gesture?: CuteGesture;
@@ -35,6 +35,8 @@ export type CuteRigProps = {
   lean?: number;
   /** Slump 0..1: shoulders and head sink. */
   slump?: number;
+  /** 'arms' draws only arms, hands and held item, so they can be layered over a table drawn after the body. */
+  part?: 'all' | 'arms';
 };
 
 type Hair = 'bob' | 'combed' | 'short' | 'bun' | 'pony' | 'curly' | 'crop';
@@ -182,7 +184,7 @@ const HeldItem: React.FC<{item: CuteItem; w: Pt; flip: boolean; slip: number; ti
 };
 
 /** Approved cute vector face, shared unchanged by every look. Feet anchor at position; adult height about 830 units. */
-export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'robert' || look === 'robertYoung' ? 'warmSmile' : 'neutral'), posture = 'standing', view = 'front', gesture, gaze = {}, size = 1, position = {x: 540, y: 1500}, t, dim = 0, chair = true, briefcase, facing = 'right', item, slip = 0, itemTitle, itemValue, itemTone, run = 0, lean = 0, slump = 0}) => {
+export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'robert' || look === 'robertYoung' ? 'warmSmile' : 'neutral'), posture = 'standing', view = 'front', gesture, gaze = {}, size = 1, position = {x: 540, y: 1500}, t, dim = 0, chair = true, briefcase, facing = 'right', item, slip = 0, itemTitle, itemValue, itemTone, run = 0, lean = 0, slump = 0, part = 'all'}) => {
   const now = t ?? 0;
   const p = CUTE_PALETTES[look];
   const mood = FACE[expression];
@@ -215,6 +217,7 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
       case 'chin': return lead ? {elbow: [128, T + 152], wrist: [46, T + 16]} : {elbow: [-120, T + 160], wrist: [20, T + 172]};
       case 'fistsUp': return {elbow: [side * 150, T + 52], wrist: [side * 150, T - 150 + Math.sin(now / 5 + (lead ? 0 : 1.7)) * 8]};
       case 'handshake': return lead ? {elbow: [152, T + 138], wrist: [262, T + 158]} : rest;
+      case 'phoneBoth': return {elbow: [side * 132, T + 160], wrist: [side * 44, T + 134]};
       case 'phone': return lead ? {elbow: [160, T + 70], wrist: [176, T - 92]} : {elbow: [-120, T + 150], wrist: [-50, T + 146]};
       case 'clipboardChest': return lead ? {elbow: [128, T + 150], wrist: [34, T + 128]} : {elbow: [-124, T + 156], wrist: [-34, T + 156]};
       case 'tablet': return lead ? {elbow: [150, T + 158], wrist: [84, T + 150]} : {elbow: [-130, T + 160], wrist: [-70, T + 160]};
@@ -492,8 +495,15 @@ export const CuteRig: React.FC<CuteRigProps> = ({look, expression = (look === 'r
   </g> : null;
   const bw = p.bodyW ?? 1;
   const leadWrist = armPose(1).wrist;
-  const itemNode = item ? <g transform={`translate(0 ${breath * 0.45})`}><HeldItem item={item} w={[leadWrist[0] * bw, leadWrist[1]]} flip={facing === 'left'} slip={slip} title={itemTitle} value={itemValue} tone={itemTone} /></g> : null;
+  const two = poseGesture === 'phoneBoth';
+  const itemNode = item ? <g transform={`translate(0 ${breath * 0.45})${two ? ` translate(0 ${T + 150}) scale(1.7) translate(0 ${-(T + 150)})` : ''}`}><HeldItem item={item} w={two ? [0, T + 150] : [leadWrist[0] * bw, leadWrist[1]]} flip={facing === 'left'} slip={slip} title={itemTitle} value={itemValue} tone={itemTone} /></g> : null;
   const bodyTilt = lean + run * 9 + slump * 3;
+  if (part === 'arms') return <g transform={`translate(${position.x} ${position.y}) scale(${facing === 'left' ? -rigSize : rigSize} ${rigSize})`}>
+    <g transform={`rotate(${bodyTilt} 0 -228)`}>
+      <g transform={`translate(0 ${breath * 0.45})`}><g transform={`scale(${bw} 1)`}>{arm(-1)}{arm(1)}</g></g>
+      {itemNode}
+    </g>
+  </g>;
   return <g transform={`translate(${position.x} ${position.y}) scale(${facing === 'left' ? -rigSize : rigSize} ${rigSize})`}>
     <ellipse cx="0" cy="-4" rx="150" ry="17" fill="#000000" opacity="0.22" />
     <g transform={`rotate(${bodyTilt} 0 -228)`}>
