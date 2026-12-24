@@ -129,7 +129,18 @@
      "s": 6.837,
      "e": 7.288,
      "tone": "none"
-    },
+    }
+   ],
+   "start": 4.85,
+   "end": 7.271,
+   "text": "In this home, one salary covers"
+  },
+  {
+   "scene": "household",
+   "seg": "s2",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
     {
      "t": "the",
      "s": 7.301,
@@ -141,18 +152,7 @@
      "s": 7.417,
      "e": 8.19,
      "tone": "amber"
-    }
-   ],
-   "start": 4.85,
-   "end": 8.392,
-   "text": "In this home, one salary covers the mortgage,"
-  },
-  {
-   "scene": "household",
-   "seg": "s2",
-   "speaker": "narrator",
-   "onScreen": true,
-   "words": [
+    },
     {
      "t": "childcare",
      "s": 8.422,
@@ -172,9 +172,9 @@
      "tone": "amber"
     }
    ],
-   "start": 8.392,
+   "start": 7.271,
    "end": 10.576,
-   "text": "childcare and groceries."
+   "text": "the mortgage, childcare and groceries."
   },
   {
    "scene": "interruption",
@@ -399,7 +399,18 @@
      "s": 21.12,
      "e": 21.468,
      "tone": "cyan"
-    },
+    }
+   ],
+   "start": 20.517,
+   "end": 21.451,
+   "text": "They need to plan"
+  },
+  {
+   "scene": "reframe",
+   "seg": "s6",
+   "speaker": "narrator",
+   "onScreen": true,
+   "words": [
     {
      "t": "for",
      "s": 21.481,
@@ -437,9 +448,9 @@
      "tone": "none"
     }
    ],
-   "start": 20.517,
+   "start": 21.451,
    "end": 23.712,
-   "text": "They need to plan for what happens if it does."
+   "text": "for what happens if it does."
   },
   {
    "scene": "distinction",
@@ -482,11 +493,17 @@
      "s": 25.934,
      "e": 26.115,
      "tone": "none"
+    },
+    {
+     "t": "income",
+     "s": 26.128,
+     "e": 26.527,
+     "tone": "none"
     }
    ],
    "start": 24.05,
-   "end": 26.098,
-   "text": "Income protection may replace part of"
+   "end": 26.51,
+   "text": "Income protection may replace part of income"
   },
   {
    "scene": "distinction",
@@ -494,12 +511,6 @@
    "speaker": "narrator",
    "onScreen": true,
    "words": [
-    {
-     "t": "income",
-     "s": 26.128,
-     "e": 26.527,
-     "tone": "none"
-    },
     {
      "t": "during",
      "s": 26.54,
@@ -525,9 +536,9 @@
      "tone": "none"
     }
    ],
-   "start": 26.098,
+   "start": 26.51,
    "end": 28.604,
-   "text": "income during a covered disability."
+   "text": "during a covered disability."
   },
   {
    "scene": "distinction",
@@ -564,11 +575,17 @@
      "s": 29.938,
      "e": 30.493,
      "tone": "none"
+    },
+    {
+     "t": "support",
+     "s": 30.506,
+     "e": 30.995,
+     "tone": "none"
     }
    ],
    "start": 28.683,
-   "end": 30.476,
-   "text": "Life cover may provide financial"
+   "end": 30.978,
+   "text": "Life cover may provide financial support"
   },
   {
    "scene": "distinction",
@@ -576,12 +593,6 @@
    "speaker": "narrator",
    "onScreen": true,
    "words": [
-    {
-     "t": "support",
-     "s": 30.506,
-     "e": 30.995,
-     "tone": "none"
-    },
     {
      "t": "if",
      "s": 31.008,
@@ -613,9 +624,9 @@
      "tone": "none"
     }
    ],
-   "start": 30.476,
+   "start": 30.978,
    "end": 33.149,
-   "text": "support if the insured person dies."
+   "text": "if the insured person dies."
   },
   {
    "scene": "distinction",

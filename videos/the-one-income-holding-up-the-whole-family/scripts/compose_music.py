@@ -1,4 +1,4 @@
-"""Original score, timed from the measured narration: D minor tension, D major from the lesson on."""
+"""Original score, timed from the measured narration: quiet morning, a gap when the income line dims, D major from the plan on."""
 import json
 import pathlib
 import subprocess
@@ -12,8 +12,9 @@ FPS = TL['fps']
 TOTAL = TL['totalFrames'] / FPS
 SC = {s['id']: (s['start'] / FPS, s['end'] / FPS) for s in TL['scenes']}
 SEG = {g['id']: (g['start'] / FPS, g['start'] / FPS + g['durSec'], g) for s in TL['scenes'] for g in s['segments']}
-TURN = SEG['lesson_4'][0] - .2      # tension ends here
-CTA = SC['cta'][0]
+DIM = next(w['start'] for w in SEG['s4'][2]['words'] if w['display'].startswith('interrupted'))   # the income line dims
+PLAN = SEG['s6'][0] - .2     # the family starts planning
+END = SC['action'][1]
 events = []
 
 def event(t, order, msg):
@@ -41,30 +42,29 @@ def pads(start, end, chords, each, vel):
 
 MINOR = [(38, (57, 62, 65)), (34, (58, 62, 65)), (31, (58, 62, 67)), (33, (57, 61, 64))]
 MAJOR = [(38, (57, 62, 66)), (43, (59, 62, 67)), (33, (57, 61, 64)), (38, (57, 62, 66))]
-pads(0, TURN, MINOR, 4.8, 34)
-pads(TURN, SC['cta'][1] - 3.6, MAJOR, 4.2, 38)
-pads(SC['cta'][1] - 3.6, TOTAL, [(38, (54, 57, 62, 66))], 4.0, 34)   # final resolve
+pads(0, DIM, MINOR, 4.8, 30)
+pads(PLAN, END - 3.6, MAJOR, 4.2, 36)
+pads(END - 3.6, TOTAL, [(38, (54, 57, 62, 66))], 4.0, 32)   # final resolve
 
-# low pulse through the tension, tighter once the buyer starts testing
-at, i = .0, 0
-while at < TURN - .3:
-    step = .72 if SC['buyer'][0] <= at < SC['plan'][0] else .9
-    if not (SC['plan'][0] <= at):
-        note(1, at, .3, 50 if i % 4 else 38, 40 if i % 4 else 48)
-    at += step; i += 1
-# measured clarity: gentle eighths from the turn
-at, i = TURN, 0
+# sparse piano through the morning and evening
+at, i = .3, 0
+phrase = (62, 65, 69, 65, 60, 65, 67, 65)
+while at < DIM - .5:
+    note(4, at, 1.4, phrase[i % len(phrase)], 36 if i % 4 else 42)
+    at += .9; i += 1
+# three isolated notes while the partner studies the budget
+for at, pitch in ((SEG['s5'][0] - .3, 57), (SEG['s5'][0] + 1.3, 62), (SEG['s5'][0] + 2.7, 61)):
+    note(4, at, 2.0, pitch, 28)
+# gentle movement once there is a plan
+at, i = PLAN, 0
 arp = (62, 66, 69, 74, 69, 66)
-while at < SC['cta'][1] - 4.0:
-    note(3, at, .4, arp[i % len(arp)], 34 if i % 6 else 42)
+while at < END - 4.0:
+    note(1, at, .5, arp[i % len(arp)], 30 if i % 6 else 38)
     if i % 6 == 0:
-        note(4, at, 1.6, 50, 34)
-    at += .4; i += 1
-# one soft piano note under each of the three questions, then the closing chord
-for seg, pitch in [('lesson_7', 74), ('lesson_8', 76), ('lesson_9', 78)]:
-    note(4, SEG[seg][0] - .1, 1.8, pitch, 50)
+        note(4, at, 1.6, 50, 32)
+    at += .45; i += 1
 for k, p in enumerate((50, 62, 66, 69, 74)):
-    note(4, SC['cta'][1] - 3.4 + k * .09, 3.0, p, 40)
+    note(4, END - 3.4 + k * .09, 3.0, p, 38)
 
 midi = MidiFile(ticks_per_beat=480)
 track = MidiTrack(); midi.tracks.append(track)
@@ -90,8 +90,7 @@ def dip(a, b, fade=.25):
     return 1 - u * u * (3 - 2 * u)
 
 env = np.ones(len(t))
-env *= dip(SEG['hook_2'][1] + .05, SC['hook'][1] - .1, .15)     # the question lands
-env *= dip(SEG['plan_1'][1] + .1, SC['plan'][1] - .1, .2)       # the failed plan
+env *= 1 - .92 * (1 - dip(DIM - .05, SEG['s5'][0] - .3, .25))   # near silence as the income line dims
 env *= np.clip(t / .05, 0, 1) * np.clip((TOTAL - t) / 1.5, 0, 1)
 x *= env[:, None]
 rms = np.sqrt(np.mean(x[x.any(axis=1)] ** 2))
@@ -99,4 +98,4 @@ x *= min(10 ** (-25 / 20) / rms, .7 / np.max(np.abs(x)))
 with wave.open(str(PUB_AUDIO / 'music.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes())
-print(f'music.wav {TOTAL:.2f}s, turn at {TURN:.2f}s')
+print(f'music.wav {TOTAL:.2f}s, drop at {DIM:.2f}s, plan at {PLAN:.2f}s')

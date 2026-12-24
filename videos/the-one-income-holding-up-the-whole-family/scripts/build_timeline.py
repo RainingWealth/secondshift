@@ -120,6 +120,20 @@ def split_sentences(words):
     return out
 
 
+BREAKS = {segment["id"]: segment["captionBreaks"] for scene in CFG["scenes"] for segment in scene["segments"] if "captionBreaks" in segment}
+
+
+def split_at(words, starts):
+    """Open a new caption page at each listed word, so pages break between phrases."""
+    out, current = [], []
+    for word in words:
+        if current and any(clean(word["display"]) == start for start in starts):
+            out.append(current)
+            current = []
+        current.append(word)
+    return out + [current]
+
+
 def split_long(words):
     if textlen(words) <= MAX_CHARS:
         return [words]
@@ -157,7 +171,8 @@ for scene in scenes:
         if current:
             groups.append(current)
         for group in groups:
-            for page_words in split_long(group):
+            manual = BREAKS.get(segment["id"])
+            for page_words in split_at(group, manual) if manual else split_long(group):
                 pages.append({"scene": scene["id"], "seg": segment["id"], "speaker": segment.get("speaker", "narrator"),
                               "onScreen": segment["caption"], "words": page_words})
 for index, page in enumerate(pages):

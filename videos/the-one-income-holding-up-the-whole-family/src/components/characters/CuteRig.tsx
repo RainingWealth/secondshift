@@ -150,7 +150,7 @@ const HeldItem: React.FC<{item: CuteItem; w: Pt; flip: boolean; slip: number; ti
       <FlipText x={-24} y={-160} flip={flip} size={15} weight={800} fill="#FFFFFF" spacing={1.2}>{title ?? ''}</FlipText>
       {[0, 1, 2].map((i) => <rect key={i} x="-98" y={-136 + i * 20} width={i === 1 ? 110 : 140} height="9" rx="4" fill="#C9D4E6" />)}
       <rect x="-100" y="-66" width="152" height="86" rx="12" fill="#FFFFFF" stroke={col} strokeWidth="3" />
-      <FlipText x={-24} y={-38} flip={flip} size={13} weight={800} fill="#5B6678" spacing={1.5}>{COPY.pending}</FlipText>
+      <FlipText x={-24} y={-38} flip={flip} size={13} weight={800} fill="#5B6678" spacing={1.5}>{COPY.budget}</FlipText>
       <FlipText x={-24} y={6} flip={flip} size={30} weight={900} fill={col}>{value ?? ''}</FlipText>
     </g>;
   }
