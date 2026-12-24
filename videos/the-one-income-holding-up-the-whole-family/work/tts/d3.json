@@ -1,0 +1,27 @@
+{
+ "id": "d3",
+ "text": "I can't even walk!",
+ "duration": 1.056,
+ "words": [
+  {
+   "text": "I",
+   "start": 0.0,
+   "end": 0.056
+  },
+  {
+   "text": "can't",
+   "start": 0.067,
+   "end": 0.345
+  },
+  {
+   "text": "even",
+   "start": 0.357,
+   "end": 0.611
+  },
+  {
+   "text": "walk",
+   "start": 0.623,
+   "end": 1.005
+  }
+ ]
+}

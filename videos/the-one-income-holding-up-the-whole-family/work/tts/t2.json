@@ -1,0 +1,27 @@
+{
+ "id": "t2",
+ "text": "We insured the phone.",
+ "duration": 1.714,
+ "words": [
+  {
+   "text": "We",
+   "start": 0.0,
+   "end": 0.176
+  },
+  {
+   "text": "insured",
+   "start": 0.191,
+   "end": 0.726
+  },
+  {
+   "text": "the",
+   "start": 0.741,
+   "end": 0.845
+  },
+  {
+   "text": "phone",
+   "start": 0.86,
+   "end": 1.634
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s7b",
+ "text": "Life cover may provide financial support if the insured person dies.",
+ "duration": 4.192,
+ "words": [
+  {
+   "text": "Life",
+   "start": 0.0,
+   "end": 0.252
+  },
+  {
+   "text": "cover",
+   "start": 0.265,
+   "end": 0.574
+  },
+  {
+   "text": "may",
+   "start": 0.587,
+   "end": 0.78
+  },
+  {
+   "text": "provide",
+   "start": 0.793,
+   "end": 1.193
+  },
+  {
+   "text": "financial",
+   "start": 1.205,
+   "end": 1.76
+  },
+  {
+   "text": "support",
+   "start": 1.773,
+   "end": 2.262
+  },
+  {
+   "text": "if",
+   "start": 2.275,
+   "end": 2.417
+  },
+  {
+   "text": "the",
+   "start": 2.43,
+   "end": 2.559
+  },
+  {
+   "text": "insured",
+   "start": 2.571,
+   "end": 2.997
+  },
+  {
+   "text": "person",
+   "start": 3.01,
+   "end": 3.396
+  },
+  {
+   "text": "dies",
+   "start": 3.409,
+   "end": 4.066
+  }
+ ]
+}

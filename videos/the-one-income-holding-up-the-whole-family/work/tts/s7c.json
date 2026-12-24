@@ -1,0 +1,42 @@
+{
+ "id": "s7c",
+ "text": "Disability benefits depend on the policy\u2019s terms.",
+ "duration": 3.598,
+ "words": [
+  {
+   "text": "Disability",
+   "start": 0.0,
+   "end": 0.766
+  },
+  {
+   "text": "benefits",
+   "start": 0.779,
+   "end": 1.384
+  },
+  {
+   "text": "depend",
+   "start": 1.397,
+   "end": 1.887
+  },
+  {
+   "text": "on",
+   "start": 1.9,
+   "end": 2.042
+  },
+  {
+   "text": "the",
+   "start": 2.054,
+   "end": 2.17
+  },
+  {
+   "text": "policy\u2019s",
+   "start": 2.183,
+   "end": 2.802
+  },
+  {
+   "text": "terms",
+   "start": 2.815,
+   "end": 3.523
+  }
+ ]
+}

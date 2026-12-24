@@ -1,0 +1,52 @@
+{
+ "id": "c3",
+ "text": "Life cover may support your family if you die.",
+ "duration": 3.257,
+ "words": [
+  {
+   "text": "Life",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "text": "cover",
+   "start": 0.273,
+   "end": 0.865
+  },
+  {
+   "text": "may",
+   "start": 1.11,
+   "end": 1.303
+  },
+  {
+   "text": "support",
+   "start": 1.316,
+   "end": 1.755
+  },
+  {
+   "text": "your",
+   "start": 1.767,
+   "end": 1.883
+  },
+  {
+   "text": "family",
+   "start": 1.896,
+   "end": 2.373
+  },
+  {
+   "text": "if",
+   "start": 2.386,
+   "end": 2.541
+  },
+  {
+   "text": "you",
+   "start": 2.554,
+   "end": 2.682
+  },
+  {
+   "text": "die",
+   "start": 2.695,
+   "end": 3.133
+  }
+ ]
+}

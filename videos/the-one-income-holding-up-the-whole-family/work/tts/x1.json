@@ -1,0 +1,72 @@
+{
+ "id": "x1",
+ "text": "If one income supports your family, review the gap before you need to.",
+ "duration": 4.764,
+ "words": [
+  {
+   "text": "If",
+   "start": 0.0,
+   "end": 0.149
+  },
+  {
+   "text": "one",
+   "start": 0.162,
+   "end": 0.394
+  },
+  {
+   "text": "income",
+   "start": 0.407,
+   "end": 0.794
+  },
+  {
+   "text": "supports",
+   "start": 0.807,
+   "end": 1.283
+  },
+  {
+   "text": "your",
+   "start": 1.296,
+   "end": 1.425
+  },
+  {
+   "text": "family",
+   "start": 1.438,
+   "end": 2.095
+  },
+  {
+   "text": "review",
+   "start": 2.314,
+   "end": 2.714
+  },
+  {
+   "text": "the",
+   "start": 2.727,
+   "end": 2.868
+  },
+  {
+   "text": "gap",
+   "start": 2.881,
+   "end": 3.255
+  },
+  {
+   "text": "before",
+   "start": 3.461,
+   "end": 3.874
+  },
+  {
+   "text": "you",
+   "start": 3.886,
+   "end": 4.002
+  },
+  {
+   "text": "need",
+   "start": 4.015,
+   "end": 4.286
+  },
+  {
+   "text": "to",
+   "start": 4.299,
+   "end": 4.634
+  }
+ ]
+}

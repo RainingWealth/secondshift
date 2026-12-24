@@ -1,0 +1,72 @@
+{
+ "id": "m2",
+ "text": "But he can't do his job, and his paid leave has run out.",
+ "duration": 3.477,
+ "words": [
+  {
+   "text": "But",
+   "start": 0.0,
+   "end": 0.09
+  },
+  {
+   "text": "he",
+   "start": 0.102,
+   "end": 0.218
+  },
+  {
+   "text": "can't",
+   "start": 0.231,
+   "end": 0.502
+  },
+  {
+   "text": "do",
+   "start": 0.515,
+   "end": 0.669
+  },
+  {
+   "text": "his",
+   "start": 0.682,
+   "end": 0.876
+  },
+  {
+   "text": "job",
+   "start": 0.889,
+   "end": 1.262
+  },
+  {
+   "text": "and",
+   "start": 1.507,
+   "end": 1.7
+  },
+  {
+   "text": "his",
+   "start": 1.713,
+   "end": 1.919
+  },
+  {
+   "text": "paid",
+   "start": 1.932,
+   "end": 2.177
+  },
+  {
+   "text": "leave",
+   "start": 2.19,
+   "end": 2.435
+  },
+  {
+   "text": "has",
+   "start": 2.448,
+   "end": 2.706
+  },
+  {
+   "text": "run",
+   "start": 2.718,
+   "end": 2.95
+  },
+  {
+   "text": "out",
+   "start": 2.963,
+   "end": 3.337
+  }
+ ]
+}

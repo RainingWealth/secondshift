@@ -1,0 +1,37 @@
+{
+ "id": "d4",
+ "text": "How am I supposed to work?",
+ "duration": 1.528,
+ "words": [
+  {
+   "text": "How",
+   "start": 0.0,
+   "end": 0.143
+  },
+  {
+   "text": "am",
+   "start": 0.155,
+   "end": 0.302
+  },
+  {
+   "text": "I",
+   "start": 0.315,
+   "end": 0.388
+  },
+  {
+   "text": "supposed",
+   "start": 0.4,
+   "end": 0.891
+  },
+  {
+   "text": "to",
+   "start": 0.903,
+   "end": 1.001
+  },
+  {
+   "text": "work",
+   "start": 1.013,
+   "end": 1.516
+  }
+ ]
+}

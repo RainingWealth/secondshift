@@ -1,0 +1,22 @@
+{
+ "id": "d2",
+ "text": "Where's the money?",
+ "duration": 0.931,
+ "words": [
+  {
+   "text": "Where's",
+   "start": 0.0,
+   "end": 0.215
+  },
+  {
+   "text": "the",
+   "start": 0.226,
+   "end": 0.307
+  },
+  {
+   "text": "money",
+   "start": 0.319,
+   "end": 0.897
+  }
+ ]
+}

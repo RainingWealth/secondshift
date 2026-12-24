@@ -1,0 +1,62 @@
+{
+ "id": "s7a",
+ "text": "Income protection may replace part of income during a covered disability.",
+ "duration": 4.237,
+ "words": [
+  {
+   "text": "Income",
+   "start": 0.0,
+   "end": 0.378
+  },
+  {
+   "text": "protection",
+   "start": 0.391,
+   "end": 0.945
+  },
+  {
+   "text": "may",
+   "start": 0.958,
+   "end": 1.1
+  },
+  {
+   "text": "replace",
+   "start": 1.113,
+   "end": 1.577
+  },
+  {
+   "text": "part",
+   "start": 1.589,
+   "end": 1.821
+  },
+  {
+   "text": "of",
+   "start": 1.834,
+   "end": 2.015
+  },
+  {
+   "text": "income",
+   "start": 2.028,
+   "end": 2.427
+  },
+  {
+   "text": "during",
+   "start": 2.44,
+   "end": 2.736
+  },
+  {
+   "text": "a",
+   "start": 2.749,
+   "end": 2.827
+  },
+  {
+   "text": "covered",
+   "start": 2.839,
+   "end": 3.252
+  },
+  {
+   "text": "disability",
+   "start": 3.265,
+   "end": 4.154
+  }
+ ]
+}

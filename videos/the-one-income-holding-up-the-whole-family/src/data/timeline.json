@@ -1,0 +1,1242 @@
+{
+ "fps": 30,
+ "totalFrames": 1652,
+ "totalSeconds": 55.067,
+ "scenes": [
+  {
+   "id": "dispute",
+   "mood": "crisis",
+   "start": 0,
+   "end": 186,
+   "segments": [
+    {
+     "id": "d1",
+     "text": "The mortgage is due Friday.",
+     "speaker": "wife",
+     "start": 2,
+     "dur": 46,
+     "durSec": 1.547,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "The",
+       "display": "The",
+       "start": 0.067,
+       "end": 0.094,
+       "frame": 2,
+       "tone": "none"
+      },
+      {
+       "spoken": "mortgage",
+       "display": "mortgage",
+       "start": 0.105,
+       "end": 0.585,
+       "frame": 3,
+       "tone": "amber"
+      },
+      {
+       "spoken": "is",
+       "display": "is",
+       "start": 0.597,
+       "end": 0.753,
+       "frame": 18,
+       "tone": "none"
+      },
+      {
+       "spoken": "due",
+       "display": "due",
+       "start": 0.764,
+       "end": 0.943,
+       "frame": 23,
+       "tone": "none"
+      },
+      {
+       "spoken": "Friday",
+       "display": "Friday.",
+       "start": 0.954,
+       "end": 1.568,
+       "frame": 29,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "text": "Where's the money?",
+     "speaker": "wife",
+     "start": 51,
+     "dur": 28,
+     "durSec": 0.931,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Where's",
+       "display": "Where's",
+       "start": 1.7,
+       "end": 1.915,
+       "frame": 51,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 1.926,
+       "end": 2.007,
+       "frame": 58,
+       "tone": "none"
+      },
+      {
+       "spoken": "money",
+       "display": "money?",
+       "start": 2.019,
+       "end": 2.597,
+       "frame": 61,
+       "tone": "amber"
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "text": "I can't even walk!",
+     "speaker": "husband",
+     "start": 82,
+     "dur": 32,
+     "durSec": 1.056,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "I",
+       "display": "I",
+       "start": 2.733,
+       "end": 2.789,
+       "frame": 82,
+       "tone": "none"
+      },
+      {
+       "spoken": "can't",
+       "display": "can't",
+       "start": 2.8,
+       "end": 3.078,
+       "frame": 84,
+       "tone": "none"
+      },
+      {
+       "spoken": "even",
+       "display": "even",
+       "start": 3.09,
+       "end": 3.344,
+       "frame": 93,
+       "tone": "none"
+      },
+      {
+       "spoken": "walk",
+       "display": "walk!",
+       "start": 3.356,
+       "end": 3.738,
+       "frame": 101,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "text": "How am I supposed to work?",
+     "speaker": "husband",
+     "start": 116,
+     "dur": 46,
+     "durSec": 1.528,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "How",
+       "display": "How",
+       "start": 3.867,
+       "end": 4.01,
+       "frame": 116,
+       "tone": "none"
+      },
+      {
+       "spoken": "am",
+       "display": "am",
+       "start": 4.022,
+       "end": 4.169,
+       "frame": 121,
+       "tone": "none"
+      },
+      {
+       "spoken": "I",
+       "display": "I",
+       "start": 4.182,
+       "end": 4.255,
+       "frame": 125,
+       "tone": "none"
+      },
+      {
+       "spoken": "supposed",
+       "display": "supposed",
+       "start": 4.267,
+       "end": 4.758,
+       "frame": 128,
+       "tone": "none"
+      },
+      {
+       "spoken": "to",
+       "display": "to",
+       "start": 4.77,
+       "end": 4.868,
+       "frame": 143,
+       "tone": "none"
+      },
+      {
+       "spoken": "work",
+       "display": "work?",
+       "start": 4.88,
+       "end": 5.383,
+       "frame": 146,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 186
+  },
+  {
+   "id": "accident",
+   "mood": "build",
+   "start": 186,
+   "end": 405,
+   "segments": [
+    {
+     "id": "a1",
+     "text": "Six weeks earlier, he left for work like any other morning.",
+     "speaker": "narrator",
+     "start": 191,
+     "dur": 120,
+     "durSec": 4.006,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Six",
+       "display": "Six",
+       "start": 6.367,
+       "end": 6.712,
+       "frame": 191,
+       "tone": "none"
+      },
+      {
+       "spoken": "weeks",
+       "display": "weeks",
+       "start": 6.725,
+       "end": 7.073,
+       "frame": 202,
+       "tone": "none"
+      },
+      {
+       "spoken": "earlier",
+       "display": "earlier,",
+       "start": 7.086,
+       "end": 7.64,
+       "frame": 213,
+       "tone": "none"
+      },
+      {
+       "spoken": "he",
+       "display": "he",
+       "start": 7.872,
+       "end": 8.078,
+       "frame": 236,
+       "tone": "none"
+      },
+      {
+       "spoken": "left",
+       "display": "left",
+       "start": 8.091,
+       "end": 8.4,
+       "frame": 243,
+       "tone": "none"
+      },
+      {
+       "spoken": "for",
+       "display": "for",
+       "start": 8.413,
+       "end": 8.568,
+       "frame": 252,
+       "tone": "none"
+      },
+      {
+       "spoken": "work",
+       "display": "work",
+       "start": 8.581,
+       "end": 8.838,
+       "frame": 257,
+       "tone": "none"
+      },
+      {
+       "spoken": "like",
+       "display": "like",
+       "start": 8.851,
+       "end": 9.122,
+       "frame": 266,
+       "tone": "none"
+      },
+      {
+       "spoken": "any",
+       "display": "any",
+       "start": 9.135,
+       "end": 9.418,
+       "frame": 274,
+       "tone": "none"
+      },
+      {
+       "spoken": "other",
+       "display": "other",
+       "start": 9.431,
+       "end": 9.676,
+       "frame": 283,
+       "tone": "none"
+      },
+      {
+       "spoken": "morning",
+       "display": "morning.",
+       "start": 9.689,
+       "end": 10.307,
+       "frame": 291,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "Then came the accident.",
+     "speaker": "narrator",
+     "start": 317,
+     "dur": 52,
+     "durSec": 1.728,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Then",
+       "display": "Then",
+       "start": 10.567,
+       "end": 10.82,
+       "frame": 317,
+       "tone": "none"
+      },
+      {
+       "spoken": "came",
+       "display": "came",
+       "start": 10.834,
+       "end": 11.181,
+       "frame": 325,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 11.195,
+       "end": 11.348,
+       "frame": 336,
+       "tone": "none"
+      },
+      {
+       "spoken": "accident",
+       "display": "accident.",
+       "start": 11.362,
+       "end": 12.237,
+       "frame": 341,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 219
+  },
+  {
+   "id": "aftermath",
+   "mood": "still",
+   "start": 405,
+   "end": 562,
+   "segments": [
+    {
+     "id": "m1",
+     "text": "He survived.",
+     "speaker": "narrator",
+     "start": 411,
+     "dur": 29,
+     "durSec": 0.975,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "He",
+       "display": "He",
+       "start": 13.7,
+       "end": 13.816,
+       "frame": 411,
+       "tone": "none"
+      },
+      {
+       "spoken": "survived",
+       "display": "survived.",
+       "start": 13.829,
+       "end": 14.627,
+       "frame": 415,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "text": "But he can't do his job, and his paid leave has run out.",
+     "speaker": "narrator",
+     "start": 449,
+     "dur": 104,
+     "durSec": 3.477,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "But",
+       "display": "But",
+       "start": 14.967,
+       "end": 15.057,
+       "frame": 449,
+       "tone": "none"
+      },
+      {
+       "spoken": "he",
+       "display": "he",
+       "start": 15.069,
+       "end": 15.185,
+       "frame": 452,
+       "tone": "none"
+      },
+      {
+       "spoken": "can't",
+       "display": "can't",
+       "start": 15.198,
+       "end": 15.469,
+       "frame": 456,
+       "tone": "none"
+      },
+      {
+       "spoken": "do",
+       "display": "do",
+       "start": 15.482,
+       "end": 15.636,
+       "frame": 464,
+       "tone": "none"
+      },
+      {
+       "spoken": "his",
+       "display": "his",
+       "start": 15.649,
+       "end": 15.843,
+       "frame": 469,
+       "tone": "none"
+      },
+      {
+       "spoken": "job",
+       "display": "job,",
+       "start": 15.856,
+       "end": 16.229,
+       "frame": 476,
+       "tone": "none"
+      },
+      {
+       "spoken": "and",
+       "display": "and",
+       "start": 16.474,
+       "end": 16.667,
+       "frame": 494,
+       "tone": "none"
+      },
+      {
+       "spoken": "his",
+       "display": "his",
+       "start": 16.68,
+       "end": 16.886,
+       "frame": 500,
+       "tone": "none"
+      },
+      {
+       "spoken": "paid",
+       "display": "paid",
+       "start": 16.899,
+       "end": 17.144,
+       "frame": 507,
+       "tone": "none"
+      },
+      {
+       "spoken": "leave",
+       "display": "leave",
+       "start": 17.157,
+       "end": 17.402,
+       "frame": 515,
+       "tone": "none"
+      },
+      {
+       "spoken": "has",
+       "display": "has",
+       "start": 17.415,
+       "end": 17.673,
+       "frame": 522,
+       "tone": "none"
+      },
+      {
+       "spoken": "run",
+       "display": "run",
+       "start": 17.685,
+       "end": 17.917,
+       "frame": 531,
+       "tone": "none"
+      },
+      {
+       "spoken": "out",
+       "display": "out.",
+       "start": 17.93,
+       "end": 18.304,
+       "frame": 538,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 157
+  },
+  {
+   "id": "bills",
+   "mood": "crisis",
+   "start": 562,
+   "end": 802,
+   "segments": [
+    {
+     "id": "b1",
+     "text": "His was the only salary.",
+     "speaker": "narrator",
+     "start": 565,
+     "dur": 52,
+     "durSec": 1.731,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "His",
+       "display": "His",
+       "start": 18.833,
+       "end": 19.039,
+       "frame": 565,
+       "tone": "none"
+      },
+      {
+       "spoken": "was",
+       "display": "was",
+       "start": 19.052,
+       "end": 19.296,
+       "frame": 572,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 19.309,
+       "end": 19.438,
+       "frame": 579,
+       "tone": "none"
+      },
+      {
+       "spoken": "only",
+       "display": "only",
+       "start": 19.451,
+       "end": 19.747,
+       "frame": 584,
+       "tone": "none"
+      },
+      {
+       "spoken": "salary",
+       "display": "salary.",
+       "start": 19.76,
+       "end": 20.508,
+       "frame": 593,
+       "tone": "amber"
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "The mortgage didn't stop.",
+     "speaker": "narrator",
+     "start": 623,
+     "dur": 51,
+     "durSec": 1.703,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "The",
+       "display": "The",
+       "start": 20.767,
+       "end": 20.83,
+       "frame": 623,
+       "tone": "none"
+      },
+      {
+       "spoken": "mortgage",
+       "display": "mortgage",
+       "start": 20.843,
+       "end": 21.423,
+       "frame": 625,
+       "tone": "amber"
+      },
+      {
+       "spoken": "didn't",
+       "display": "didn't",
+       "start": 21.435,
+       "end": 21.796,
+       "frame": 643,
+       "tone": "none"
+      },
+      {
+       "spoken": "stop",
+       "display": "stop.",
+       "start": 21.809,
+       "end": 22.35,
+       "frame": 654,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "b3",
+     "text": "Childcare didn't stop.",
+     "speaker": "narrator",
+     "start": 683,
+     "dur": 48,
+     "durSec": 1.612,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Childcare",
+       "display": "Childcare",
+       "start": 22.767,
+       "end": 23.307,
+       "frame": 683,
+       "tone": "amber"
+      },
+      {
+       "spoken": "didn't",
+       "display": "didn't",
+       "start": 23.32,
+       "end": 23.694,
+       "frame": 700,
+       "tone": "none"
+      },
+      {
+       "spoken": "stop",
+       "display": "stop.",
+       "start": 23.707,
+       "end": 24.287,
+       "frame": 711,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "b4",
+     "text": "Groceries didn't stop.",
+     "speaker": "narrator",
+     "start": 739,
+     "dur": 51,
+     "durSec": 1.685,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Groceries",
+       "display": "Groceries",
+       "start": 24.633,
+       "end": 25.254,
+       "frame": 739,
+       "tone": "amber"
+      },
+      {
+       "spoken": "didn't",
+       "display": "didn't",
+       "start": 25.267,
+       "end": 25.641,
+       "frame": 758,
+       "tone": "none"
+      },
+      {
+       "spoken": "stop",
+       "display": "stop.",
+       "start": 25.653,
+       "end": 26.22,
+       "frame": 770,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 240
+  },
+  {
+   "id": "turn",
+   "mood": "still",
+   "start": 802,
+   "end": 1013,
+   "segments": [
+    {
+     "id": "t1",
+     "text": "We insured the bike.",
+     "speaker": "wife",
+     "start": 811,
+     "dur": 48,
+     "durSec": 1.59,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "We",
+       "display": "We",
+       "start": 27.033,
+       "end": 27.217,
+       "frame": 811,
+       "tone": "none"
+      },
+      {
+       "spoken": "insured",
+       "display": "insured",
+       "start": 27.231,
+       "end": 27.745,
+       "frame": 817,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 27.759,
+       "end": 27.898,
+       "frame": 833,
+       "tone": "none"
+      },
+      {
+       "spoken": "bike",
+       "display": "bike.",
+       "start": 27.912,
+       "end": 28.495,
+       "frame": 837,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "t2",
+     "text": "We insured the phone.",
+     "speaker": "wife",
+     "start": 863,
+     "dur": 51,
+     "durSec": 1.714,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "We",
+       "display": "We",
+       "start": 28.767,
+       "end": 28.943,
+       "frame": 863,
+       "tone": "none"
+      },
+      {
+       "spoken": "insured",
+       "display": "insured",
+       "start": 28.958,
+       "end": 29.493,
+       "frame": 869,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 29.508,
+       "end": 29.612,
+       "frame": 885,
+       "tone": "none"
+      },
+      {
+       "spoken": "phone",
+       "display": "phone.",
+       "start": 29.627,
+       "end": 30.401,
+       "frame": 889,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "t3",
+     "text": "Who insured your income?",
+     "speaker": "wife",
+     "start": 922,
+     "dur": 59,
+     "durSec": 1.97,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Who",
+       "display": "Who",
+       "start": 30.733,
+       "end": 30.949,
+       "frame": 922,
+       "tone": "none"
+      },
+      {
+       "spoken": "insured",
+       "display": "insured",
+       "start": 30.965,
+       "end": 31.559,
+       "frame": 929,
+       "tone": "none"
+      },
+      {
+       "spoken": "your",
+       "display": "your",
+       "start": 31.575,
+       "end": 31.762,
+       "frame": 947,
+       "tone": "none"
+      },
+      {
+       "spoken": "income",
+       "display": "income?",
+       "start": 31.778,
+       "end": 32.637,
+       "frame": 953,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 211
+  },
+  {
+   "id": "covers",
+   "mood": "resolve",
+   "start": 1013,
+   "end": 1428,
+   "segments": [
+    {
+     "id": "c1",
+     "text": "That's the gap.",
+     "speaker": "narrator",
+     "start": 1017,
+     "dur": 38,
+     "durSec": 1.255,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "That's",
+       "display": "That's",
+       "start": 33.9,
+       "end": 34.244,
+       "frame": 1017,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 34.257,
+       "end": 34.438,
+       "frame": 1028,
+       "tone": "none"
+      },
+      {
+       "spoken": "gap",
+       "display": "gap.",
+       "start": 34.451,
+       "end": 35.043,
+       "frame": 1034,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "Income protection may replace part of your income during a covered disability.",
+     "speaker": "narrator",
+     "start": 1064,
+     "dur": 131,
+     "durSec": 4.38,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Income",
+       "display": "Income",
+       "start": 35.467,
+       "end": 35.846,
+       "frame": 1064,
+       "tone": "none"
+      },
+      {
+       "spoken": "protection",
+       "display": "protection",
+       "start": 35.859,
+       "end": 36.426,
+       "frame": 1076,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "may",
+       "display": "may",
+       "start": 36.439,
+       "end": 36.568,
+       "frame": 1093,
+       "tone": "none"
+      },
+      {
+       "spoken": "replace",
+       "display": "replace",
+       "start": 36.581,
+       "end": 37.045,
+       "frame": 1097,
+       "tone": "none"
+      },
+      {
+       "spoken": "part",
+       "display": "part",
+       "start": 37.057,
+       "end": 37.315,
+       "frame": 1112,
+       "tone": "none"
+      },
+      {
+       "spoken": "of",
+       "display": "of",
+       "start": 37.328,
+       "end": 37.47,
+       "frame": 1120,
+       "tone": "none"
+      },
+      {
+       "spoken": "your",
+       "display": "your",
+       "start": 37.483,
+       "end": 37.612,
+       "frame": 1124,
+       "tone": "none"
+      },
+      {
+       "spoken": "income",
+       "display": "income",
+       "start": 37.624,
+       "end": 38.024,
+       "frame": 1129,
+       "tone": "none"
+      },
+      {
+       "spoken": "during",
+       "display": "during",
+       "start": 38.037,
+       "end": 38.333,
+       "frame": 1141,
+       "tone": "none"
+      },
+      {
+       "spoken": "a",
+       "display": "a",
+       "start": 38.346,
+       "end": 38.423,
+       "frame": 1150,
+       "tone": "none"
+      },
+      {
+       "spoken": "covered",
+       "display": "covered",
+       "start": 38.436,
+       "end": 38.849,
+       "frame": 1153,
+       "tone": "none"
+      },
+      {
+       "spoken": "disability",
+       "display": "disability.",
+       "start": 38.862,
+       "end": 39.764,
+       "frame": 1166,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "Life cover may support your family if you die.",
+     "speaker": "narrator",
+     "start": 1204,
+     "dur": 98,
+     "durSec": 3.257,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Life",
+       "display": "Life",
+       "start": 40.133,
+       "end": 40.393,
+       "frame": 1204,
+       "tone": "none"
+      },
+      {
+       "spoken": "cover",
+       "display": "cover",
+       "start": 40.406,
+       "end": 40.998,
+       "frame": 1212,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "may",
+       "display": "may",
+       "start": 41.243,
+       "end": 41.436,
+       "frame": 1237,
+       "tone": "none"
+      },
+      {
+       "spoken": "support",
+       "display": "support",
+       "start": 41.449,
+       "end": 41.888,
+       "frame": 1243,
+       "tone": "none"
+      },
+      {
+       "spoken": "your",
+       "display": "your",
+       "start": 41.9,
+       "end": 42.016,
+       "frame": 1257,
+       "tone": "none"
+      },
+      {
+       "spoken": "family",
+       "display": "family",
+       "start": 42.029,
+       "end": 42.506,
+       "frame": 1261,
+       "tone": "none"
+      },
+      {
+       "spoken": "if",
+       "display": "if",
+       "start": 42.519,
+       "end": 42.674,
+       "frame": 1276,
+       "tone": "none"
+      },
+      {
+       "spoken": "you",
+       "display": "you",
+       "start": 42.687,
+       "end": 42.815,
+       "frame": 1281,
+       "tone": "none"
+      },
+      {
+       "spoken": "die",
+       "display": "die.",
+       "start": 42.828,
+       "end": 43.266,
+       "frame": 1285,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "text": "Disability benefits depend on the policy's terms.",
+     "speaker": "narrator",
+     "start": 1311,
+     "dur": 108,
+     "durSec": 3.598,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Disability",
+       "display": "Disability",
+       "start": 43.7,
+       "end": 44.466,
+       "frame": 1311,
+       "tone": "none"
+      },
+      {
+       "spoken": "benefits",
+       "display": "benefits",
+       "start": 44.479,
+       "end": 45.084,
+       "frame": 1334,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "depend",
+       "display": "depend",
+       "start": 45.097,
+       "end": 45.587,
+       "frame": 1353,
+       "tone": "none"
+      },
+      {
+       "spoken": "on",
+       "display": "on",
+       "start": 45.6,
+       "end": 45.742,
+       "frame": 1368,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 45.754,
+       "end": 45.87,
+       "frame": 1373,
+       "tone": "none"
+      },
+      {
+       "spoken": "policy's",
+       "display": "policy's",
+       "start": 45.883,
+       "end": 46.502,
+       "frame": 1376,
+       "tone": "none"
+      },
+      {
+       "spoken": "terms",
+       "display": "terms.",
+       "start": 46.515,
+       "end": 47.223,
+       "frame": 1395,
+       "tone": "amber"
+      }
+     ]
+    }
+   ],
+   "dur": 415
+  },
+  {
+   "id": "action",
+   "mood": "resolve",
+   "start": 1428,
+   "end": 1652,
+   "segments": [
+    {
+     "id": "x1",
+     "text": "If one income supports your family, review the gap before you need to.",
+     "speaker": "narrator",
+     "start": 1432,
+     "dur": 143,
+     "durSec": 4.764,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "If",
+       "display": "If",
+       "start": 47.733,
+       "end": 47.882,
+       "frame": 1432,
+       "tone": "none"
+      },
+      {
+       "spoken": "one",
+       "display": "one",
+       "start": 47.895,
+       "end": 48.127,
+       "frame": 1437,
+       "tone": "none"
+      },
+      {
+       "spoken": "income",
+       "display": "income",
+       "start": 48.14,
+       "end": 48.527,
+       "frame": 1444,
+       "tone": "none"
+      },
+      {
+       "spoken": "supports",
+       "display": "supports",
+       "start": 48.54,
+       "end": 49.016,
+       "frame": 1456,
+       "tone": "none"
+      },
+      {
+       "spoken": "your",
+       "display": "your",
+       "start": 49.029,
+       "end": 49.158,
+       "frame": 1471,
+       "tone": "none"
+      },
+      {
+       "spoken": "family",
+       "display": "family,",
+       "start": 49.171,
+       "end": 49.828,
+       "frame": 1475,
+       "tone": "none"
+      },
+      {
+       "spoken": "review",
+       "display": "review",
+       "start": 50.047,
+       "end": 50.447,
+       "frame": 1501,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 50.46,
+       "end": 50.601,
+       "frame": 1514,
+       "tone": "none"
+      },
+      {
+       "spoken": "gap",
+       "display": "gap",
+       "start": 50.614,
+       "end": 50.988,
+       "frame": 1518,
+       "tone": "none"
+      },
+      {
+       "spoken": "before",
+       "display": "before",
+       "start": 51.194,
+       "end": 51.607,
+       "frame": 1536,
+       "tone": "none"
+      },
+      {
+       "spoken": "you",
+       "display": "you",
+       "start": 51.619,
+       "end": 51.735,
+       "frame": 1549,
+       "tone": "none"
+      },
+      {
+       "spoken": "need",
+       "display": "need",
+       "start": 51.748,
+       "end": 52.019,
+       "frame": 1552,
+       "tone": "none"
+      },
+      {
+       "spoken": "to",
+       "display": "to.",
+       "start": 52.032,
+       "end": 52.367,
+       "frame": 1561,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 224
+  }
+ ]
+}
