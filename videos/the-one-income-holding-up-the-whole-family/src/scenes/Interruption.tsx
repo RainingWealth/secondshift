@@ -2,7 +2,7 @@ import React from 'react';
 import {Canvas} from '../components/Artwork';
 import {ALL_BILLS, Budget} from '../components/Budget';
 import {Armchair, Chair, lerpView, Tag} from '../components/Home';
-import {BILLS_VIEW, Feed, GIRL_X, PARTNER_X, Stage, WIDE} from '../components/Stage';
+import {BILLS_VIEW, GIRL_X, PARTNER_X, Stage, WIDE} from '../components/Stage';
 import {SitterProps} from '../components/Family';
 import {easeInOut, prog} from '../lib/anim';
 import {useClock} from '../lib/scene';
@@ -24,7 +24,7 @@ export const InterruptionScene: React.FC = () => {
         RESTING,
         {who: 'girl', x: GIRL_X + 30, expression: 'neutral', gaze: {x: -5}},
       ]}
-      onTable={<><Budget g={g} income={1} bills={ALL_BILLS} pulse={pulse} dim={dim}/><Feed x={200} p={1} dim={dim}/></>}/>
+      onTable={<Budget g={g} income={1} bills={ALL_BILLS} pulse={pulse} dim={dim}/>}/>
     <Tag/>
   </Canvas>;
 };

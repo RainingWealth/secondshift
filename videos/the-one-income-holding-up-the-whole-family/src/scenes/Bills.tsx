@@ -2,7 +2,7 @@ import React from 'react';
 import {Canvas} from '../components/Artwork';
 import {Budget} from '../components/Budget';
 import {lerpView, Tag} from '../components/Home';
-import {BILLS_VIEW, BOY_X, EARNER_X, Feed, GIRL_X, PARTNER_X, Stage, WIDE} from '../components/Stage';
+import {BILLS_VIEW, BOY_X, EARNER_X, GIRL_X, PARTNER_X, Stage, WIDE} from '../components/Stage';
 import {easeInOut, prog} from '../lib/anim';
 import {useClock} from '../lib/scene';
 import {wordFrame} from '../lib/timeline';
@@ -20,7 +20,7 @@ export const BillsScene: React.FC = () => {
         {who: 'boy', x: BOY_X, expression: 'neutral', gaze: down},
         {who: 'partner', x: PARTNER_X, expression: 'concerned', gaze: {x: -5, y: 4}},
       ]}
-      onTable={<><Budget g={g} income={1} bills={bills}/><Feed x={EARNER_X} p={1}/></>}/>
+      onTable={<Budget g={g} income={1} bills={bills}/>}/>
     <Tag/>
   </Canvas>;
 };

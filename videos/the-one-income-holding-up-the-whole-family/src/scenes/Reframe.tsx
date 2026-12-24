@@ -1,42 +1,39 @@
 import React from 'react';
 import {Canvas} from '../components/Artwork';
-import {ALL_BILLS, Budget} from '../components/Budget';
-import {Armchair, Chair, lerpView, Tag} from '../components/Home';
+import {ALL_BILLS, Budget, SHEET} from '../components/Budget';
+import {lerpView, Tag} from '../components/Home';
 import {PlanBoard} from '../components/Plan';
 import {TableThings} from '../components/TableThings';
-import {BOY_X, EARNER_X, Feed, GIRL_X, PARTNER_X, PLAN_VIEW, Stage, STUDY} from '../components/Stage';
-import {easeInOut, mix, prog} from '../lib/anim';
+import {BOY_X, EARNER_X, GIRL_X, PARTNER_X, PLAN_VIEW, Stage, WIDE} from '../components/Stage';
+import {easeInOut, easeOut, lin, mix, prog} from '../lib/anim';
 import {useClock} from '../lib/scene';
 import {wordFrame} from '../lib/timeline';
-import {STUDY_X} from './Assumption';
 
+/** Hard cut to everyone at the table. The sheet lifts and narrows above the captions while the camera pulls back, then hands over to the board in 8 frames. */
 export const ReframeScene: React.FC = () => {
   const {g, t} = useClock();
   const plan = wordFrame('s6', '^plan$'), what = wordFrame('s6', '^what$'), happens = wordFrame('s6', '^happens$');
-  const move = prog(t, 0, 30, easeInOut);
-  const lift = prog(t, 0, 12, easeInOut);
-  const open = prog(g, plan - 12, 16, easeInOut);
-  const kids = prog(t, 9, 8);
+  const move = prog(t, 0, 18, easeOut);
+  const lift = prog(t, 0, 18, easeOut);
+  const swap = prog(g, plan - 12, 8, lin);
+  const open = mix(.7, 1, prog(g, plan - 12, 12, easeInOut));
+  const gaze = {x: 4, y: swap > 0 ? -3 : 4};
+  const sheet = swap < 1 ? <g opacity={1 - swap} transform={`translate(540 ${mix(SHEET.y, 735, lift)}) scale(${mix(1, .55, lift)}) translate(-540 ${-SHEET.y})`}>
+    <Budget g={g} income={1} bills={ALL_BILLS} broken={1} dim={1}/>
+  </g> : null;
   return <Canvas>
-    <Stage g={g} view={lerpView(STUDY, PLAN_VIEW, move)} time={1} turn={1}
-      behind={<>
-        {move < 1 ? <g opacity={1 - move}><Armchair x={200}/></g> : null}
-        <g opacity={kids}><Chair x={GIRL_X} s={.8}/><Chair x={BOY_X} s={.8}/></g>
-      </>}
+    <Stage g={g} view={lerpView(WIDE, PLAN_VIEW, move)} time={1} turn={1}
       people={[
-        {who: 'earner', x: mix(200, EARNER_X, move), expression: 'reflective', slump: 1 - move, drop: 14 * (1 - move), lean: -6 * (1 - move),
-          gesture: move < .5 ? 'rest' : 'onTable', hands: move >= .5, gaze: {x: 4, y: -3}},
-        {who: 'girl', x: GIRL_X, expression: 'neutral', gaze: {y: -4}, opacity: kids, seat: false},
-        {who: 'boy', x: BOY_X, expression: 'neutral', gaze: {y: -4}, opacity: kids, seat: false},
-        {who: 'partner', x: mix(STUDY_X, PARTNER_X, move), expression: 'reflective', gesture: move < .4 ? 'chin' : 'onTable', gaze: {x: -4, y: move < .4 ? 5 : -3}},
+        {who: 'earner', x: EARNER_X, expression: 'reflective', gaze},
+        {who: 'girl', x: GIRL_X, expression: 'neutral', gaze: {y: gaze.y}},
+        {who: 'boy', x: BOY_X, expression: 'neutral', gaze: {y: gaze.y}},
+        {who: 'partner', x: PARTNER_X, expression: 'reflective', gaze: {...gaze, x: -4}},
       ]}
       onTable={<>
-        <g opacity={prog(g, plan, 16)}><TableThings/></g>
-        {lift < 1 ? <g opacity={1 - lift} transform={`translate(0 ${-70 * lift})`}>
-          <Budget g={g} income={1} bills={ALL_BILLS} broken={1} dim={1}/><Feed x={mix(200, EARNER_X, move)} p={1} broken={1} opacity={1 - prog(t, 0, 10)}/>
-        </g> : null}
-      </>}/>
-    {open > .3 ? <g opacity={Math.max(0, Math.min(1, (open - .3) / .45))}><PlanBoard g={g} open={open} cards={[plan, what, happens].map((at) => ({land: prog(g, at - 3, 14), active: 0}))}/></g> : null}
+        <g opacity={prog(t, 6, 8)}><TableThings/></g>
+        {t < 1 ? sheet : null}
+      </>} front={t < 1 ? null : sheet}/>
+    {swap > 0 ? <g opacity={swap}><PlanBoard g={g} open={open} cards={[plan, what, happens].map((at) => ({land: prog(g, at - 3, 14), active: 0}))}/></g> : null}
     <Tag/>
   </Canvas>;
 };

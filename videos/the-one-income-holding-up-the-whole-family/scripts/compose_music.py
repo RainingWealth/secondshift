@@ -94,7 +94,7 @@ env *= 1 - .92 * (1 - dip(DIM - .05, SEG['s5'][0] - .3, .25))   # near silence a
 env *= np.clip(t / .05, 0, 1) * np.clip((TOTAL - t) / 1.5, 0, 1)
 x *= env[:, None]
 rms = np.sqrt(np.mean(x[x.any(axis=1)] ** 2))
-x *= min(10 ** (-25 / 20) / rms, .7 / np.max(np.abs(x)))
+x *= min(10 ** (-28.6 / 20) / rms, .7 / np.max(np.abs(x)))   # low enough that every narrated line leads the ducked bed by 12 dB
 with wave.open(str(PUB_AUDIO / 'music.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
     w.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes())

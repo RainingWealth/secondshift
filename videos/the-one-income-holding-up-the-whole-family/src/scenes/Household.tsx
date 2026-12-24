@@ -2,8 +2,8 @@ import React from 'react';
 import {Canvas} from '../components/Artwork';
 import {Budget} from '../components/Budget';
 import {lerpView, Tag} from '../components/Home';
-import {BOY_X, EARNER_X, Feed, GIRL_X, PARTNER_X, Stage, WIDE} from '../components/Stage';
-import {clamp01, easeInOut, prog} from '../lib/anim';
+import {BOY_X, EARNER_X, GIRL_X, Pulse, PARTNER_X, Stage, WIDE} from '../components/Stage';
+import {easeInOut, prog} from '../lib/anim';
 import {useClock} from '../lib/scene';
 import {wordFrame} from '../lib/timeline';
 
@@ -13,9 +13,8 @@ const TIGHT = {z: 1.7, sy: 1080, px: 215};
 export const HouseholdScene: React.FC = () => {
   const {g, t} = useClock();
   const one = wordFrame('s2', '^one$');
-  const flow = prog(g, one - 1, 30, easeInOut);
   const view = lerpView(TIGHT, WIDE, prog(t, 8, 30, easeInOut));
-  const holding = g < one + 14;
+  const holding = g < one - 2;
   return <Canvas>
     <Stage g={g} view={view} time={0}
       people={[
@@ -25,8 +24,8 @@ export const HouseholdScene: React.FC = () => {
         {who: 'partner', x: PARTNER_X, expression: g > one ? 'concerned' : 'neutral', gaze: {x: -5, y: 1}},
       ]}
       onTable={<>
-        <Budget g={g} income={clamp01((flow - .35) / .65)} bills={NO_BILLS}/>
-        <Feed x={EARNER_X} p={clamp01(flow / .35)}/>
+        <Budget g={g} income={prog(g, one + 10, 22, easeInOut)} bills={NO_BILLS}/>
+        <Pulse p={prog(g, one - 1, 18, easeInOut)}/>
       </>}/>
     <Tag opacity={prog(t, 26, 10)}/>
   </Canvas>;

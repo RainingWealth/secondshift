@@ -1,6 +1,7 @@
 import React from 'react';
 import {C} from '../config/theme';
-import {Label, StrongHand} from './Artwork';
+import {Label} from './Artwork';
+import {HandBehind, HandInFront, LunchBox, Napkin} from './BreakfastExtras';
 import {mix} from '../lib/anim';
 
 /** Breakfast table from above. The phone is the hero; hand 0..1 brings the parent's hand to its edge. */
@@ -26,6 +27,9 @@ export const BreakfastTop: React.FC<{g: number; jitter?: number; hand?: number; 
     {/* kaya jar and mug */}
     <g transform="translate(110 1235)"><circle cx="12" cy="16" r="104" fill="#1E1410" opacity=".35"/><circle r="100" fill="#D9DDDA"/><circle r="82" fill="#7F9044"/><path d="M-46 -10Q-10 -46 40 -18" stroke="#AEBD6B" strokeWidth="12" fill="none" strokeLinecap="round"/></g>
     <g transform="translate(960 660)"><circle cx="12" cy="18" r="122" fill="#1E1410" opacity=".35"/><path d="M96 34q74 26 44 82q-34 34 -76 -14" fill="none" stroke="#3E5A78" strokeWidth="22"/><circle r="116" fill="#4C6C8E"/><circle r="94" fill="#5A3A28"/><path d="M-50 -20Q-20 -58 34 -46" stroke="#A97A55" strokeWidth="10" fill="none" strokeLinecap="round"/></g>
+    <Napkin/>
+    <LunchBox/>
+    <g transform={`translate(${mix(560, 0, hand)} ${mix(240, 0, hand)})`}><HandBehind/></g>
     {/* phone */}
     <g transform={`translate(${540 + jx} 1000) rotate(${jr - 2})`}>
       <rect x="-226" y="-446" width="480" height="930" rx="66" fill="#170F0C" opacity=".45"/>
@@ -43,6 +47,6 @@ export const BreakfastTop: React.FC<{g: number; jitter?: number; hand?: number; 
       {[[10, -204], [9, -184], [7, -144]].map(([n, x0], r) => Array.from({length: n}, (_, i) => <rect key={`${r}-${i}`} x={x0 + i * 41.4} y={222 + r * 56} width="35" height="44" rx="7" fill="#F7F9FB"/>))}
       <rect x="-112" y="392" width="224" height="36" rx="8" fill="#F7F9FB"/>
     </g>
-    <g transform={`translate(${mix(620, 0, hand)} ${mix(260, 0, hand)})`}><StrongHand x={990} y={1112} scale={1.38} mirror angle={8}/></g>
+    <g transform={`translate(${mix(560, 0, hand)} ${mix(240, 0, hand)})`}><HandInFront/></g>
   </g>;
 };
