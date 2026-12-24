@@ -1,0 +1,37 @@
+{
+ "id": "s1b",
+ "text": "\u2018I can\u2019t come to work today.\u2019",
+ "duration": 1.618,
+ "words": [
+  {
+   "text": "I",
+   "start": 0.0,
+   "end": 0.081
+  },
+  {
+   "text": "can\u2019t",
+   "start": 0.094,
+   "end": 0.365
+  },
+  {
+   "text": "come",
+   "start": 0.377,
+   "end": 0.596
+  },
+  {
+   "text": "to",
+   "start": 0.609,
+   "end": 0.738
+  },
+  {
+   "text": "work",
+   "start": 0.751,
+   "end": 0.983
+  },
+  {
+   "text": "today",
+   "start": 0.996,
+   "end": 1.55
+  }
+ ]
+}

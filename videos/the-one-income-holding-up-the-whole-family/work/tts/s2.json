@@ -1,0 +1,62 @@
+{
+ "id": "s2",
+ "text": "In this home, one salary covers the mortgage, childcare and groceries.",
+ "duration": 5.39,
+ "words": [
+  {
+   "text": "In",
+   "start": 0.0,
+   "end": 0.146
+  },
+  {
+   "text": "this",
+   "start": 0.159,
+   "end": 0.417
+  },
+  {
+   "text": "home",
+   "start": 0.43,
+   "end": 0.945
+  },
+  {
+   "text": "one",
+   "start": 1.151,
+   "end": 1.435
+  },
+  {
+   "text": "salary",
+   "start": 1.448,
+   "end": 1.924
+  },
+  {
+   "text": "covers",
+   "start": 1.937,
+   "end": 2.388
+  },
+  {
+   "text": "the",
+   "start": 2.401,
+   "end": 2.504
+  },
+  {
+   "text": "mortgage",
+   "start": 2.517,
+   "end": 3.29
+  },
+  {
+   "text": "childcare",
+   "start": 3.522,
+   "end": 4.167
+  },
+  {
+   "text": "and",
+   "start": 4.27,
+   "end": 4.386
+  },
+  {
+   "text": "groceries",
+   "start": 4.399,
+   "end": 5.326
+  }
+ ]
+}

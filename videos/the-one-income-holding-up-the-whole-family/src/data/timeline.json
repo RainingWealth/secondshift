@@ -1,0 +1,980 @@
+{
+ "fps": 30,
+ "totalFrames": 1339,
+ "totalSeconds": 44.633,
+ "scenes": [
+  {
+   "id": "disruption",
+   "mood": "crisis",
+   "start": 0,
+   "end": 144,
+   "segments": [
+    {
+     "id": "s1a",
+     "text": "The message came before breakfast:",
+     "speaker": "narrator",
+     "start": 10,
+     "dur": 63,
+     "durSec": 2.098,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "The",
+       "display": "The",
+       "start": 0.333,
+       "end": 0.38,
+       "frame": 10,
+       "tone": "none"
+      },
+      {
+       "spoken": "message",
+       "display": "message",
+       "start": 0.393,
+       "end": 0.895,
+       "frame": 12,
+       "tone": "none"
+      },
+      {
+       "spoken": "came",
+       "display": "came",
+       "start": 0.908,
+       "end": 1.192,
+       "frame": 27,
+       "tone": "none"
+      },
+      {
+       "spoken": "before",
+       "display": "before",
+       "start": 1.205,
+       "end": 1.553,
+       "frame": 36,
+       "tone": "none"
+      },
+      {
+       "spoken": "breakfast",
+       "display": "breakfast:",
+       "start": 1.566,
+       "end": 2.339,
+       "frame": 47,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s1b",
+     "text": "\u2018I can\u2019t come to work today.\u2019",
+     "speaker": "narrator",
+     "start": 82,
+     "dur": 49,
+     "durSec": 1.618,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "I",
+       "display": "\u2018I",
+       "start": 2.733,
+       "end": 2.814,
+       "frame": 82,
+       "tone": "none"
+      },
+      {
+       "spoken": "can\u2019t",
+       "display": "can\u2019t",
+       "start": 2.827,
+       "end": 3.098,
+       "frame": 85,
+       "tone": "none"
+      },
+      {
+       "spoken": "come",
+       "display": "come",
+       "start": 3.11,
+       "end": 3.329,
+       "frame": 93,
+       "tone": "none"
+      },
+      {
+       "spoken": "to",
+       "display": "to",
+       "start": 3.342,
+       "end": 3.471,
+       "frame": 100,
+       "tone": "none"
+      },
+      {
+       "spoken": "work",
+       "display": "work",
+       "start": 3.484,
+       "end": 3.716,
+       "frame": 105,
+       "tone": "none"
+      },
+      {
+       "spoken": "today",
+       "display": "today.\u2019",
+       "start": 3.729,
+       "end": 4.283,
+       "frame": 112,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 144
+  },
+  {
+   "id": "household",
+   "mood": "build",
+   "start": 144,
+   "end": 217,
+   "segments": [
+    {
+     "id": "s2",
+     "text": "In this home, one salary covers the mortgage, childcare and groceries.",
+     "speaker": "narrator",
+     "start": 147,
+     "dur": 162,
+     "durSec": 5.39,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "In",
+       "display": "In",
+       "start": 4.9,
+       "end": 5.046,
+       "frame": 147,
+       "tone": "none"
+      },
+      {
+       "spoken": "this",
+       "display": "this",
+       "start": 5.059,
+       "end": 5.317,
+       "frame": 152,
+       "tone": "none"
+      },
+      {
+       "spoken": "home",
+       "display": "home,",
+       "start": 5.33,
+       "end": 5.845,
+       "frame": 160,
+       "tone": "none"
+      },
+      {
+       "spoken": "one",
+       "display": "one",
+       "start": 6.051,
+       "end": 6.335,
+       "frame": 182,
+       "tone": "none"
+      },
+      {
+       "spoken": "salary",
+       "display": "salary",
+       "start": 6.348,
+       "end": 6.824,
+       "frame": 190,
+       "tone": "none"
+      },
+      {
+       "spoken": "covers",
+       "display": "covers",
+       "start": 6.837,
+       "end": 7.288,
+       "frame": 205,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 7.301,
+       "end": 7.404,
+       "frame": 219,
+       "tone": "none"
+      },
+      {
+       "spoken": "mortgage",
+       "display": "mortgage,",
+       "start": 7.417,
+       "end": 8.19,
+       "frame": 223,
+       "tone": "amber"
+      },
+      {
+       "spoken": "childcare",
+       "display": "childcare",
+       "start": 8.422,
+       "end": 9.067,
+       "frame": 253,
+       "tone": "amber"
+      },
+      {
+       "spoken": "and",
+       "display": "and",
+       "start": 9.17,
+       "end": 9.286,
+       "frame": 275,
+       "tone": "none"
+      },
+      {
+       "spoken": "groceries",
+       "display": "groceries.",
+       "start": 9.299,
+       "end": 10.226,
+       "frame": 279,
+       "tone": "amber"
+      }
+     ]
+    }
+   ],
+   "dur": 73
+  },
+  {
+   "id": "bills",
+   "mood": "build",
+   "start": 217,
+   "end": 326,
+   "segments": [],
+   "dur": 109
+  },
+  {
+   "id": "interruption",
+   "mood": "crisis",
+   "start": 326,
+   "end": 413,
+   "segments": [
+    {
+     "id": "s4",
+     "text": "By evening, the bills are still there, but the pay cheque may be interrupted.",
+     "speaker": "narrator",
+     "start": 333,
+     "dur": 151,
+     "durSec": 5.025,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "By",
+       "display": "By",
+       "start": 11.1,
+       "end": 11.267,
+       "frame": 333,
+       "tone": "none"
+      },
+      {
+       "spoken": "evening",
+       "display": "evening,",
+       "start": 11.28,
+       "end": 11.925,
+       "frame": 338,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 12.118,
+       "end": 12.285,
+       "frame": 364,
+       "tone": "none"
+      },
+      {
+       "spoken": "bills",
+       "display": "bills",
+       "start": 12.298,
+       "end": 12.659,
+       "frame": 369,
+       "tone": "amber"
+      },
+      {
+       "spoken": "are",
+       "display": "are",
+       "start": 12.672,
+       "end": 12.801,
+       "frame": 380,
+       "tone": "none"
+      },
+      {
+       "spoken": "still",
+       "display": "still",
+       "start": 12.814,
+       "end": 13.123,
+       "frame": 384,
+       "tone": "none"
+      },
+      {
+       "spoken": "there",
+       "display": "there,",
+       "start": 13.136,
+       "end": 13.574,
+       "frame": 394,
+       "tone": "none"
+      },
+      {
+       "spoken": "but",
+       "display": "but",
+       "start": 13.845,
+       "end": 14.025,
+       "frame": 415,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 14.038,
+       "end": 14.167,
+       "frame": 421,
+       "tone": "none"
+      },
+      {
+       "spoken": "pay",
+       "display": "pay",
+       "start": 14.18,
+       "end": 14.412,
+       "frame": 425,
+       "tone": "none"
+      },
+      {
+       "spoken": "cheque",
+       "display": "cheque",
+       "start": 14.425,
+       "end": 14.734,
+       "frame": 433,
+       "tone": "none"
+      },
+      {
+       "spoken": "may",
+       "display": "may",
+       "start": 14.747,
+       "end": 14.901,
+       "frame": 442,
+       "tone": "none"
+      },
+      {
+       "spoken": "be",
+       "display": "be",
+       "start": 14.914,
+       "end": 15.108,
+       "frame": 447,
+       "tone": "none"
+      },
+      {
+       "spoken": "interrupted",
+       "display": "interrupted.",
+       "start": 15.12,
+       "end": 16.022,
+       "frame": 454,
+       "tone": "red"
+      }
+     ]
+    }
+   ],
+   "dur": 87
+  },
+  {
+   "id": "assumption",
+   "mood": "still",
+   "start": 413,
+   "end": 612,
+   "segments": [
+    {
+     "id": "s5",
+     "text": "The family doesn\u2019t need a promise that nothing can go wrong.",
+     "speaker": "narrator",
+     "start": 499,
+     "dur": 101,
+     "durSec": 3.383,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "The",
+       "display": "The",
+       "start": 16.633,
+       "end": 16.698,
+       "frame": 499,
+       "tone": "none"
+      },
+      {
+       "spoken": "family",
+       "display": "family",
+       "start": 16.711,
+       "end": 17.111,
+       "frame": 501,
+       "tone": "none"
+      },
+      {
+       "spoken": "doesn\u2019t",
+       "display": "doesn\u2019t",
+       "start": 17.124,
+       "end": 17.536,
+       "frame": 514,
+       "tone": "none"
+      },
+      {
+       "spoken": "need",
+       "display": "need",
+       "start": 17.549,
+       "end": 17.755,
+       "frame": 526,
+       "tone": "none"
+      },
+      {
+       "spoken": "a",
+       "display": "a",
+       "start": 17.768,
+       "end": 17.871,
+       "frame": 533,
+       "tone": "none"
+      },
+      {
+       "spoken": "promise",
+       "display": "promise",
+       "start": 17.884,
+       "end": 18.322,
+       "frame": 537,
+       "tone": "none"
+      },
+      {
+       "spoken": "that",
+       "display": "that",
+       "start": 18.335,
+       "end": 18.528,
+       "frame": 550,
+       "tone": "none"
+      },
+      {
+       "spoken": "nothing",
+       "display": "nothing",
+       "start": 18.541,
+       "end": 18.966,
+       "frame": 556,
+       "tone": "none"
+      },
+      {
+       "spoken": "can",
+       "display": "can",
+       "start": 18.979,
+       "end": 19.211,
+       "frame": 569,
+       "tone": "none"
+      },
+      {
+       "spoken": "go",
+       "display": "go",
+       "start": 19.224,
+       "end": 19.417,
+       "frame": 577,
+       "tone": "none"
+      },
+      {
+       "spoken": "wrong",
+       "display": "wrong.",
+       "start": 19.43,
+       "end": 19.933,
+       "frame": 583,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 199
+  },
+  {
+   "id": "reframe",
+   "mood": "resolve",
+   "start": 612,
+   "end": 718,
+   "segments": [
+    {
+     "id": "s6",
+     "text": "They need to plan for what happens if it does.",
+     "speaker": "narrator",
+     "start": 617,
+     "dur": 87,
+     "durSec": 2.884,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "They",
+       "display": "They",
+       "start": 20.567,
+       "end": 20.707,
+       "frame": 617,
+       "tone": "none"
+      },
+      {
+       "spoken": "need",
+       "display": "need",
+       "start": 20.72,
+       "end": 20.965,
+       "frame": 622,
+       "tone": "none"
+      },
+      {
+       "spoken": "to",
+       "display": "to",
+       "start": 20.978,
+       "end": 21.107,
+       "frame": 629,
+       "tone": "none"
+      },
+      {
+       "spoken": "plan",
+       "display": "plan",
+       "start": 21.12,
+       "end": 21.468,
+       "frame": 634,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "for",
+       "display": "for",
+       "start": 21.481,
+       "end": 21.635,
+       "frame": 644,
+       "tone": "none"
+      },
+      {
+       "spoken": "what",
+       "display": "what",
+       "start": 21.648,
+       "end": 21.854,
+       "frame": 649,
+       "tone": "none"
+      },
+      {
+       "spoken": "happens",
+       "display": "happens",
+       "start": 21.867,
+       "end": 22.37,
+       "frame": 656,
+       "tone": "none"
+      },
+      {
+       "spoken": "if",
+       "display": "if",
+       "start": 22.383,
+       "end": 22.576,
+       "frame": 671,
+       "tone": "none"
+      },
+      {
+       "spoken": "it",
+       "display": "it",
+       "start": 22.589,
+       "end": 22.744,
+       "frame": 678,
+       "tone": "none"
+      },
+      {
+       "spoken": "does",
+       "display": "does.",
+       "start": 22.756,
+       "end": 23.362,
+       "frame": 683,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 106
+  },
+  {
+   "id": "distinction",
+   "mood": "resolve",
+   "start": 718,
+   "end": 1124,
+   "segments": [
+    {
+     "id": "s7a",
+     "text": "Income protection may replace part of income during a covered disability.",
+     "speaker": "narrator",
+     "start": 723,
+     "dur": 127,
+     "durSec": 4.237,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Income",
+       "display": "Income",
+       "start": 24.1,
+       "end": 24.478,
+       "frame": 723,
+       "tone": "none"
+      },
+      {
+       "spoken": "protection",
+       "display": "protection",
+       "start": 24.491,
+       "end": 25.045,
+       "frame": 735,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "may",
+       "display": "may",
+       "start": 25.058,
+       "end": 25.2,
+       "frame": 752,
+       "tone": "none"
+      },
+      {
+       "spoken": "replace",
+       "display": "replace",
+       "start": 25.213,
+       "end": 25.677,
+       "frame": 756,
+       "tone": "none"
+      },
+      {
+       "spoken": "part",
+       "display": "part",
+       "start": 25.689,
+       "end": 25.921,
+       "frame": 771,
+       "tone": "none"
+      },
+      {
+       "spoken": "of",
+       "display": "of",
+       "start": 25.934,
+       "end": 26.115,
+       "frame": 778,
+       "tone": "none"
+      },
+      {
+       "spoken": "income",
+       "display": "income",
+       "start": 26.128,
+       "end": 26.527,
+       "frame": 784,
+       "tone": "none"
+      },
+      {
+       "spoken": "during",
+       "display": "during",
+       "start": 26.54,
+       "end": 26.836,
+       "frame": 796,
+       "tone": "none"
+      },
+      {
+       "spoken": "a",
+       "display": "a",
+       "start": 26.849,
+       "end": 26.927,
+       "frame": 805,
+       "tone": "none"
+      },
+      {
+       "spoken": "covered",
+       "display": "covered",
+       "start": 26.939,
+       "end": 27.352,
+       "frame": 808,
+       "tone": "none"
+      },
+      {
+       "spoken": "disability",
+       "display": "disability.",
+       "start": 27.365,
+       "end": 28.254,
+       "frame": 821,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s7b",
+     "text": "Life cover may provide financial support if the insured person dies.",
+     "speaker": "narrator",
+     "start": 862,
+     "dur": 126,
+     "durSec": 4.192,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Life",
+       "display": "Life",
+       "start": 28.733,
+       "end": 28.985,
+       "frame": 862,
+       "tone": "none"
+      },
+      {
+       "spoken": "cover",
+       "display": "cover",
+       "start": 28.998,
+       "end": 29.307,
+       "frame": 870,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "may",
+       "display": "may",
+       "start": 29.32,
+       "end": 29.513,
+       "frame": 880,
+       "tone": "none"
+      },
+      {
+       "spoken": "provide",
+       "display": "provide",
+       "start": 29.526,
+       "end": 29.926,
+       "frame": 886,
+       "tone": "none"
+      },
+      {
+       "spoken": "financial",
+       "display": "financial",
+       "start": 29.938,
+       "end": 30.493,
+       "frame": 898,
+       "tone": "none"
+      },
+      {
+       "spoken": "support",
+       "display": "support",
+       "start": 30.506,
+       "end": 30.995,
+       "frame": 915,
+       "tone": "none"
+      },
+      {
+       "spoken": "if",
+       "display": "if",
+       "start": 31.008,
+       "end": 31.15,
+       "frame": 930,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 31.163,
+       "end": 31.292,
+       "frame": 935,
+       "tone": "none"
+      },
+      {
+       "spoken": "insured",
+       "display": "insured",
+       "start": 31.304,
+       "end": 31.73,
+       "frame": 939,
+       "tone": "none"
+      },
+      {
+       "spoken": "person",
+       "display": "person",
+       "start": 31.743,
+       "end": 32.129,
+       "frame": 952,
+       "tone": "none"
+      },
+      {
+       "spoken": "dies",
+       "display": "dies.",
+       "start": 32.142,
+       "end": 32.799,
+       "frame": 964,
+       "tone": "none"
+      }
+     ]
+    },
+    {
+     "id": "s7c",
+     "text": "Disability benefits depend on the policy\u2019s terms.",
+     "speaker": "narrator",
+     "start": 1000,
+     "dur": 108,
+     "durSec": 3.598,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "Disability",
+       "display": "Disability",
+       "start": 33.333,
+       "end": 34.099,
+       "frame": 1000,
+       "tone": "none"
+      },
+      {
+       "spoken": "benefits",
+       "display": "benefits",
+       "start": 34.112,
+       "end": 34.717,
+       "frame": 1023,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "depend",
+       "display": "depend",
+       "start": 34.73,
+       "end": 35.22,
+       "frame": 1042,
+       "tone": "none"
+      },
+      {
+       "spoken": "on",
+       "display": "on",
+       "start": 35.233,
+       "end": 35.375,
+       "frame": 1057,
+       "tone": "none"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 35.387,
+       "end": 35.503,
+       "frame": 1062,
+       "tone": "none"
+      },
+      {
+       "spoken": "policy\u2019s",
+       "display": "policy\u2019s",
+       "start": 35.516,
+       "end": 36.135,
+       "frame": 1065,
+       "tone": "none"
+      },
+      {
+       "spoken": "terms",
+       "display": "terms.",
+       "start": 36.148,
+       "end": 36.856,
+       "frame": 1084,
+       "tone": "amber"
+      }
+     ]
+    }
+   ],
+   "dur": 406
+  },
+  {
+   "id": "action",
+   "mood": "resolve",
+   "start": 1124,
+   "end": 1339,
+   "segments": [
+    {
+     "id": "s8",
+     "text": "If one income supports your family, review the gap before you need to.",
+     "speaker": "narrator",
+     "start": 1130,
+     "dur": 130,
+     "durSec": 4.347,
+     "caption": true,
+     "words": [
+      {
+       "spoken": "If",
+       "display": "If",
+       "start": 37.667,
+       "end": 37.811,
+       "frame": 1130,
+       "tone": "none"
+      },
+      {
+       "spoken": "one",
+       "display": "one",
+       "start": 37.824,
+       "end": 38.056,
+       "frame": 1135,
+       "tone": "none"
+      },
+      {
+       "spoken": "income",
+       "display": "income",
+       "start": 38.069,
+       "end": 38.443,
+       "frame": 1142,
+       "tone": "none"
+      },
+      {
+       "spoken": "supports",
+       "display": "supports",
+       "start": 38.456,
+       "end": 38.933,
+       "frame": 1154,
+       "tone": "none"
+      },
+      {
+       "spoken": "your",
+       "display": "your",
+       "start": 38.945,
+       "end": 39.074,
+       "frame": 1168,
+       "tone": "none"
+      },
+      {
+       "spoken": "family",
+       "display": "family,",
+       "start": 39.087,
+       "end": 39.744,
+       "frame": 1173,
+       "tone": "none"
+      },
+      {
+       "spoken": "review",
+       "display": "review",
+       "start": 39.963,
+       "end": 40.324,
+       "frame": 1199,
+       "tone": "cyan"
+      },
+      {
+       "spoken": "the",
+       "display": "the",
+       "start": 40.337,
+       "end": 40.479,
+       "frame": 1210,
+       "tone": "none"
+      },
+      {
+       "spoken": "gap",
+       "display": "gap",
+       "start": 40.492,
+       "end": 40.762,
+       "frame": 1215,
+       "tone": "none"
+      },
+      {
+       "spoken": "before",
+       "display": "before",
+       "start": 40.775,
+       "end": 41.123,
+       "frame": 1223,
+       "tone": "none"
+      },
+      {
+       "spoken": "you",
+       "display": "you",
+       "start": 41.136,
+       "end": 41.252,
+       "frame": 1234,
+       "tone": "none"
+      },
+      {
+       "spoken": "need",
+       "display": "need",
+       "start": 41.265,
+       "end": 41.536,
+       "frame": 1238,
+       "tone": "none"
+      },
+      {
+       "spoken": "to",
+       "display": "to.",
+       "start": 41.549,
+       "end": 41.884,
+       "frame": 1246,
+       "tone": "none"
+      }
+     ]
+    }
+   ],
+   "dur": 215
+  }
+ ]
+}
